@@ -1,0 +1,65 @@
+{
+ "law": "W2.1-transfer-without-recalibration",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "TRANSFERS-BETTER",
+ "n_series": 36,
+ "pairs": 220,
+ "target_false_alarm": 0.05,
+ "median": {
+  "QWC (ours)": {
+   "fa_drift_mean": 0.0736,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.4455,
+   "detect_after_transfer": 0.4375
+  },
+  "BOCPD": {
+   "fa_drift_mean": 0.3261,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.0591,
+   "detect_after_transfer": 0.0
+  },
+  "CUSUM": {
+   "fa_drift_mean": 0.2217,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.15,
+   "detect_after_transfer": 0.0833
+  },
+  "range check": {
+   "fa_drift_mean": 0.1621,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.1136,
+   "detect_after_transfer": 0.0083
+  },
+  "variance check": {
+   "fa_drift_mean": 0.3816,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.0591,
+   "detect_after_transfer": 0.0
+  },
+  "CUSUM + target std.": {
+   "fa_drift_mean": 0.059,
+   "fa_drift_median": 0.0423,
+   "threshold_usable_share": 0.6864,
+   "detect_after_transfer": 0.0917
+  },
+  "variance check + std.": {
+   "fa_drift_mean": 0.1282,
+   "fa_drift_median": 0.05,
+   "threshold_usable_share": 0.2318,
+   "detect_after_transfer": 0.0
+  }
+ },
+ "best_competitor": "CUSUM + target std.",
+ "worst_competitor": "variance check",
+ "ours_minus_best_raw": {
+  "delta": 0.0146,
+  "ci95": [
+   0.0019,
+   0.0282
+  ],
+  "p": 0.018526272375779262
+ },
+ "notes": "Without tuning per sensor ours transfers several times better than any competitor: drift 0.0736 against 0.1621 for the best of them, and after the transfer it KEEPS the ability to detect (0.438 against 0.008, so theirs vanishes). Honest caveat: if a competitor is allowed ONE adjustment to the target series (CUSUM + target std.), its threshold becomes slightly more stable than ours (0.0590 against 0.0736), BUT it still almost stops detecting (0.092 against 0.438). Result: the statement 'one instrument, any series, no tuning' is confirmed in the form that matters to an operator: it still works, not only stays quiet.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

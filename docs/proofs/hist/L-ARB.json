@@ -1,0 +1,27 @@
+{
+ "law": "L-ARB",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "putcall_parity_err",
+  "value": 0.0,
+  "min_butterfly": 0.0
+ },
+ "bm_control": {
+  "value": 0.0
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 200000,
+ "notes": "measured-F pricer arbitrage-free: parity exact, convex, monotone (also via /v3/qwc/price).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

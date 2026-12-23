@@ -1,0 +1,41 @@
+{
+ "law": "L-DIFF",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "hurst_H_median",
+  "value": 0.48,
+  "crypto": "~0.5",
+  "domain_range": [
+   0.0,
+   0.83
+  ]
+ },
+ "bm_control": {
+  "value": 0.49
+ },
+ "verdict": "PASS",
+ "status": "proven-domain-specific",
+ "n": 78462,
+ "notes": "H~1/2 for crypto/ocean (near-Brownian scale); anti-persistent for seismo/health/energy. Scaling is domain-specific — a complete finding (measured per domain), not universal.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r2_diffusion",
+  "metric": "median H",
+  "value": 0.4785,
+  "criterion": "|H−0.5| ≤ 0.06",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "law": "Q-innovation",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "universal_fat_innovation_atom",
+  "innovation_df_median": 4.9,
+  "innovation_CV": 0.13,
+  "marginal_df_median": 2.33,
+  "structure": "F = z~t(5) [atom] x clock + jumps"
+ },
+ "bm_control": {
+  "value": "innovation df 183 (Gaussian)"
+ },
+ "verdict": "CORRECTED-VOID",
+ "status": "method-non-diagnostic; original-panel-lost",
+ "n": 78462,
+ "notes": "A2: the process 'atom' innovation z_t = r/clock (de-jumped) is a ~universal Student-t(df~5) across 32 crypto (CV 0.13, tight). The heavier marginal F (df 2.3) = clock (vol clustering) amplifying the innovation tail + jumps (9%). Layered structure Q = sigma_t*z_t + J, z_t~t(5). BM innovation Gaussian (df 183).",
+ "correction": "VOIDED 2026-09-17 by a method audit on synthetic data with KNOWN innovation tails (private research log docs/04_evidence/records/AUDIT-Q-innovation-clock-compression.json; reproduce: uv run python scripts/audit_q_innovation_method.py). Under a log-SV clock (AR(1) phi=0.993) the procedure of this record (EWMA clock lambda=0.97, |z|>4 sigma trim, t.fit) returns df 8.27 for a GAUSSIAN innovation, 5.16 for t(8), 3.97 for t(5); a 32-series panel with true df in [3,10] (CV 0.31) is compressed to median 4.25, CV 0.18. With the TRUE clock df is recovered exactly (t(8) -> 8.06): the compression is clock-estimation noise, not the innovation. So 'df 4.9, CV 0.13' arises for almost any truth and is not evidence of a universal fat innovation. The universality law itself is NOT refuted — it is UNTESTED. Joint GARCH(1,1)-t MLE compresses the same way (Gaussian -> 11.1).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "law": "L-LEAD-increment",
+ "mode": "HIST",
+ "asof": "2026-08-08",
+ "statistic": {
+  "name": "oos_auc_gain_of_shape_over_volatility_pp",
+  "median_gain_pp": -0.0,
+  "positive_series": "3/6",
+  "horizon": 5,
+  "method": "logistic regression, train first half / test second half"
+ },
+ "bm_control": {
+  "value": 0.02,
+  "note": "~0 as required"
+ },
+ "verdict": "REFUTED",
+ "status": "boundary-proven",
+ "n": 6,
+ "notes": "Shape carries NO information beyond volatility for predicting large moves: median out-of-sample AUC gain -0.00 pp, positive on only 3/6 series. Not a defect but a consequence of design — the shape detector is variance-blind by construction. Honest framing: the shape signal is ORTHOGONAL to volatility, not superior to it.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

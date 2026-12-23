@@ -1,0 +1,120 @@
+{
+ "law": "H9-data-quality",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "PARTIAL",
+ "n_series": 36,
+ "faults": {
+  "stuck": {
+   "means": {
+    "QWC (shape)": 0.9075,
+    "range check": 0.2569,
+    "variance check": 0.8442,
+    "repeated-value check": 0.9796
+   },
+   "gap_mean": -0.0722,
+   "gap_ci95": [
+    -0.0774,
+    -0.0674
+   ],
+   "wilcoxon_p": 5.588002933394011e-49,
+   "win_rate": 0.0,
+   "runs": 288,
+   "shape_only": false
+  },
+  "rescale": {
+   "means": {
+    "QWC (shape)": 0.8989,
+    "range check": 0.7057,
+    "variance check": 0.8411,
+    "repeated-value check": 0.498
+   },
+   "gap_mean": 0.0404,
+   "gap_ci95": [
+    0.024,
+    0.056
+   ],
+   "wilcoxon_p": 3.2237420222593373e-09,
+   "win_rate": 0.66,
+   "runs": 288,
+   "shape_only": false
+  },
+  "quantize": {
+   "means": {
+    "QWC (shape)": 0.75,
+    "range check": 0.4876,
+    "variance check": 0.5257,
+    "repeated-value check": 0.9355
+   },
+   "gap_mean": -0.188,
+   "gap_ci95": [
+    -0.2049,
+    -0.1722
+   ],
+   "wilcoxon_p": 5.066865550135622e-47,
+   "win_rate": 0.031,
+   "runs": 288,
+   "shape_only": true
+  },
+  "interpolate": {
+   "means": {
+    "QWC (shape)": 0.8481,
+    "range check": 0.4446,
+    "variance check": 0.7941,
+    "repeated-value check": 0.3769
+   },
+   "gap_mean": 0.0291,
+   "gap_ci95": [
+    0.0156,
+    0.0433
+   ],
+   "wilcoxon_p": 0.0003579939837614189,
+   "win_rate": 0.552,
+   "runs": 288,
+   "shape_only": true
+  },
+  "spikes": {
+   "means": {
+    "QWC (shape)": 0.7801,
+    "range check": 0.6022,
+    "variance check": 0.6971,
+    "repeated-value check": 0.4824
+   },
+   "gap_mean": 0.0194,
+   "gap_ci95": [
+    -0.0007,
+    0.0383
+   ],
+   "wilcoxon_p": 0.012455298468947088,
+   "win_rate": 0.573,
+   "runs": 288,
+   "shape_only": false
+  },
+  "smooth": {
+   "means": {
+    "QWC (shape)": 0.7513,
+    "range check": 0.3987,
+    "variance check": 0.8192,
+    "repeated-value check": 0.6081
+   },
+   "gap_mean": -0.0913,
+   "gap_ci95": [
+    -0.108,
+    -0.0747
+   ],
+   "wilcoxon_p": 1.6646984791430892e-20,
+   "win_rate": 0.257,
+   "runs": 288,
+   "shape_only": true
+  }
+ },
+ "wins": [
+  "rescale",
+  "interpolate"
+ ],
+ "shape_only_wins": [
+  "interpolate"
+ ],
+ "notes": "QWC is significantly better on 2 types (rescale, interpolate), but only on 1 of 3 'shape only' ones. There is a niche, but narrower than expected.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

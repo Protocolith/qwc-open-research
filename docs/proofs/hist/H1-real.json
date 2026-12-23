@@ -1,0 +1,52 @@
+{
+ "law": "H1-real",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "real_not_injected_shape_change_detection",
+  "financial": {
+   "qwc": 0.5873,
+   "best_standard": 0.6091,
+   "advantage_pct": -3.59,
+   "gap": -0.0277,
+   "gap_ci95": [
+    -0.0639,
+    0.0129
+   ],
+   "wilcoxon_p": 0.3125,
+   "series_won": 0.333,
+   "n_series": 6
+  },
+  "nonfinancial": {
+   "qwc": 0.5312,
+   "best_standard": 0.5396,
+   "advantage_pct": -1.56,
+   "gap": -0.0342,
+   "gap_ci95": [
+    -0.0532,
+    -0.0141
+   ],
+   "wilcoxon_p": 0.0027295206673443317,
+   "series_won": 0.242,
+   "n_series": 33
+  },
+  "design": "no injection; label from forward window [t,t+120] as change in variance-normalised tail heaviness vs past; detector score from [t-180,t] only; windows disjoint; event = top quartile per series"
+ },
+ "bm_control": {
+  "value": "n/a: comparison with industry baselines"
+ },
+ "verdict": "REFUTED",
+ "status": "boundary-proven",
+ "n": 39,
+ "notes": "DECISIVE and negative. H1's win was measured on changes WE injected (120 bars of pure Student-t). Here nothing is injected: the label comes from the data's own forward window (change in variance-normalised tail heaviness, top quartile per series), the score from the past window only, windows disjoint. Result: NO advantage. Financial -3.6% (gap -0.028, p=0.31); non-financial -1.6% (gap -0.034, CI[-0.053,-0.014], p=0.0027 — SIGNIFICANTLY WORSE than the variance detector). QWC won on only 24-33% of series. Reading: the detector finds LARGE, CLEAN shape changes of the kind we can inject, but not the subtle real ones. The H1 result is therefore laboratory-scoped and does NOT support a monitoring product. Caveat stated for fairness: forward tail heaviness on 120 points is a noisy label (all detectors sit at 0.50-0.61, i.e. nobody does this well), and it may be partly confounded with volatility; but the comparison is fair because every detector faces the same label.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

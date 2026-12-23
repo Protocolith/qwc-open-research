@@ -1,0 +1,11 @@
+{
+ "fdr_significant_pairs": [
+  15,
+  15
+ ],
+ "single_df": 2.9329947406912815,
+ "basket_df_real": 2.003452415780436,
+ "basket_df_shuffled": 2.27800244543454,
+ "basket_dark_real": 0.49765099453317585,
+ "spread_df": 3.7303837908421813
+}

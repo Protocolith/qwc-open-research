@@ -1,0 +1,2836 @@
+{
+ "seed": 20260824,
+ "sparsity_levels": [
+  3,
+  5,
+  8,
+  12,
+  20,
+  0
+ ],
+ "n_smiles": 815,
+ "hypothesis": "Where option quotes are scarce, L-PRICE (which needs none) beats smile-fitting models (which need many). This is the untested half of the Gate F rule.",
+ "win_criterion": "there exists N* at which L-PRICE is significantly better than ALL four rivals, bootstrap clustered by expiry",
+ "prior_recorded_before_running": {
+  "full_smile": "expected LOSS (Gate F already showed this)",
+  "N<=5_wings": "expected WIN",
+  "if_no_win_at_N=3": "then 'works without data' has no value in options either — must be stated plainly, not explained away"
+ },
+ "fairness_measures": [
+  "SVI is regularised/shrunk so scarce data cannot degenerate it (no strawman)",
+  "yesterday's smile is sparsified by the SAME rule (an illiquid market was illiquid yesterday too)",
+  "bootstrap clustered by expiry — options sharing an expiry are not independent"
+ ],
+ "smiles": [
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-04",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-05",
+   "T_days": 2,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-06",
+   "T_days": 3,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-07",
+   "T_days": 4,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-10",
+   "T_days": 7,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-17",
+   "T_days": 14,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-24",
+   "T_days": 21,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-31",
+   "T_days": 28,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-05",
+   "T_days": 1,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-06",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-07",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-10",
+   "T_days": 6,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-17",
+   "T_days": 13,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-24",
+   "T_days": 20,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-31",
+   "T_days": 27,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-06",
+   "T_days": 1,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-07",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-08",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-10",
+   "T_days": 5,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-17",
+   "T_days": 12,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-24",
+   "T_days": 19,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-31",
+   "T_days": 26,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-07",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-08",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-09",
+   "T_days": 3,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-10",
+   "T_days": 4,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-17",
+   "T_days": 11,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-24",
+   "T_days": 18,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-31",
+   "T_days": 25,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-08",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-09",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-10",
+   "T_days": 3,
+   "n_strikes": 26
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-17",
+   "T_days": 10,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-24",
+   "T_days": 17,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-31",
+   "T_days": 24,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-09",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-10",
+   "T_days": 2,
+   "n_strikes": 26
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-11",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-17",
+   "T_days": 9,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-24",
+   "T_days": 16,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-31",
+   "T_days": 23,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-10",
+   "T_days": 1,
+   "n_strikes": 26
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-11",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-12",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-17",
+   "T_days": 8,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-24",
+   "T_days": 15,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-31",
+   "T_days": 22,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-11",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-12",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-13",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-17",
+   "T_days": 7,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-24",
+   "T_days": 14,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-31",
+   "T_days": 21,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-12",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-13",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-14",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-17",
+   "T_days": 6,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-24",
+   "T_days": 13,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-31",
+   "T_days": 20,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-13",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-14",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-15",
+   "T_days": 3,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-17",
+   "T_days": 5,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-24",
+   "T_days": 12,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-31",
+   "T_days": 19,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-14",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-15",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-16",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-17",
+   "T_days": 4,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-24",
+   "T_days": 11,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-13",
+   "expiry": "2026-07-31",
+   "T_days": 18,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-15",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-16",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-17",
+   "T_days": 3,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-18",
+   "T_days": 4,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-24",
+   "T_days": 10,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-07-31",
+   "T_days": 17,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-14",
+   "expiry": "2026-08-28",
+   "T_days": 45,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-07-16",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-07-17",
+   "T_days": 2,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-07-18",
+   "T_days": 3,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-07-24",
+   "T_days": 9,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-07-31",
+   "T_days": 16,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-15",
+   "expiry": "2026-08-28",
+   "T_days": 44,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-07-17",
+   "T_days": 1,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-07-18",
+   "T_days": 2,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-07-19",
+   "T_days": 3,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-07-24",
+   "T_days": 8,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-07-31",
+   "T_days": 15,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-16",
+   "expiry": "2026-08-28",
+   "T_days": 43,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-07-18",
+   "T_days": 1,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-07-19",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-07-20",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-07-24",
+   "T_days": 7,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-07-31",
+   "T_days": 14,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-17",
+   "expiry": "2026-08-28",
+   "T_days": 42,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-07-19",
+   "T_days": 1,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-07-20",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-07-21",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-07-24",
+   "T_days": 6,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-07-31",
+   "T_days": 13,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-08-07",
+   "T_days": 20,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-18",
+   "expiry": "2026-08-28",
+   "T_days": 41,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-07-20",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-07-21",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-07-22",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-07-24",
+   "T_days": 5,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-07-31",
+   "T_days": 12,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-08-07",
+   "T_days": 19,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-19",
+   "expiry": "2026-08-28",
+   "T_days": 40,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-07-21",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-07-22",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-07-23",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-07-24",
+   "T_days": 4,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-07-31",
+   "T_days": 11,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-08-07",
+   "T_days": 18,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-20",
+   "expiry": "2026-08-28",
+   "T_days": 39,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-07-22",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-07-23",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-07-24",
+   "T_days": 3,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-07-31",
+   "T_days": 10,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-08-07",
+   "T_days": 17,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-21",
+   "expiry": "2026-08-28",
+   "T_days": 38,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-07-23",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-07-24",
+   "T_days": 2,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-07-25",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-07-31",
+   "T_days": 9,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-08-07",
+   "T_days": 16,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-22",
+   "expiry": "2026-08-28",
+   "T_days": 37,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-07-24",
+   "T_days": 1,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-07-25",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-07-26",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-07-31",
+   "T_days": 8,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-08-07",
+   "T_days": 15,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-23",
+   "expiry": "2026-08-28",
+   "T_days": 36,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-07-25",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-07-26",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-07-27",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-07-31",
+   "T_days": 7,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-08-07",
+   "T_days": 14,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-24",
+   "expiry": "2026-08-28",
+   "T_days": 35,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-07-26",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-07-27",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-07-28",
+   "T_days": 3,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-07-31",
+   "T_days": 6,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-08-07",
+   "T_days": 13,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-08-14",
+   "T_days": 20,
+   "n_strikes": 14
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-25",
+   "expiry": "2026-08-28",
+   "T_days": 34,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-07-27",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-07-28",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-07-29",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-07-31",
+   "T_days": 5,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-08-07",
+   "T_days": 12,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-08-14",
+   "T_days": 19,
+   "n_strikes": 14
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-26",
+   "expiry": "2026-08-28",
+   "T_days": 33,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-07-28",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-07-29",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-07-30",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-07-31",
+   "T_days": 4,
+   "n_strikes": 58
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-08-07",
+   "T_days": 11,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-08-14",
+   "T_days": 18,
+   "n_strikes": 14
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-27",
+   "expiry": "2026-08-28",
+   "T_days": 32,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-07-29",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-07-30",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-07-31",
+   "T_days": 3,
+   "n_strikes": 63
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-08-07",
+   "T_days": 10,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-08-14",
+   "T_days": 17,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-28",
+   "expiry": "2026-08-28",
+   "T_days": 31,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-07-30",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-07-31",
+   "T_days": 2,
+   "n_strikes": 64
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-08-01",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-08-07",
+   "T_days": 9,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-08-14",
+   "T_days": 16,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-29",
+   "expiry": "2026-08-28",
+   "T_days": 30,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-07-31",
+   "T_days": 1,
+   "n_strikes": 64
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-08-01",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-08-02",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-08-07",
+   "T_days": 8,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-08-14",
+   "T_days": 15,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-30",
+   "expiry": "2026-08-28",
+   "T_days": 29,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-01",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-02",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-03",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-07",
+   "T_days": 7,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-14",
+   "T_days": 14,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-07-31",
+   "expiry": "2026-08-28",
+   "T_days": 28,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-02",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-03",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-04",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-07",
+   "T_days": 6,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-14",
+   "T_days": 13,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-21",
+   "T_days": 20,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-01",
+   "expiry": "2026-08-28",
+   "T_days": 27,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-03",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-04",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-05",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-07",
+   "T_days": 5,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-14",
+   "T_days": 12,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-21",
+   "T_days": 19,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-02",
+   "expiry": "2026-08-28",
+   "T_days": 26,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-04",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-05",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-06",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-07",
+   "T_days": 4,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-14",
+   "T_days": 11,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-21",
+   "T_days": 18,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-03",
+   "expiry": "2026-08-28",
+   "T_days": 25,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-05",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-06",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-07",
+   "T_days": 3,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-14",
+   "T_days": 10,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-21",
+   "T_days": 17,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-04",
+   "expiry": "2026-08-28",
+   "T_days": 24,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-06",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-07",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-08",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-14",
+   "T_days": 9,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-21",
+   "T_days": 16,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-05",
+   "expiry": "2026-08-28",
+   "T_days": 23,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-07",
+   "T_days": 1,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-08",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-09",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-14",
+   "T_days": 8,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-21",
+   "T_days": 15,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-06",
+   "expiry": "2026-08-28",
+   "T_days": 22,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-08",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-09",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-10",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-11",
+   "T_days": 4,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-14",
+   "T_days": 7,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-21",
+   "T_days": 14,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-07",
+   "expiry": "2026-08-28",
+   "T_days": 21,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-09",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-10",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-11",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-12",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-14",
+   "T_days": 6,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-21",
+   "T_days": 13,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-08",
+   "expiry": "2026-08-28",
+   "T_days": 20,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-10",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-11",
+   "T_days": 2,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-12",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-13",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-14",
+   "T_days": 5,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-21",
+   "T_days": 12,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-09",
+   "expiry": "2026-08-28",
+   "T_days": 19,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-11",
+   "T_days": 1,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-12",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-13",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-14",
+   "T_days": 4,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-21",
+   "T_days": 11,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-10",
+   "expiry": "2026-08-28",
+   "T_days": 18,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-12",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-13",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-14",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-15",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-21",
+   "T_days": 10,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-08-28",
+   "T_days": 17,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-11",
+   "expiry": "2026-09-25",
+   "T_days": 45,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-13",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-14",
+   "T_days": 2,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-15",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-16",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-21",
+   "T_days": 9,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-08-28",
+   "T_days": 16,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-12",
+   "expiry": "2026-09-25",
+   "T_days": 44,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-14",
+   "T_days": 1,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-15",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-16",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-17",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-21",
+   "T_days": 8,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-08-28",
+   "T_days": 15,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-13",
+   "expiry": "2026-09-25",
+   "T_days": 43,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-15",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-16",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-17",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-18",
+   "T_days": 4,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-21",
+   "T_days": 7,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-08-28",
+   "T_days": 14,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-09-04",
+   "T_days": 21,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-14",
+   "expiry": "2026-09-25",
+   "T_days": 42,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-16",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-17",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-18",
+   "T_days": 3,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-19",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-21",
+   "T_days": 6,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-08-28",
+   "T_days": 13,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-09-04",
+   "T_days": 20,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-15",
+   "expiry": "2026-09-25",
+   "T_days": 41,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-17",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-18",
+   "T_days": 2,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-19",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-20",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-21",
+   "T_days": 5,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-08-28",
+   "T_days": 12,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-09-04",
+   "T_days": 19,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-16",
+   "expiry": "2026-09-25",
+   "T_days": 40,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-08-18",
+   "T_days": 1,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-08-19",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-08-20",
+   "T_days": 3,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-08-21",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-08-28",
+   "T_days": 11,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-09-04",
+   "T_days": 18,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-17",
+   "expiry": "2026-09-25",
+   "T_days": 39,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-08-19",
+   "T_days": 1,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-08-20",
+   "T_days": 2,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-08-21",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-08-22",
+   "T_days": 4,
+   "n_strikes": 21
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-08-28",
+   "T_days": 10,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-09-04",
+   "T_days": 17,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-18",
+   "expiry": "2026-09-25",
+   "T_days": 38,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-08-21",
+   "T_days": 1,
+   "n_strikes": 31
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-08-22",
+   "T_days": 2,
+   "n_strikes": 36
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-08-23",
+   "T_days": 3,
+   "n_strikes": 37
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-08-24",
+   "T_days": 4,
+   "n_strikes": 28
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-08-28",
+   "T_days": 8,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-09-04",
+   "T_days": 15,
+   "n_strikes": 23
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-09-11",
+   "T_days": 22,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-20",
+   "expiry": "2026-09-25",
+   "T_days": 36,
+   "n_strikes": 60
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-08-22",
+   "T_days": 1,
+   "n_strikes": 44
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-08-23",
+   "T_days": 2,
+   "n_strikes": 46
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-08-24",
+   "T_days": 3,
+   "n_strikes": 39
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-08-25",
+   "T_days": 4,
+   "n_strikes": 28
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-08-28",
+   "T_days": 7,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-09-04",
+   "T_days": 14,
+   "n_strikes": 28
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-09-11",
+   "T_days": 21,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-21",
+   "expiry": "2026-09-25",
+   "T_days": 35,
+   "n_strikes": 65
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-08-23",
+   "T_days": 1,
+   "n_strikes": 47
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-08-24",
+   "T_days": 2,
+   "n_strikes": 40
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-08-25",
+   "T_days": 3,
+   "n_strikes": 29
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-08-26",
+   "T_days": 4,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-08-28",
+   "T_days": 6,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-09-04",
+   "T_days": 13,
+   "n_strikes": 29
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-09-11",
+   "T_days": 20,
+   "n_strikes": 26
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-22",
+   "expiry": "2026-09-25",
+   "T_days": 34,
+   "n_strikes": 65
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-08-24",
+   "T_days": 1,
+   "n_strikes": 40
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-08-25",
+   "T_days": 2,
+   "n_strikes": 29
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-08-26",
+   "T_days": 3,
+   "n_strikes": 25
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-08-27",
+   "T_days": 4,
+   "n_strikes": 27
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-08-28",
+   "T_days": 5,
+   "n_strikes": 49
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-09-04",
+   "T_days": 12,
+   "n_strikes": 29
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-09-11",
+   "T_days": 19,
+   "n_strikes": 26
+  },
+  {
+   "ccy": "BTC",
+   "snapshot_date": "2026-08-23",
+   "expiry": "2026-09-25",
+   "T_days": 33,
+   "n_strikes": 65
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-04",
+   "T_days": 1,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-05",
+   "T_days": 2,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-06",
+   "T_days": 3,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-07",
+   "T_days": 4,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-10",
+   "T_days": 7,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-17",
+   "T_days": 14,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-03",
+   "expiry": "2026-07-31",
+   "T_days": 28,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-05",
+   "T_days": 1,
+   "n_strikes": 19
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-06",
+   "T_days": 2,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-07",
+   "T_days": 3,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-10",
+   "T_days": 6,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-17",
+   "T_days": 13,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-04",
+   "expiry": "2026-07-31",
+   "T_days": 27,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-06",
+   "T_days": 1,
+   "n_strikes": 18
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-07",
+   "T_days": 2,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-08",
+   "T_days": 3,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-10",
+   "T_days": 5,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-17",
+   "T_days": 12,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-05",
+   "expiry": "2026-07-31",
+   "T_days": 26,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-07",
+   "T_days": 1,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-08",
+   "T_days": 2,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-09",
+   "T_days": 3,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-10",
+   "T_days": 4,
+   "n_strikes": 20
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-17",
+   "T_days": 11,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-06",
+   "expiry": "2026-07-31",
+   "T_days": 25,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-08",
+   "T_days": 1,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-09",
+   "T_days": 2,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-10",
+   "T_days": 3,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-17",
+   "T_days": 10,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-07",
+   "expiry": "2026-07-31",
+   "T_days": 24,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-09",
+   "T_days": 1,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-10",
+   "T_days": 2,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-11",
+   "T_days": 3,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-17",
+   "T_days": 9,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-24",
+   "T_days": 16,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-08",
+   "expiry": "2026-07-31",
+   "T_days": 23,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-10",
+   "T_days": 1,
+   "n_strikes": 24
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-11",
+   "T_days": 2,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-12",
+   "T_days": 3,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-17",
+   "T_days": 8,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-24",
+   "T_days": 15,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-09",
+   "expiry": "2026-07-31",
+   "T_days": 22,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-11",
+   "T_days": 1,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-12",
+   "T_days": 2,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-13",
+   "T_days": 3,
+   "n_strikes": 15
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-17",
+   "T_days": 7,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-24",
+   "T_days": 14,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-10",
+   "expiry": "2026-07-31",
+   "T_days": 21,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-12",
+   "T_days": 1,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-13",
+   "T_days": 2,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-14",
+   "T_days": 3,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-17",
+   "T_days": 6,
+   "n_strikes": 22
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-24",
+   "T_days": 13,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-11",
+   "expiry": "2026-07-31",
+   "T_days": 20,
+   "n_strikes": 42
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-13",
+   "T_days": 1,
+   "n_strikes": 17
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-14",
+   "T_days": 2,
+   "n_strikes": 16
+  },
+  {
+   "ccy": "ETH",
+   "snapshot_date": "2026-07-12",
+   "expiry": "2026-07-15",
+   "T_days": 3,
+   "n_strikes": 16
+  }
+ ],
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

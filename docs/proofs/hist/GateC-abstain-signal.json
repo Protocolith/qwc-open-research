@@ -1,0 +1,866 @@
+{
+ "benchmark": "Gate C: unlabelled early-alarm-rate as an ABSTAIN signal, evaluated on preregistered holdout",
+ "generated_utc": "2026-08-20T09:22:56Z",
+ "seed": 20260822,
+ "early_window_points": 500,
+ "n_pooled_pairs_with_ground_truth": 93,
+ "n_pairs_with_feature_computed": 93,
+ "split": {
+  "train_families": [
+   "CATSv2",
+   "LTDB",
+   "MGAB",
+   "MITDB",
+   "NAB",
+   "Power",
+   "SMAP",
+   "SWaT",
+   "TAO",
+   "WSD",
+   "YAHOO"
+  ],
+  "holdout_families": [
+   "Daphnet",
+   "Exathlon",
+   "IOPS",
+   "MSL",
+   "NEK",
+   "OPPORTUNITY",
+   "SED",
+   "SMD",
+   "SVDB",
+   "TODS",
+   "UCR"
+  ],
+  "n_train_pairs": 47,
+  "n_holdout_pairs": 46
+ },
+ "cutoff_selection": {
+  "grid": [
+   0.01,
+   0.02,
+   0.03,
+   0.04,
+   0.05,
+   0.06,
+   0.07,
+   0.08,
+   0.09,
+   0.1,
+   0.11,
+   0.12,
+   0.13,
+   0.14,
+   0.15,
+   0.16,
+   0.17,
+   0.18,
+   0.19,
+   0.2,
+   0.21,
+   0.22,
+   0.23,
+   0.24,
+   0.25,
+   0.26,
+   0.27,
+   0.28,
+   0.29,
+   0.3,
+   0.31,
+   0.32,
+   0.33,
+   0.34,
+   0.35,
+   0.36,
+   0.37,
+   0.38,
+   0.39,
+   0.4,
+   0.41,
+   0.42,
+   0.43,
+   0.44,
+   0.45,
+   0.46,
+   0.47,
+   0.48,
+   0.49,
+   0.5
+  ],
+  "best_cutoff": 0.05,
+  "selected_on": "train_only_never_touched_holdout"
+ },
+ "holdout_result": {
+  "n_holdout_pairs": 46,
+  "n_truly_bad": 32,
+  "n_truly_good": 14,
+  "confusion": {
+   "tp_abstained_and_was_bad": 17,
+   "fn_trusted_but_was_bad": 15,
+   "tn_trusted_and_was_good": 13,
+   "fp_abstained_but_was_good": 1
+  },
+  "coverage_of_bad_pairs": 0.5312,
+  "false_abstain_rate_on_good_pairs": 0.0714,
+  "p_fisher_exact": 0.003442
+ },
+ "verdict": "ABSTAIN-SIGNAL-WORKS",
+ "per_pair": [
+  {
+   "source_family": "CATSv2",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.3306666666666667,
+   "deviation": 0.28066666666666673,
+   "usable": false
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.34650000000000003,
+   "deviation": 0.29650000000000004,
+   "usable": false
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "Exathlon",
+   "split": "holdout",
+   "early_alarm_rate": 0.042,
+   "deviation": 0.008,
+   "usable": true
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "MSL",
+   "split": "holdout",
+   "early_alarm_rate": 0.0645,
+   "deviation": 0.014499999999999999,
+   "usable": false
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "NEK",
+   "split": "holdout",
+   "early_alarm_rate": 0.0645,
+   "deviation": 0.014499999999999999,
+   "usable": true
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "Daphnet",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "MGAB",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "Daphnet",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.422,
+   "deviation": 0.372,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MSL",
+   "split": "holdout",
+   "early_alarm_rate": 0.1275,
+   "deviation": 0.0775,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "NAB",
+   "split": "train",
+   "early_alarm_rate": 0.265,
+   "deviation": 0.21500000000000002,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "OPPORTUNITY",
+   "split": "holdout",
+   "early_alarm_rate": 0.2846666666666667,
+   "deviation": 0.2346666666666667,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SED",
+   "split": "holdout",
+   "early_alarm_rate": 0.04,
+   "deviation": 0.010000000000000002,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SVDB",
+   "split": "holdout",
+   "early_alarm_rate": 0.2995,
+   "deviation": 0.2495,
+   "usable": false
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.35200000000000004,
+   "deviation": 0.30200000000000005,
+   "usable": false
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "SWaT",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.2535,
+   "deviation": 0.20350000000000001,
+   "usable": false
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "NEK",
+   "split": "holdout",
+   "early_alarm_rate": 0.11750000000000001,
+   "deviation": 0.0675,
+   "usable": true
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "Power",
+   "split": "train",
+   "early_alarm_rate": 0.482,
+   "deviation": 0.432,
+   "usable": false
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "SWaT",
+   "split": "train",
+   "early_alarm_rate": 0.552,
+   "deviation": 0.502,
+   "usable": false
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "TAO",
+   "split": "train",
+   "early_alarm_rate": 0.093,
+   "deviation": 0.043,
+   "usable": false
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "OPPORTUNITY",
+   "split": "holdout",
+   "early_alarm_rate": 0.0445,
+   "deviation": 0.005500000000000005,
+   "usable": true
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "SMAP",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.017,
+   "deviation": 0.033,
+   "usable": true
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "MGAB",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "OPPORTUNITY",
+   "split": "holdout",
+   "early_alarm_rate": 0.36950000000000005,
+   "deviation": 0.31950000000000006,
+   "usable": false
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "SVDB",
+   "split": "holdout",
+   "early_alarm_rate": 0.35450000000000004,
+   "deviation": 0.30450000000000005,
+   "usable": false
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.32466666666666666,
+   "deviation": 0.27466666666666667,
+   "usable": false
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.4026666666666667,
+   "deviation": 0.3526666666666667,
+   "usable": false
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "Power",
+   "split": "train",
+   "early_alarm_rate": 0.548,
+   "deviation": 0.49800000000000005,
+   "usable": false
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.49266666666666664,
+   "deviation": 0.44266666666666665,
+   "usable": false
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.397,
+   "deviation": 0.34700000000000003,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.44299999999999995,
+   "deviation": 0.39299999999999996,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.429,
+   "deviation": 0.379,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SED",
+   "split": "holdout",
+   "early_alarm_rate": 0.092,
+   "deviation": 0.041999999999999996,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SWaT",
+   "split": "train",
+   "early_alarm_rate": 0.544,
+   "deviation": 0.49400000000000005,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "UCR",
+   "split": "holdout",
+   "early_alarm_rate": 0.1555,
+   "deviation": 0.1055,
+   "usable": false
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "YAHOO",
+   "split": "train",
+   "early_alarm_rate": 0.058,
+   "deviation": 0.008,
+   "usable": false
+  },
+  {
+   "source_family": "Power",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.133,
+   "deviation": 0.083,
+   "usable": false
+  },
+  {
+   "source_family": "Power",
+   "target_family": "NAB",
+   "split": "train",
+   "early_alarm_rate": 0.0275,
+   "deviation": 0.022500000000000003,
+   "usable": true
+  },
+  {
+   "source_family": "Power",
+   "target_family": "NEK",
+   "split": "holdout",
+   "early_alarm_rate": 0.0415,
+   "deviation": 0.0085,
+   "usable": true
+  },
+  {
+   "source_family": "Power",
+   "target_family": "YAHOO",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "SED",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.0215,
+   "deviation": 0.028500000000000004,
+   "usable": true
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SMAP",
+   "split": "train",
+   "early_alarm_rate": 0.0565,
+   "deviation": 0.006499999999999999,
+   "usable": true
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.393,
+   "deviation": 0.343,
+   "usable": false
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "MGAB",
+   "split": "train",
+   "early_alarm_rate": 0.0025,
+   "deviation": 0.0475,
+   "usable": false
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "Power",
+   "split": "train",
+   "early_alarm_rate": 0.462,
+   "deviation": 0.41200000000000003,
+   "usable": false
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "SVDB",
+   "split": "holdout",
+   "early_alarm_rate": 0.322,
+   "deviation": 0.272,
+   "usable": false
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.27749999999999997,
+   "deviation": 0.22749999999999998,
+   "usable": false
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "Daphnet",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.083,
+   "deviation": 0.033,
+   "usable": true
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "SWaT",
+   "split": "train",
+   "early_alarm_rate": 0.388,
+   "deviation": 0.338,
+   "usable": false
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "TAO",
+   "split": "train",
+   "early_alarm_rate": 0.008,
+   "deviation": 0.042,
+   "usable": true
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "UCR",
+   "split": "holdout",
+   "early_alarm_rate": 0.037333333333333336,
+   "deviation": 0.012666666666666666,
+   "usable": true
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "CATSv2",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.016,
+   "deviation": 0.034,
+   "usable": true
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "MGAB",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "MITDB",
+   "split": "train",
+   "early_alarm_rate": 0.1305,
+   "deviation": 0.0805,
+   "usable": false
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "NAB",
+   "split": "train",
+   "early_alarm_rate": 0.0255,
+   "deviation": 0.024500000000000004,
+   "usable": true
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "SMD",
+   "split": "holdout",
+   "early_alarm_rate": 0.023333333333333334,
+   "deviation": 0.02666666666666667,
+   "usable": true
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "TAO",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.014499999999999999,
+   "deviation": 0.035500000000000004,
+   "usable": true
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.017333333333333336,
+   "deviation": 0.03266666666666666,
+   "usable": true
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "SMD",
+   "split": "holdout",
+   "early_alarm_rate": 0.021500000000000002,
+   "deviation": 0.0285,
+   "usable": true
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "UCR",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "WSD",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "CATSv2",
+   "split": "train",
+   "early_alarm_rate": 0.062,
+   "deviation": 0.011999999999999997,
+   "usable": true
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "IOPS",
+   "split": "holdout",
+   "early_alarm_rate": 0.14049999999999999,
+   "deviation": 0.09049999999999998,
+   "usable": false
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "MGAB",
+   "split": "train",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "OPPORTUNITY",
+   "split": "holdout",
+   "early_alarm_rate": 0.21850000000000003,
+   "deviation": 0.16850000000000004,
+   "usable": false
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "Power",
+   "split": "train",
+   "early_alarm_rate": 0.418,
+   "deviation": 0.368,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "CATSv2",
+   "split": "train",
+   "early_alarm_rate": 0.016,
+   "deviation": 0.034,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "Daphnet",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "LTDB",
+   "split": "train",
+   "early_alarm_rate": 0.2075,
+   "deviation": 0.15749999999999997,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "MSL",
+   "split": "holdout",
+   "early_alarm_rate": 0.059,
+   "deviation": 0.008999999999999994,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "NEK",
+   "split": "holdout",
+   "early_alarm_rate": 0.0515,
+   "deviation": 0.0014999999999999944,
+   "usable": true
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SED",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": false
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SMAP",
+   "split": "train",
+   "early_alarm_rate": 0.0765,
+   "deviation": 0.026499999999999996,
+   "usable": true
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TAO",
+   "split": "train",
+   "early_alarm_rate": 0.002,
+   "deviation": 0.048,
+   "usable": true
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.0,
+   "deviation": 0.05,
+   "usable": true
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "Exathlon",
+   "split": "holdout",
+   "early_alarm_rate": 0.0925,
+   "deviation": 0.042499999999999996,
+   "usable": false
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "SMD",
+   "split": "holdout",
+   "early_alarm_rate": 0.276,
+   "deviation": 0.22600000000000003,
+   "usable": false
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "TODS",
+   "split": "holdout",
+   "early_alarm_rate": 0.437,
+   "deviation": 0.387,
+   "usable": false
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "OPPORTUNITY",
+   "split": "holdout",
+   "early_alarm_rate": 0.2965,
+   "deviation": 0.2465,
+   "usable": false
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SED",
+   "split": "holdout",
+   "early_alarm_rate": 0.04,
+   "deviation": 0.010000000000000002,
+   "usable": false
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SMD",
+   "split": "holdout",
+   "early_alarm_rate": 0.259,
+   "deviation": 0.20900000000000002,
+   "usable": false
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "TAO",
+   "split": "train",
+   "early_alarm_rate": 0.056999999999999995,
+   "deviation": 0.006999999999999992,
+   "usable": true
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "UCR",
+   "split": "holdout",
+   "early_alarm_rate": 0.11066666666666668,
+   "deviation": 0.060666666666666674,
+   "usable": false
+  }
+ ],
+ "notes": "Feature (early_alarm_rate) is computed from unlabelled target-stream behaviour only, using the threshold Gate B already fixed at calibration time — no target labels are read before the ABSTAIN decision. Ground truth (usable) and cutoff selection are strictly separated: cutoff is chosen on TRAIN pairs only, evaluated once on untouched HOLDOUT pairs.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

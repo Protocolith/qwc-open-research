@@ -1,0 +1,342 @@
+{
+ "law": "H10-density-vs-replacements",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "NO-IMPROVEMENT",
+ "n_series": 36,
+ "holdout": 0.3,
+ "metric": "out-of-sample mean log-likelihood per observation (nats)",
+ "mean_gain_vs_BM": {
+  "gauss": 0.0,
+  "student": 0.5945,
+  "empirical-F": -4.6418,
+  "ewma+gauss": 0.0777,
+  "ewma+student": 0.3924,
+  "ewma+empirical-F": -4.7306
+ },
+ "median_gain_vs_BM": {
+  "gauss": 0.0,
+  "student": 0.0416,
+  "empirical-F": 0.018,
+  "ewma+gauss": 0.0345,
+  "ewma+student": 0.0902,
+  "ewma+empirical-F": 0.061
+ },
+ "ours_vs_BM": {
+  "delta": -4.6418,
+  "ci95": [
+   -12.4114,
+   0.0433
+  ],
+  "p": 0.047779093438293785
+ },
+ "ours_vs_strong_standard": {
+  "delta": -5.1231,
+  "ci95": [
+   -14.663,
+   -0.0114
+  ],
+  "p": 0.2030111110652797
+ },
+ "ours_vs_riskmetrics": {
+  "delta": -4.8083,
+  "ci95": [
+   -14.0512,
+   0.0424
+  ],
+  "p": 0.002783855190500617
+ },
+ "best_model": "ewma+student",
+ "per_series": {
+  "fin_SPX_1d": {
+   "gauss": 2.8794973073550496,
+   "student": 3.1425996010704083,
+   "empirical-F": 2.7539345019951744,
+   "ewma+gauss": 3.224472116577238,
+   "ewma+student": 3.2645308599585876,
+   "ewma+empirical-F": 3.241759442829452
+  },
+  "fin_NIKKEI_1d": {
+   "gauss": 2.69324414340586,
+   "student": 2.834000370346498,
+   "empirical-F": 2.6189901955145363,
+   "ewma+gauss": 2.9015966221506786,
+   "ewma+student": 2.9302815223509904,
+   "ewma+empirical-F": 2.9330037865706604
+  },
+  "fin_GOLD_1d": {
+   "gauss": 2.9853310646822004,
+   "student": 3.125912358706995,
+   "empirical-F": 2.945022073774224,
+   "ewma+gauss": 3.0885424654134916,
+   "ewma+student": 3.159673617287354,
+   "ewma+empirical-F": 3.0957734936140935
+  },
+  "fin_WTI_1d": {
+   "gauss": 1.8887624927781566,
+   "student": 2.233384831986529,
+   "empirical-F": -0.011742180908965505,
+   "ewma+gauss": 2.2446367894541104,
+   "ewma+student": 2.2980253293590067,
+   "ewma+empirical-F": 2.275266462191826
+  },
+  "fin_FTSE_1d": {
+   "gauss": 3.2159046520225245,
+   "student": 3.3397547484508032,
+   "empirical-F": 3.3357237415021563,
+   "ewma+gauss": 3.3781697461320697,
+   "ewma+student": 3.412991595564598,
+   "ewma+empirical-F": 3.290524512473729
+  },
+  "fin_DAX_1d": {
+   "gauss": 2.974360685319425,
+   "student": 3.082907673800915,
+   "empirical-F": 3.0755748442620625,
+   "ewma+gauss": 3.122298427381477,
+   "ewma+student": 3.156198796764235,
+   "ewma+empirical-F": 3.1390050220611028
+  },
+  "non_berlin_cloud_cover_mean": {
+   "gauss": -4.7148405303418555,
+   "student": -4.710384266730371,
+   "empirical-F": -4.697215140531705,
+   "ewma+gauss": -4.72526745534613,
+   "ewma+student": -4.7167054042571595,
+   "ewma+empirical-F": -4.706472082557624
+  },
+  "non_berlin_et0_fao_evapotranspiration": {
+   "gauss": -1.2178587327429864,
+   "student": -1.0795955234589696,
+   "empirical-F": -1.1351403775788802,
+   "ewma+gauss": -0.9643058794029524,
+   "ewma+student": -0.9137647186146163,
+   "ewma+empirical-F": -0.9104994516793122
+  },
+  "non_berlin_precipitation_sum": {
+   "gauss": -2.906702622499827,
+   "student": 5.1303065963828125,
+   "empirical-F": -2.5505456166183236,
+   "ewma+gauss": -3.002813594902781,
+   "ewma+student": -1.5680618233528996,
+   "ewma+empirical-F": -18.742993634089014
+  },
+  "non_berlin_relative_humidity_2m_mean": {
+   "gauss": -3.5535234623656486,
+   "student": -3.5298869007708715,
+   "empirical-F": -3.5257671925546408,
+   "ewma+gauss": -3.543903264321276,
+   "ewma+student": -3.520669695269503,
+   "ewma+empirical-F": -3.5170540175477125
+  },
+  "non_berlin_shortwave_radiation_sum": {
+   "gauss": -2.860661713972961,
+   "student": -2.779798673942264,
+   "empirical-F": -2.775312642350335,
+   "ewma+gauss": -2.6645292541581145,
+   "ewma+student": -2.651122155322148,
+   "ewma+empirical-F": -2.6510495286025226
+  },
+  "non_berlin_soil_moisture_0_to_7cm_mean": {
+   "gauss": 2.397045503556766,
+   "student": 2.649760242006189,
+   "empirical-F": 2.44229245811751,
+   "ewma+gauss": 2.4202552984599652,
+   "ewma+student": 2.730548227134978,
+   "ewma+empirical-F": 2.525108763967559
+  },
+  "non_berlin_soil_temperature_0_to_7cm_mean": {
+   "gauss": -1.9000857037924184,
+   "student": -1.875989863583253,
+   "empirical-F": -2.060463491759663,
+   "ewma+gauss": -1.8758400448286405,
+   "ewma+student": -1.8624272234075245,
+   "ewma+empirical-F": -1.8710752508810793
+  },
+  "non_berlin_surface_pressure_mean": {
+   "gauss": -3.1829465698327377,
+   "student": -3.1714941812423874,
+   "empirical-F": -3.1745280614987372,
+   "ewma+gauss": -3.1289645897020373,
+   "ewma+student": -3.1264341199618975,
+   "ewma+empirical-F": -3.126462690790054
+  },
+  "non_berlin_temperature_2m_mean": {
+   "gauss": -2.204921125286155,
+   "student": -2.191324175953378,
+   "empirical-F": -2.1893190396007403,
+   "ewma+gauss": -2.20464863987446,
+   "ewma+student": -2.1929194845972177,
+   "ewma+empirical-F": -2.1967245866775387
+  },
+  "non_berlin_wind_speed_10m_max": {
+   "gauss": -3.319973865794877,
+   "student": -3.31421412639305,
+   "empirical-F": -3.31466196116111,
+   "ewma+gauss": -3.3153340798104245,
+   "ewma+student": -3.310583664765708,
+   "ewma+empirical-F": -3.3096799740900398
+  },
+  "non_chicago_cloud_cover_mean": {
+   "gauss": -4.911264732789153,
+   "student": -4.9112646019676385,
+   "empirical-F": -4.897988400955561,
+   "ewma+gauss": -4.923719703076551,
+   "ewma+student": -4.923514727041703,
+   "ewma+empirical-F": -4.911159420894212
+  },
+  "non_chicago_et0_fao_evapotranspiration": {
+   "gauss": -1.4335080213024947,
+   "student": -1.3352634529823446,
+   "empirical-F": -1.3291912783854882,
+   "ewma+gauss": -1.241848790389631,
+   "ewma+student": -1.2026501780423486,
+   "ewma+empirical-F": -1.2003343596874172
+  },
+  "non_chicago_precipitation_sum": {
+   "gauss": -3.7468699923291764,
+   "student": 3.6993655081856747,
+   "empirical-F": -55.18384344685191,
+   "ewma+gauss": -3.639981541014634,
+   "ewma+student": 3.114920228372908,
+   "ewma+empirical-F": -4.008995540378694
+  },
+  "non_chicago_relative_humidity_2m_mean": {
+   "gauss": -3.7445663754048732,
+   "student": -3.7390932765426537,
+   "empirical-F": -3.740022818150503,
+   "ewma+gauss": -3.7404741447219654,
+   "ewma+student": -3.733696620987377,
+   "ewma+empirical-F": -3.735427083738007
+  },
+  "non_chicago_shortwave_radiation_sum": {
+   "gauss": -3.1510396012610955,
+   "student": -3.104242407926007,
+   "empirical-F": -3.0800614450223645,
+   "ewma+gauss": -3.071425502976411,
+   "ewma+student": -3.0586208820868532,
+   "ewma+empirical-F": -3.0440107947170465
+  },
+  "non_chicago_soil_moisture_0_to_7cm_mean": {
+   "gauss": 1.6645106410802375,
+   "student": 2.012768571101403,
+   "empirical-F": 1.928071310949054,
+   "ewma+gauss": 1.9192787617349327,
+   "ewma+student": 2.21868292107155,
+   "ewma+empirical-F": 2.225073503239672
+  },
+  "non_chicago_soil_temperature_0_to_7cm_mean": {
+   "gauss": -2.4611010366762085,
+   "student": -2.3615156093958216,
+   "empirical-F": -2.4467276303859387,
+   "ewma+gauss": -2.270576259712166,
+   "ewma+student": -2.2428755525930715,
+   "ewma+empirical-F": -2.2429702967519187
+  },
+  "non_chicago_surface_pressure_mean": {
+   "gauss": -3.1784121986335077,
+   "student": -3.1591438445516853,
+   "empirical-F": -3.157417884981264,
+   "ewma+gauss": -3.0861221539820765,
+   "ewma+student": -3.082144408263535,
+   "ewma+empirical-F": -3.0822734123203506
+  },
+  "non_chicago_temperature_2m_mean": {
+   "gauss": -2.6798685836679543,
+   "student": -2.653169958710821,
+   "empirical-F": -2.6495088715528645,
+   "ewma+gauss": -2.6356143246726447,
+   "ewma+student": -2.612699720214513,
+   "ewma+empirical-F": -2.617851471625843
+  },
+  "non_chicago_wind_speed_10m_max": {
+   "gauss": -3.566047496317141,
+   "student": -3.5588083981051732,
+   "empirical-F": -3.5606882935576523,
+   "ewma+gauss": -3.5727072691129886,
+   "ewma+student": -3.5600917979841316,
+   "ewma+empirical-F": -3.560906201679847
+  },
+  "non_sydney_cloud_cover_mean": {
+   "gauss": -4.803072314035755,
+   "student": -4.803072290515707,
+   "empirical-F": -4.797171951311632,
+   "ewma+gauss": -4.820489125183734,
+   "ewma+student": -4.819847233613861,
+   "ewma+empirical-F": -4.816026588331896
+  },
+  "non_sydney_et0_fao_evapotranspiration": {
+   "gauss": -1.4729986502163543,
+   "student": -1.440275193612128,
+   "empirical-F": -1.437530087418807,
+   "ewma+gauss": -1.4319056591942574,
+   "ewma+student": -1.409918934431068,
+   "ewma+empirical-F": -1.4077136644634927
+  },
+  "non_sydney_precipitation_sum": {
+   "gauss": -3.7742257747644414,
+   "student": -0.5962771052132039,
+   "empirical-F": -119.03619356510663,
+   "ewma+gauss": -3.7711436860074796,
+   "ewma+student": -2.270689248470476,
+   "ewma+empirical-F": -162.0791497681106
+  },
+  "non_sydney_relative_humidity_2m_mean": {
+   "gauss": -3.7643912951106047,
+   "student": -3.737825626994588,
+   "empirical-F": -3.746035725586813,
+   "ewma+gauss": -3.7503119571400094,
+   "ewma+student": -3.7242387597123363,
+   "ewma+empirical-F": -3.718513183167953
+  },
+  "non_sydney_shortwave_radiation_sum": {
+   "gauss": -2.9456491419063755,
+   "student": -2.903080033716955,
+   "empirical-F": -2.8846336794414293,
+   "ewma+gauss": -2.8944673179765106,
+   "ewma+student": -2.8577196602512145,
+   "ewma+empirical-F": -2.8456644561975133
+  },
+  "non_sydney_soil_moisture_0_to_7cm_mean": {
+   "gauss": 2.144122946343321,
+   "student": 2.3613166626233637,
+   "empirical-F": 2.438438473062745,
+   "ewma+gauss": 2.0712112551701276,
+   "ewma+student": 2.4228783482372744,
+   "ewma+empirical-F": 2.518075730900407
+  },
+  "non_sydney_soil_temperature_0_to_7cm_mean": {
+   "gauss": -1.900141842872976,
+   "student": -1.861425126636019,
+   "empirical-F": -1.8540780524389122,
+   "ewma+gauss": -1.8721594743702403,
+   "ewma+student": -1.8373733355158455,
+   "ewma+empirical-F": -1.8459025401153615
+  },
+  "non_sydney_surface_pressure_mean": {
+   "gauss": -2.9062835906040267,
+   "student": -2.906448841014914,
+   "empirical-F": -2.9102452248885973,
+   "ewma+gauss": -2.913291982776714,
+   "ewma+student": -2.91204225178771,
+   "ewma+empirical-F": -2.9292321310727143
+  },
+  "non_sydney_temperature_2m_mean": {
+   "gauss": -2.143069569129456,
+   "student": -2.102371170849758,
+   "empirical-F": -2.0959374532502,
+   "ewma+gauss": -2.123680650080203,
+   "ewma+student": -2.0926715059935854,
+   "ewma+empirical-F": -2.0830910798765427
+  },
+  "non_sydney_wind_speed_10m_max": {
+   "gauss": -3.398553893255884,
+   "student": -3.3846673187504295,
+   "empirical-F": -3.401735919006972,
+   "ewma+gauss": -3.388327157798464,
+   "ewma+student": -3.3776965827634338,
+   "ewma+empirical-F": -3.3855088331432026
+  }
+ },
+ "notes": "Our density is not even better than an unconditional Gaussian out of sample (-4.6418).",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

@@ -1,0 +1,8 @@
+{
+ "lambda_lower": 0.21505376344086022,
+ "lambda_upper": 0.16487455197132617,
+ "nu_symmetric_core": 4.56346883143384,
+ "downside_excess": 0.05017921146953405,
+ "basket_left_df": 1.8314287205202502,
+ "basket_right_df": 2.172665451755863
+}

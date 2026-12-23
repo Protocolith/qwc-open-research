@@ -1,0 +1,48 @@
+{
+ "law": "H1-nonfinancial-niche",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "NO-DIFFERENCE",
+ "results": {
+  "financial": {
+   "means": {
+    "QWC (one law)": 0.6696148148148148,
+    "z-score": 0.3992225925925926,
+    "variance detector": 0.5135799074074074,
+    "fixed threshold": 0.3992225925925926
+   },
+   "n_runs": 60,
+   "gap_mean": 0.13306277777777778,
+   "gap_ci95": [
+    0.0804,
+    0.186
+   ],
+   "wilcoxon_p": 4.2573354094714135e-05,
+   "win_rate": 0.7166666666666667,
+   "advantage_pct": 30.38,
+   "best_standard": 0.5136
+  },
+  "nonfinancial": {
+   "means": {
+    "QWC (one law)": 0.7355215555555555,
+    "z-score": 0.43674614814814827,
+    "variance detector": 0.5576738518518518,
+    "fixed threshold": 0.43674614814814827
+   },
+   "n_runs": 300,
+   "gap_mean": 0.13132555555555556,
+   "gap_ci95": [
+    0.1123,
+    0.151
+   ],
+   "wilcoxon_p": 3.899409553856129e-28,
+   "win_rate": 0.77,
+   "advantage_pct": 31.89,
+   "best_standard": 0.5577
+  }
+ },
+ "n_financial": 6,
+ "n_nonfinancial": 30,
+ "notes": "The niche is not wider on non-financial data (+0.131 against +0.133 on financial data). There is an advantage, but it is the same; no reason to change the target domain.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

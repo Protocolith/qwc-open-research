@@ -1,0 +1,59 @@
+{
+  "generated": "2026-12-23 11:28:37",
+  "benchmark": "SKAB (Skoltech Anomaly Benchmark), changepoint (regime) task, third-party labels, real industrial pump/valve testbed",
+  "purpose": "disambiguate R4 (NAB) failure: is the claim too broad, or is the method weaker than internal checks showed",
+  "scorer_validation": {
+    "null_detector": 0.0,
+    "must_be": 0.0,
+    "perfect_detector": 99.942,
+    "must_be_2": 100.0,
+    "note": "random self-check unreliable on this small corpus (multiple-comparison bias); exact invariants used instead"
+  },
+  "experiments": 33,
+  "windows": 125,
+  "our_config": {
+    "WR": 60,
+    "WB": 180,
+    "aggregation": "max tail-probability over 8 sensors, no per-task tuning, unchanged from R4/NAB"
+  },
+  "our_scores": {
+    "standard": {
+      "score": 5.16,
+      "threshold": 0.9986684420772304
+    },
+    "reward_low_FP_rate": {
+      "score": 0.0,
+      "threshold": 1.0
+    },
+    "reward_low_FN_rate": {
+      "score": 14.15,
+      "threshold": 0.9986684420772304
+    }
+  },
+  "random_context_only": {
+    "standard": {
+      "mean": 43.43,
+      "std": 3.56,
+      "range": [
+        35.52,
+        48.79
+      ]
+    }
+  },
+  "published_leaderboard_changepoint": {
+    "MSCRED": 32.42,
+    "Isolation forest": 26.16,
+    "T-squared+Q (PCA)": 25.35,
+    "Conv-AE": 23.61,
+    "LSTM-AE": 23.51,
+    "T-squared": 19.54,
+    "MSET": 13.84,
+    "Vanilla AE": 11.41,
+    "Vanilla LSTM": 11.31,
+    "null": 0.0,
+    "ArimaFD": -0.09
+  },
+  "our_rank": 10,
+  "of": 12,
+  "verdict_text": "STILL AT THE BOTTOM OF THE TABLE even on regime labels"
+}

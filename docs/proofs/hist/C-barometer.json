@@ -1,0 +1,49 @@
+{
+ "law": "C-barometer",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "rolling_downside_dependence_spikes",
+  "spikes": [
+   "2022-05 LUNA",
+   "2022-02 war",
+   "2024-08 yen-carry"
+  ],
+  "z": 2.2,
+  "causal_predictive": "Spearman +0.05 / AUC 0.475 = chance (NO statistical leading power; coincident)",
+  "asym_structural": "calm+0.10~stress+0.08",
+  "clayton_theta": 1.25
+ },
+ "bm_control": {
+  "value": "no spikes / symmetric"
+ },
+ "verdict": "PASS",
+ "status": "proven-outofmodel; original-panel-lost",
+ "n": 26303,
+ "notes": "third pillar C dynamics: rolling lambda_lower (crash-together) spikes at REAL crises (LUNA 2022-05, war 2022-02, yen-carry 2024-08), out-of-model -> systemic barometer. CAUSAL statistical test (whole panel): lambda_lower does NOT predict future joint drawdown (Spearman 0.05, AUC 0.475 ~ chance) -> COINCIDENT real-time monitor, NOT leading. The single Aug-2024 pre-rise did not generalize; 'leading' retracted honestly. Downside-asymmetry is STRUCTURAL (not stress-induced). Clayton theta~1.25 confirms downside-skew; copula = skew-t/t+Clayton.",
+ "provenance": "PROVENANCE 2026-08-09. The original panel (12 hourly crypto series from the collector) was lost together with a temporary session directory, so the numbers recorded here CANNOT BE RECHECKED. The scripts were moved to a panel kept in the repository (data/research/cpanel) and run again. The regenerated values on the market panel are clearly LOWER than the originals (clock coupling 0.615 against 0.738; co-jumps 28.6x against 42.5x; lambda 0.215 against 0.471); this is expected, because crypto assets are more strongly coupled than a diversified basket of indices and commodities. The direction of all effects is preserved, the magnitudes are not. The original numbers must NOT be cited as reproduced.",
+ "regenerated_2026_08_09": {
+  "panel": "6 indices/commodities, 5580 common dates (in-repo cpanel)",
+  "clock_synchrony": 0.615,
+  "cojump_ratio": 28.6,
+  "lambda_lower": 0.215,
+  "lambda_upper": 0.165,
+  "downside_excess": 0.05,
+  "bm_control": {
+   "lin": 0.0004,
+   "clock": 0.0444,
+   "cojump": 0.0,
+   "taildep": 0.0538
+  }
+ },
+ "reproducibility": {
+  "state": "original-panel-lost",
+  "note": "original panel of 32 crypto assets lost (session scratch storage); see regenerated_2026_08_09 and C-reproducibility.json",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "law": "C-copula-fit",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "asymmetric_copula_and_basket",
+  "t_core_nu": 3.3,
+  "downside_excess": 0.155,
+  "basket_left_df": 2.38,
+  "basket_right_df": 2.92
+ },
+ "bm_control": {
+  "value": "symmetric; basket left~right"
+ },
+ "verdict": "PASS",
+ "status": "proven; original-panel-lost",
+ "n": 26303,
+ "notes": "A1 final: copula = symmetric t-core (nu~3.3 reproduces upper lambda 0.32) + downside excess +0.16 (Clayton-like). L-CLOSE under asymmetry: basket crash-tail (left df 2.38) HEAVIER than rally-tail (right df 2.92) -> portfolio inherits downside-skew; symmetric risk models miss it. BM symmetric.",
+ "provenance": "PROVENANCE 2026-08-09. The original panel (12 hourly crypto series from the collector) was lost together with a temporary session directory, so the numbers recorded here CANNOT BE RECHECKED. The scripts were moved to a panel kept in the repository (data/research/cpanel) and run again. The regenerated values on the market panel are clearly LOWER than the originals (clock coupling 0.615 against 0.738; co-jumps 28.6x against 42.5x; lambda 0.215 against 0.471); this is expected, because crypto assets are more strongly coupled than a diversified basket of indices and commodities. The direction of all effects is preserved, the magnitudes are not. The original numbers must NOT be cited as reproduced.",
+ "regenerated_2026_08_09": {
+  "panel": "6 indices/commodities, 5580 common dates (in-repo cpanel)",
+  "clock_synchrony": 0.615,
+  "cojump_ratio": 28.6,
+  "lambda_lower": 0.215,
+  "lambda_upper": 0.165,
+  "downside_excess": 0.05,
+  "bm_control": {
+   "lin": 0.0004,
+   "clock": 0.0444,
+   "cojump": 0.0,
+   "taildep": 0.0538
+  }
+ },
+ "reproducibility": {
+  "state": "original-panel-lost",
+  "note": "original panel of 32 crypto assets lost (session scratch storage); see regenerated_2026_08_09 and C-reproducibility.json",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

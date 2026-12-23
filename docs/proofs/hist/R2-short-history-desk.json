@@ -1,0 +1,73 @@
+{
+ "law": "R2-short-history-desk",
+ "mode": "head-to-head",
+ "asof": "2026-08-15",
+ "statistic": {
+  "name": "tail_model_for_a_desk_with_only_250_days_of_history",
+  "panel": "24 credit series; target series FULLY excluded from the donor pool",
+  "at_99": {
+   "fhs-short": {
+    "breaches": 53.2,
+    "expected": 37.0,
+    "kupiec_ok": 0.208,
+    "pinball": 0.000183863135082668
+   },
+   "qwc-donor": {
+    "breaches": 44.5,
+    "expected": 37.0,
+    "kupiec_ok": 0.75,
+    "pinball": 0.00017979502463935965
+   },
+   "donor-placebo": {
+    "breaches": 42.2,
+    "expected": 37.0,
+    "kupiec_ok": 0.75,
+    "pinball": 0.00018005996035665349
+   },
+   "qwc-donor-deep": {
+    "breaches": 40.5,
+    "expected": 37.0,
+    "kupiec_ok": 0.833,
+    "pinball": 0.00017976800326952155
+   },
+   "fhs-FULL-reference": {
+    "breaches": 41.2,
+    "expected": 37.0,
+    "kupiec_ok": 1.0,
+    "pinball": 0.0001745971392026782
+   }
+  },
+  "vs_own_short_history": {
+   "competitor": "fhs-short / evt-short",
+   "series_won": 19,
+   "of": 24,
+   "wilcoxon_p": 0.000278,
+   "kupiec_ok": "75% against 21%",
+   "verdict": "BIG practical gain"
+  },
+  "vs_placebo": {
+   "competitor": "donor-placebo (donors shuffled in time)",
+   "series_won": 11,
+   "of": 24,
+   "wilcoxon_p": 0.768,
+   "verdict": "NO DIFFERENCE: the gain comes from POOLING SAMPLES, not from our law"
+  }
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "PRACTICALLY-USEFUL-BUT-NOT-OURS",
+ "status": "boundary-proven",
+ "n": 24,
+ "notes": "Theory pointed to a real and valuable practical problem: a new desk has 250 days of history, 2-3 observations lie beyond the 99% tail, and the whole standard (HS/FHS/EVT) estimates the tail shape from those points. The device \"take the scale from the own series, borrow the SHAPE from others\" works strongly: Kupiec 75% against 21%, 19 series of 24, p=0.00028. BUT A PLACEBO (the same donors SHUFFLED in time) gives EXACTLY THE SAME: 11/24, p=0.77. So plain SAMPLE POOLING does the work, and agreement in time, which our shape-transfer law predicted, adds NOTHING. The device is useful, but it is NOT OURS: any risk quant would do it. The honest verdict is no advantage. METHODOLOGICALLY this is the best example of why theory is needed and why it must not be confused with an advantage: theory led to the RIGHT PLACE, but the mechanism it claimed is not what does the work.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

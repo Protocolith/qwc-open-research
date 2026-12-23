@@ -1,0 +1,44 @@
+{
+ "law": "W1.1-LDISP-vs-HARRV",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "realized_variance_forecast_QLIKE_out_of_sample",
+  "n_series": 37,
+  "median_qlike": {
+   "L-DISP (ours)": 0.566,
+   "HAR-RV": 0.5686,
+   "EWMA": 0.5174,
+   "AR(1)": 0.6549,
+   "mean-22": 0.5492
+  },
+  "ours_vs_har": {
+   "delta": -1.7116,
+   "ci95": [
+    -4.941,
+    -0.0047
+   ],
+   "p": 0.6871866595320171,
+   "series_won": 0.432,
+   "relative_pct": -0.44
+  },
+  "best_model": "EWMA"
+ },
+ "bm_control": {
+  "value": "HAR-RV (Corsi), EWMA/RiskMetrics, AR(1), rolling mean: the models actually used to forecast RV"
+ },
+ "verdict": "PARITY",
+ "status": "boundary-proven",
+ "n": 37,
+ "notes": "Wave 1.1 of the modernization programme, chosen first because H10 showed conditional variance carries five times more of the gain than distributional shape. L-DISP states that volatility clusters but never produced a FORECAST and was never benchmarked. Turned it into a forecast (shape features on past windows added to HAR-style day/week/month terms, coefficients fitted on train only) and measured QLIKE out of sample on 37 series. Result: PARITY with HAR-RV — median QLIKE 0.5660 vs 0.5686, relative -0.4%, p=0.687, winning on only 43% of series. The modernization added nothing. SIDE FINDING worth keeping: plain EWMA (RiskMetrics, lambda=0.94) beats BOTH on median QLIKE (0.5174) while being far simpler — on this panel the elaborate HAR machinery does not pay for itself either. That is a mildly interesting negative result about the standard, not about us. Note MSE(log) ranks differently (EWMA worst at 1.287), so the two metrics disagree — QLIKE is the appropriate one for variance forecasts and is reported as primary.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

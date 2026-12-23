@@ -1,0 +1,32 @@
+{
+ "law": "L-SCHR",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "nonlocal_subordinated_propagator",
+  "char_exponent_slope": 1.49,
+  "bm_slope": 2.0,
+  "df_flow_h1_to_h256": [
+   2.3,
+   3.5
+  ],
+  "mechanism": "non-local generator (GH/NIG char-exponent); propagator flows to Gaussian under CLT — subordinated semigroup, NOT heat kernel"
+ },
+ "bm_control": {
+  "value": "char-slope 2.00 exactly; df=inf all horizons (scale-invariant Gaussian heat kernel)"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 96000,
+ "notes": "A2-final strict: transition density p(x,h) is NOT the Gaussian heat kernel. (SCHR-1) characteristic exponent psi(xi)=-log|phi(xi)| is SUB-QUADRATIC: log-log slope 1.49 vs BM exactly 2.00 => generator is non-local pseudo-differential (GH/NIG), not the local Laplacian. (SCHR-2) the propagator FLOWS to Gaussian under aggregation, df(h) rises 2.3->3.5 over h=1..256, whereas BM is scale-invariant Gaussian (df=inf all h) => subordinated convolution semigroup. Heat kernel rejected. Upgrades old 'BM-in-business-time approximation'. See a2_lschr_strict.py.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

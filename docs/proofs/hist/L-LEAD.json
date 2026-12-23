@@ -1,0 +1,35 @@
+{
+ "law": "L-LEAD",
+ "mode": "HIST",
+ "asof": "2026-08-08",
+ "statistic": {
+  "name": "shape_score_predicts_tail_move_auc",
+  "median_auc_by_horizon": {
+   "1": 0.525,
+   "3": 0.517,
+   "5": 0.514,
+   "10": 0.513,
+   "20": 0.5
+  },
+  "best": 0.525,
+  "volatility_baseline_best": 0.76
+ },
+ "bm_control": {
+  "value": 0.529,
+  "note": "~0.5, no false positives"
+ },
+ "verdict": "REFUTED",
+ "status": "boundary-proven",
+ "n": 57208,
+ "notes": "Shape change does NOT lead large moves. Best median AUC 0.525 (coin level) vs 0.760 for plain rolling volatility. Direction of the finding is unambiguous and BM-control is clean. Consequence: QWC is NOT an early-warning product for large moves. This closes an expensive direction before investing in it.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

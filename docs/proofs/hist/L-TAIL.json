@@ -1,0 +1,27 @@
+{
+ "law": "L-TAIL",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "tail_asymmetry_bootstrap",
+  "value": "7/32 asymmetric",
+  "method": "Hill_L-Hill_R CI"
+ },
+ "bm_control": {
+  "value": "symmetric"
+ },
+ "verdict": "PASS",
+ "status": "proven-conditional",
+ "n": 78462,
+ "notes": "tail asymmetry detected where present (7/32, ~22%); most crypto tails symmetric. Measured everywhere; conditional law, not universal. Complete.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

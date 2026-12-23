@@ -1,0 +1,2241 @@
+{
+  "benchmark": "Gate D: label-free prediction that a deployed foreign model has become invalid",
+  "generated_utc": "2026-12-23T09:14:44Z",
+  "preregistration": {
+    "seed": 20260821,
+    "n_pairs": 120,
+    "pairs": [
+      {
+        "source_family": "TODS",
+        "target_family": "CATSv2"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "NAB"
+      },
+      {
+        "source_family": "WSD",
+        "target_family": "SMD"
+      },
+      {
+        "source_family": "NEK",
+        "target_family": "WSD"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "Exathlon"
+      },
+      {
+        "source_family": "MSL",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "LTDB",
+        "target_family": "IOPS"
+      },
+      {
+        "source_family": "SMAP",
+        "target_family": "WSD"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "IOPS"
+      },
+      {
+        "source_family": "NAB",
+        "target_family": "SVDB"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "CATSv2"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "CATSv2"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "NAB"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "SMAP"
+      },
+      {
+        "source_family": "SMAP",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "LTDB",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "CATSv2"
+      },
+      {
+        "source_family": "SWaT",
+        "target_family": "WSD"
+      },
+      {
+        "source_family": "SED",
+        "target_family": "SMAP"
+      },
+      {
+        "source_family": "OPPORTUNITY",
+        "target_family": "SED"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "MSL",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "WSD",
+        "target_family": "Exathlon"
+      },
+      {
+        "source_family": "NEK",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "OPPORTUNITY",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "OPPORTUNITY",
+        "target_family": "UCR"
+      },
+      {
+        "source_family": "YAHOO",
+        "target_family": "SMD"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "NAB",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "TAO"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "CATSv2",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "NAB"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "WSD"
+      },
+      {
+        "source_family": "SMD",
+        "target_family": "TAO"
+      },
+      {
+        "source_family": "SWaT",
+        "target_family": "SMD"
+      },
+      {
+        "source_family": "MITDB",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "NAB",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "SMD",
+        "target_family": "IOPS"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "Exathlon",
+        "target_family": "MGAB"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "Daphnet"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "TAO"
+      },
+      {
+        "source_family": "SMD",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "SMAP",
+        "target_family": "MGAB"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "MGAB"
+      },
+      {
+        "source_family": "YAHOO",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "TAO"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "SMAP",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "OPPORTUNITY",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "TAO"
+      },
+      {
+        "source_family": "SMD",
+        "target_family": "Daphnet"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "YAHOO"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "IOPS"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "NAB"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "SED",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "SVDB"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "MGAB"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "IOPS"
+      },
+      {
+        "source_family": "NEK",
+        "target_family": "TODS"
+      },
+      {
+        "source_family": "OPPORTUNITY",
+        "target_family": "YAHOO"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "MITDB",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "YAHOO"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "Stock"
+      },
+      {
+        "source_family": "NEK",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "SMD",
+        "target_family": "SMAP"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "Daphnet"
+      },
+      {
+        "source_family": "WSD",
+        "target_family": "SMAP"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "WSD"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "LTDB",
+        "target_family": "SED"
+      },
+      {
+        "source_family": "Exathlon",
+        "target_family": "OPPORTUNITY"
+      },
+      {
+        "source_family": "YAHOO",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "Power",
+        "target_family": "Exathlon"
+      },
+      {
+        "source_family": "UCR",
+        "target_family": "SED"
+      },
+      {
+        "source_family": "Stock",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "MITDB",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "Daphnet",
+        "target_family": "CATSv2"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "Stock"
+      },
+      {
+        "source_family": "IOPS",
+        "target_family": "YAHOO"
+      },
+      {
+        "source_family": "MGAB",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "NAB",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "YAHOO"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "MSL"
+      },
+      {
+        "source_family": "SED",
+        "target_family": "UCR"
+      },
+      {
+        "source_family": "SWaT",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "Exathlon",
+        "target_family": "Power"
+      },
+      {
+        "source_family": "YAHOO",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "WSD",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "NAB",
+        "target_family": "SWaT"
+      },
+      {
+        "source_family": "TODS",
+        "target_family": "MGAB"
+      },
+      {
+        "source_family": "SMAP",
+        "target_family": "UCR"
+      },
+      {
+        "source_family": "WSD",
+        "target_family": "LTDB"
+      },
+      {
+        "source_family": "SVDB",
+        "target_family": "NEK"
+      },
+      {
+        "source_family": "TAO",
+        "target_family": "SMD"
+      },
+      {
+        "source_family": "NEK",
+        "target_family": "MITDB"
+      },
+      {
+        "source_family": "LTDB",
+        "target_family": "Daphnet"
+      }
+    ],
+    "hypothesis": "The QWC self-normalised shape distance predicts real degradation of a deployed forecasting model, measured across genuinely different data sources, better than PSI and KS.",
+    "primary_metric": "Spearman correlation between detector score and actual skill drop",
+    "win_criterion": "QWC's Spearman rho exceeds BOTH PSI's and KS's, and the bootstrap 95% CI of each difference excludes zero.",
+    "mechanism_control": "raw-wasserstein (same distance, no self-normalisation): if QWC wins and this does not, the advantage is attributable to dimensionless construction rather than to the choice of distance.",
+    "no_synthetic_drift": true
+  },
+  "protocol": {
+    "n_lags": 8,
+    "ridge_alpha": 1.0,
+    "calib_points": 3000,
+    "target_points": 3000,
+    "series_per_family": 2,
+    "model": "ridge on lag features, per-series standardisation from causal source prefix",
+    "ground_truth": "skill vs persistence baseline; degradation = skill_source - skill_target"
+  },
+  "n_scored_pairs": 120,
+  "n_pairs_model_became_worthless": 110,
+  "median_real_skill_drop": 6.6632,
+  "detectors": {
+    "QWC-shape": {
+      "spearman_rho": 0.1483,
+      "spearman_p": 0.106,
+      "auc_worthless": 0.6482
+    },
+    "PSI": {
+      "spearman_rho": 0.5369,
+      "spearman_p": 2.59e-10,
+      "auc_worthless": 0.6277
+    },
+    "KS": {
+      "spearman_rho": 0.3612,
+      "spearman_p": 5.05e-05,
+      "auc_worthless": 0.5441
+    },
+    "raw-wasserstein": {
+      "spearman_rho": -0.1531,
+      "spearman_p": 0.095,
+      "auc_worthless": 0.4118
+    }
+  },
+  "comparisons_vs_competitors": {
+    "PSI": {
+      "delta_rho": -0.3843,
+      "ci95": [
+        -0.6111,
+        -0.1537
+      ],
+      "excludes_zero": true
+    },
+    "KS": {
+      "delta_rho": -0.215,
+      "ci95": [
+        -0.4478,
+        0.023
+      ],
+      "excludes_zero": false
+    }
+  },
+  "mechanism_control": {
+    "raw-wasserstein": {
+      "delta_rho": 0.2994,
+      "ci95": [
+        -0.0099,
+        0.5966
+      ],
+      "excludes_zero": false
+    }
+  },
+  "verdict": "NO-ADVANTAGE",
+  "notes": "QWC does not predict foreign-model degradation better than the standard detectors.",
+  "per_pair": [
+    {
+      "source_family": "TODS",
+      "target_family": "CATSv2",
+      "skill_source": 0.7819,
+      "skill_target": -29.2984,
+      "degradation": 30.0804,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.173827,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 9.021977
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "NAB",
+      "skill_source": 0.6241,
+      "skill_target": -1.0934,
+      "degradation": 1.7175,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.269057,
+        "PSI": 11.427076,
+        "KS": 0.977333,
+        "raw-wasserstein": 30.560389
+      }
+    },
+    {
+      "source_family": "WSD",
+      "target_family": "SMD",
+      "skill_source": 0.4106,
+      "skill_target": -920218.5612,
+      "degradation": 920218.9717,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.25337,
+        "PSI": 12.441835,
+        "KS": 1.0,
+        "raw-wasserstein": 2.780972
+      }
+    },
+    {
+      "source_family": "NEK",
+      "target_family": "WSD",
+      "skill_source": -146.6933,
+      "skill_target": -0.5751,
+      "degradation": -146.1182,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.694622,
+        "PSI": 2.457973,
+        "KS": 0.999667,
+        "raw-wasserstein": 2520.382847
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "Exathlon",
+      "skill_source": 0.5183,
+      "skill_target": -316.8452,
+      "degradation": 317.3635,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.38826,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 26926433.764122
+      }
+    },
+    {
+      "source_family": "MSL",
+      "target_family": "LTDB",
+      "skill_source": 0.5242,
+      "skill_target": -9.1639,
+      "degradation": 9.6881,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.459252,
+        "PSI": 9.039055,
+        "KS": 0.63,
+        "raw-wasserstein": 0.947461
+      }
+    },
+    {
+      "source_family": "LTDB",
+      "target_family": "IOPS",
+      "skill_source": 0.6401,
+      "skill_target": -1.6803,
+      "degradation": 2.3204,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.622221,
+        "PSI": 12.412141,
+        "KS": 0.991,
+        "raw-wasserstein": 1.752901
+      }
+    },
+    {
+      "source_family": "SMAP",
+      "target_family": "WSD",
+      "skill_source": 0.9809,
+      "skill_target": -0.1062,
+      "degradation": 1.0871,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.209793,
+        "PSI": 11.849984,
+        "KS": 0.999667,
+        "raw-wasserstein": 179363.30699
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "IOPS",
+      "skill_source": 0.8913,
+      "skill_target": -0.8148,
+      "degradation": 1.7062,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.265769,
+        "PSI": 4.887458,
+        "KS": 0.536,
+        "raw-wasserstein": 1.680745
+      }
+    },
+    {
+      "source_family": "NAB",
+      "target_family": "SVDB",
+      "skill_source": 0.2973,
+      "skill_target": -202854.9703,
+      "degradation": 202855.2676,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.221589,
+        "PSI": 12.433888,
+        "KS": 1.0,
+        "raw-wasserstein": 2.096779
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "CATSv2",
+      "skill_source": 0.4998,
+      "skill_target": -5827504.8353,
+      "degradation": 5827505.3351,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.87978,
+        "PSI": 12.482009,
+        "KS": 1.0,
+        "raw-wasserstein": 1.042175
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "CATSv2",
+      "skill_source": 0.047,
+      "skill_target": -6591.2151,
+      "degradation": 6591.2621,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.615184,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.200742
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "MSL",
+      "skill_source": 0.4423,
+      "skill_target": -571939.1773,
+      "degradation": 571939.6196,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.69114,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.730205
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "NAB",
+      "skill_source": 0.4342,
+      "skill_target": 0.1892,
+      "degradation": 0.245,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.211438,
+        "PSI": 9.005369,
+        "KS": 0.908333,
+        "raw-wasserstein": 22.049848
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "SMAP",
+      "skill_source": 0.047,
+      "skill_target": -16156.9298,
+      "degradation": 16156.9769,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.374264,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.20064
+      }
+    },
+    {
+      "source_family": "SMAP",
+      "target_family": "Power",
+      "skill_source": 0.9809,
+      "skill_target": -4.6214,
+      "degradation": 5.6022,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.338936,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 43667.386349
+      }
+    },
+    {
+      "source_family": "LTDB",
+      "target_family": "SWaT",
+      "skill_source": 0.6401,
+      "skill_target": -4.9671,
+      "degradation": 5.6072,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.493359,
+        "PSI": 12.412141,
+        "KS": 0.951,
+        "raw-wasserstein": 1.102042
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "NEK",
+      "skill_source": 0.1121,
+      "skill_target": -46583.7806,
+      "degradation": 46583.8927,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.660115,
+        "PSI": 12.50583,
+        "KS": 1.0,
+        "raw-wasserstein": 4.083712
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "CATSv2",
+      "skill_source": 0.4423,
+      "skill_target": -2695541.7798,
+      "degradation": 2695542.2221,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.645545,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.689015
+      }
+    },
+    {
+      "source_family": "SWaT",
+      "target_family": "WSD",
+      "skill_source": 0.0989,
+      "skill_target": -4.2762,
+      "degradation": 4.3751,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.225817,
+        "PSI": 11.131431,
+        "KS": 0.999667,
+        "raw-wasserstein": 99938.379479
+      }
+    },
+    {
+      "source_family": "SED",
+      "target_family": "SMAP",
+      "skill_source": 0.0162,
+      "skill_target": -10455.5087,
+      "degradation": 10455.525,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.374351,
+        "PSI": 10.860425,
+        "KS": 0.516144,
+        "raw-wasserstein": 0.750283
+      }
+    },
+    {
+      "source_family": "OPPORTUNITY",
+      "target_family": "SED",
+      "skill_source": -0.0643,
+      "skill_target": -0.999,
+      "degradation": 0.9347,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.397278,
+        "PSI": 7.953687,
+        "KS": 0.569333,
+        "raw-wasserstein": 1.140224
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "Power",
+      "skill_source": 0.8913,
+      "skill_target": -1.0187,
+      "degradation": 1.91,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.443557,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 3763.339141
+      }
+    },
+    {
+      "source_family": "MSL",
+      "target_family": "TODS",
+      "skill_source": 0.5242,
+      "skill_target": -50.7413,
+      "degradation": 51.2655,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.983499,
+        "PSI": 6.939389,
+        "KS": 0.502,
+        "raw-wasserstein": 4.651537
+      }
+    },
+    {
+      "source_family": "WSD",
+      "target_family": "Exathlon",
+      "skill_source": 0.4106,
+      "skill_target": -0.9316,
+      "degradation": 1.3421,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.515675,
+        "PSI": 12.410126,
+        "KS": 1.0,
+        "raw-wasserstein": 445211.39495
+      }
+    },
+    {
+      "source_family": "NEK",
+      "target_family": "Power",
+      "skill_source": -146.6933,
+      "skill_target": -2.2844,
+      "degradation": -144.4088,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 1.01431,
+        "PSI": 3.040964,
+        "KS": 1.0,
+        "raw-wasserstein": 613.97252
+      }
+    },
+    {
+      "source_family": "OPPORTUNITY",
+      "target_family": "LTDB",
+      "skill_source": -0.0643,
+      "skill_target": -8474.0507,
+      "degradation": 8473.9864,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.418004,
+        "PSI": 11.497534,
+        "KS": 0.698667,
+        "raw-wasserstein": 0.968881
+      }
+    },
+    {
+      "source_family": "OPPORTUNITY",
+      "target_family": "UCR",
+      "skill_source": -0.0643,
+      "skill_target": -13.4913,
+      "degradation": 13.427,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.3461,
+        "PSI": 6.278022,
+        "KS": 0.762667,
+        "raw-wasserstein": 1.988809
+      }
+    },
+    {
+      "source_family": "YAHOO",
+      "target_family": "SMD",
+      "skill_source": 0.4305,
+      "skill_target": -1300123.96,
+      "degradation": 1300124.3905,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.153468,
+        "PSI": 12.433856,
+        "KS": 0.576,
+        "raw-wasserstein": 0.913881
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "MITDB",
+      "skill_source": 0.4342,
+      "skill_target": -15.0934,
+      "degradation": 15.5276,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.31043,
+        "PSI": 12.466025,
+        "KS": 0.98,
+        "raw-wasserstein": 6.095886
+      }
+    },
+    {
+      "source_family": "NAB",
+      "target_family": "TODS",
+      "skill_source": 0.2973,
+      "skill_target": -100896.4586,
+      "degradation": 100896.7559,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.768245,
+        "PSI": 12.433888,
+        "KS": 1.0,
+        "raw-wasserstein": 2.096754
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "TAO",
+      "skill_source": 0.4423,
+      "skill_target": 0.4085,
+      "degradation": 0.0338,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.725553,
+        "PSI": 10.821497,
+        "KS": 0.842,
+        "raw-wasserstein": 3.791788
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "LTDB",
+      "skill_source": 0.047,
+      "skill_target": -638.7268,
+      "degradation": 638.7739,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.670599,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.20068
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "MSL",
+      "skill_source": 0.047,
+      "skill_target": -1376.9795,
+      "degradation": 1377.0266,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.32799,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.200424
+      }
+    },
+    {
+      "source_family": "CATSv2",
+      "target_family": "MITDB",
+      "skill_source": 0.9612,
+      "skill_target": 0.2824,
+      "degradation": 0.6787,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.342391,
+        "PSI": 0.8076,
+        "KS": 0.371,
+        "raw-wasserstein": 1.006367
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "MSL",
+      "skill_source": 0.4342,
+      "skill_target": -2.8642,
+      "degradation": 3.2984,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.204104,
+        "PSI": 12.466025,
+        "KS": 0.996333,
+        "raw-wasserstein": 6.288642
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "TODS",
+      "skill_source": 0.047,
+      "skill_target": -338.6235,
+      "degradation": 338.6705,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.512572,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.200351
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "NAB",
+      "skill_source": 0.1121,
+      "skill_target": -9.7064,
+      "degradation": 9.8185,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.276075,
+        "PSI": 12.50583,
+        "KS": 1.0,
+        "raw-wasserstein": 4.031364
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "WSD",
+      "skill_source": 0.6241,
+      "skill_target": -2.1728,
+      "degradation": 2.7969,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.523045,
+        "PSI": 11.832202,
+        "KS": 0.999667,
+        "raw-wasserstein": 9711.500164
+      }
+    },
+    {
+      "source_family": "SMD",
+      "target_family": "TAO",
+      "skill_source": 0.1656,
+      "skill_target": 0.2589,
+      "degradation": -0.0933,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.787394,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 674.651926
+      }
+    },
+    {
+      "source_family": "SWaT",
+      "target_family": "SMD",
+      "skill_source": 0.0989,
+      "skill_target": -563.9124,
+      "degradation": 564.0113,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.208149,
+        "PSI": 13.153661,
+        "KS": 0.983667,
+        "raw-wasserstein": 9.841464
+      }
+    },
+    {
+      "source_family": "MITDB",
+      "target_family": "OPPORTUNITY",
+      "skill_source": 0.9095,
+      "skill_target": -0.9063,
+      "degradation": 1.8157,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.568418,
+        "PSI": 10.604369,
+        "KS": 0.777333,
+        "raw-wasserstein": 1208.06352
+      }
+    },
+    {
+      "source_family": "NAB",
+      "target_family": "OPPORTUNITY",
+      "skill_source": 0.2973,
+      "skill_target": -8.8858,
+      "degradation": 9.1831,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.600021,
+        "PSI": 6.504951,
+        "KS": 0.624,
+        "raw-wasserstein": 10.590656
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "MITDB",
+      "skill_source": 0.1121,
+      "skill_target": -142875.5798,
+      "degradation": 142875.6919,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.51596,
+        "PSI": 12.50583,
+        "KS": 1.0,
+        "raw-wasserstein": 4.083876
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "OPPORTUNITY",
+      "skill_source": 0.7819,
+      "skill_target": -1.5096,
+      "degradation": 2.2915,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.268475,
+        "PSI": 8.466491,
+        "KS": 0.788,
+        "raw-wasserstein": 205.293332
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "LTDB",
+      "skill_source": 0.4423,
+      "skill_target": -264854.2638,
+      "degradation": 264854.7061,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.441436,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.725894
+      }
+    },
+    {
+      "source_family": "SMD",
+      "target_family": "IOPS",
+      "skill_source": 0.1656,
+      "skill_target": 0.3531,
+      "degradation": -0.1875,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.236622,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 5.02301
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "SWaT",
+      "skill_source": 0.8913,
+      "skill_target": -0.8436,
+      "degradation": 1.7349,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.167981,
+        "PSI": 8.878046,
+        "KS": 0.473,
+        "raw-wasserstein": 0.739133
+      }
+    },
+    {
+      "source_family": "Exathlon",
+      "target_family": "MGAB",
+      "skill_source": -0.3377,
+      "skill_target": -2953510.9899,
+      "degradation": 2953510.6522,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.515123,
+        "PSI": 12.492071,
+        "KS": 1.0,
+        "raw-wasserstein": 12.046623
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "Daphnet",
+      "skill_source": 0.4423,
+      "skill_target": -7421.0629,
+      "degradation": 7421.5052,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.581565,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 59.916342
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "TAO",
+      "skill_source": 0.8913,
+      "skill_target": -0.9207,
+      "degradation": 1.812,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.835715,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 435.740679
+      }
+    },
+    {
+      "source_family": "SMD",
+      "target_family": "SWaT",
+      "skill_source": 0.1656,
+      "skill_target": -0.6067,
+      "degradation": 0.7722,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.210157,
+        "PSI": 12.433856,
+        "KS": 0.982,
+        "raw-wasserstein": 2.261219
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "NEK",
+      "skill_source": 0.4423,
+      "skill_target": -410664.6319,
+      "degradation": 410665.0742,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.37741,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.721457
+      }
+    },
+    {
+      "source_family": "SMAP",
+      "target_family": "MGAB",
+      "skill_source": 0.9809,
+      "skill_target": -14.5904,
+      "degradation": 15.5713,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.125949,
+        "PSI": 2.950897,
+        "KS": 0.772,
+        "raw-wasserstein": 14.26248
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "MGAB",
+      "skill_source": 0.6241,
+      "skill_target": -2.7936,
+      "degradation": 3.4177,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.475327,
+        "PSI": 12.429634,
+        "KS": 0.917,
+        "raw-wasserstein": 2.129714
+      }
+    },
+    {
+      "source_family": "YAHOO",
+      "target_family": "OPPORTUNITY",
+      "skill_source": 0.4305,
+      "skill_target": -1.5017,
+      "degradation": 1.9322,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.236187,
+        "PSI": 7.598841,
+        "KS": 0.419667,
+        "raw-wasserstein": 0.726722
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "TAO",
+      "skill_source": 0.6241,
+      "skill_target": -1.1463,
+      "degradation": 1.7704,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.571726,
+        "PSI": 12.429634,
+        "KS": 1.0,
+        "raw-wasserstein": 275.690999
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "MSL",
+      "skill_source": 0.5183,
+      "skill_target": -73711137.0674,
+      "degradation": 73711137.5857,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.390432,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 125.926228
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "NEK",
+      "skill_source": 0.047,
+      "skill_target": -991.6377,
+      "degradation": 991.6847,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.783624,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.200808
+      }
+    },
+    {
+      "source_family": "SMAP",
+      "target_family": "LTDB",
+      "skill_source": 0.9809,
+      "skill_target": -4.1039,
+      "degradation": 5.0848,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.506594,
+        "PSI": 6.136331,
+        "KS": 0.945333,
+        "raw-wasserstein": 25.836172
+      }
+    },
+    {
+      "source_family": "OPPORTUNITY",
+      "target_family": "MITDB",
+      "skill_source": -0.0643,
+      "skill_target": -40329.4706,
+      "degradation": 40329.4064,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.338734,
+        "PSI": 11.402133,
+        "KS": 0.698667,
+        "raw-wasserstein": 0.96484
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "TAO",
+      "skill_source": 0.047,
+      "skill_target": 0.0613,
+      "degradation": -0.0143,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.506259,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.190278
+      }
+    },
+    {
+      "source_family": "SMD",
+      "target_family": "Daphnet",
+      "skill_source": 0.1656,
+      "skill_target": 0.3298,
+      "degradation": -0.1643,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.3457,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 4625.865635
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "NEK",
+      "skill_source": 0.5183,
+      "skill_target": -53102300.4463,
+      "degradation": 53102300.9646,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.441997,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 125.946557
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "YAHOO",
+      "skill_source": 0.1121,
+      "skill_target": -0.1442,
+      "degradation": 0.2563,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.332424,
+        "PSI": 1.871891,
+        "KS": 0.429333,
+        "raw-wasserstein": 3.206206
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "IOPS",
+      "skill_source": 0.7819,
+      "skill_target": -2.1293,
+      "degradation": 2.9112,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.232979,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 9.85404
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "NAB",
+      "skill_source": 0.4423,
+      "skill_target": -62.2926,
+      "degradation": 62.7349,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.578602,
+        "PSI": 10.682442,
+        "KS": 0.975,
+        "raw-wasserstein": 4.8485
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "SWaT",
+      "skill_source": 0.4998,
+      "skill_target": -17047629.0786,
+      "degradation": 17047629.5784,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.781799,
+        "PSI": 12.482009,
+        "KS": 1.0,
+        "raw-wasserstein": 1.039479
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "TODS",
+      "skill_source": 0.4423,
+      "skill_target": -140489.5574,
+      "degradation": 140489.9997,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.730776,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.723635
+      }
+    },
+    {
+      "source_family": "SED",
+      "target_family": "MITDB",
+      "skill_source": 0.0162,
+      "skill_target": -1980.3735,
+      "degradation": 1980.3897,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.54897,
+        "PSI": 8.982198,
+        "KS": 0.341333,
+        "raw-wasserstein": 0.748221
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "TODS",
+      "skill_source": 0.6241,
+      "skill_target": -1.1745,
+      "degradation": 1.7986,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.56613,
+        "PSI": 2.154827,
+        "KS": 0.365,
+        "raw-wasserstein": 1.462507
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "Power",
+      "skill_source": 0.7819,
+      "skill_target": -1.3177,
+      "degradation": 2.0996,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.380038,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 1138.987347
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "TODS",
+      "skill_source": 0.5183,
+      "skill_target": -18146860.0094,
+      "degradation": 18146860.5277,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.375617,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 125.941495
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "SVDB",
+      "skill_source": 0.4342,
+      "skill_target": -5.9776,
+      "degradation": 6.4118,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.458436,
+        "PSI": 10.856574,
+        "KS": 0.978667,
+        "raw-wasserstein": 6.078955
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "NEK",
+      "skill_source": 0.8913,
+      "skill_target": -0.7602,
+      "degradation": 1.6515,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.381668,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 2.88542
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "MGAB",
+      "skill_source": 0.4998,
+      "skill_target": -6461145.6258,
+      "degradation": 6461146.1256,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.857039,
+        "PSI": 12.482009,
+        "KS": 1.0,
+        "raw-wasserstein": 1.039122
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "IOPS",
+      "skill_source": 0.6241,
+      "skill_target": -1.7932,
+      "degradation": 2.4173,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.430695,
+        "PSI": 12.429634,
+        "KS": 0.957,
+        "raw-wasserstein": 3.111846
+      }
+    },
+    {
+      "source_family": "NEK",
+      "target_family": "TODS",
+      "skill_source": -146.6933,
+      "skill_target": -0.2987,
+      "degradation": -146.3946,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.885082,
+        "PSI": 2.6371,
+        "KS": 0.474,
+        "raw-wasserstein": 0.562095
+      }
+    },
+    {
+      "source_family": "OPPORTUNITY",
+      "target_family": "YAHOO",
+      "skill_source": -0.0643,
+      "skill_target": -0.8208,
+      "degradation": 0.7566,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.08266,
+        "PSI": 3.530587,
+        "KS": 0.801,
+        "raw-wasserstein": 11.796718
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "MITDB",
+      "skill_source": 0.6241,
+      "skill_target": -0.9785,
+      "degradation": 1.6026,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.414958,
+        "PSI": 0.954348,
+        "KS": 0.233333,
+        "raw-wasserstein": 1.16141
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "MITDB",
+      "skill_source": 0.4998,
+      "skill_target": -2719296.0705,
+      "degradation": 2719296.5704,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.758554,
+        "PSI": 12.482009,
+        "KS": 1.0,
+        "raw-wasserstein": 1.047516
+      }
+    },
+    {
+      "source_family": "MITDB",
+      "target_family": "NEK",
+      "skill_source": 0.9095,
+      "skill_target": -1.3535,
+      "degradation": 2.263,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.645114,
+        "PSI": 7.897837,
+        "KS": 0.92,
+        "raw-wasserstein": 2.601957
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "OPPORTUNITY",
+      "skill_source": 0.4342,
+      "skill_target": -1.5479,
+      "degradation": 1.9821,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.091091,
+        "PSI": 9.240297,
+        "KS": 0.771333,
+        "raw-wasserstein": 383.937597
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "LTDB",
+      "skill_source": 0.1121,
+      "skill_target": -30001.8489,
+      "degradation": 30001.961,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.551809,
+        "PSI": 12.50583,
+        "KS": 1.0,
+        "raw-wasserstein": 4.083978
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "YAHOO",
+      "skill_source": 0.4998,
+      "skill_target": -8.088,
+      "degradation": 8.5879,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.746658,
+        "PSI": 10.81176,
+        "KS": 0.802,
+        "raw-wasserstein": 14.384292
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "Stock",
+      "skill_source": 0.4342,
+      "skill_target": 0.2718,
+      "degradation": 0.1625,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.207423,
+        "PSI": 12.410493,
+        "KS": 1.0,
+        "raw-wasserstein": 179.952166
+      }
+    },
+    {
+      "source_family": "NEK",
+      "target_family": "LTDB",
+      "skill_source": -146.6933,
+      "skill_target": -1.3055,
+      "degradation": -145.3877,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.657892,
+        "PSI": 4.210608,
+        "KS": 0.750667,
+        "raw-wasserstein": 0.314006
+      }
+    },
+    {
+      "source_family": "SMD",
+      "target_family": "SMAP",
+      "skill_source": 0.1656,
+      "skill_target": -0.8627,
+      "degradation": 1.0283,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.248554,
+        "PSI": 10.058714,
+        "KS": 0.896859,
+        "raw-wasserstein": 3.463638
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "Daphnet",
+      "skill_source": 0.4342,
+      "skill_target": -3.9157,
+      "degradation": 4.35,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.318458,
+        "PSI": 12.466025,
+        "KS": 1.0,
+        "raw-wasserstein": 1742.41168
+      }
+    },
+    {
+      "source_family": "WSD",
+      "target_family": "SMAP",
+      "skill_source": 0.4106,
+      "skill_target": -13804.3576,
+      "degradation": 13804.7682,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.477303,
+        "PSI": 12.441835,
+        "KS": 1.0,
+        "raw-wasserstein": 2.782493
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "WSD",
+      "skill_source": 0.5183,
+      "skill_target": -195.2789,
+      "degradation": 195.7972,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.365403,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 775.772545
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "Power",
+      "skill_source": 0.6241,
+      "skill_target": -5.7325,
+      "degradation": 6.3565,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.522121,
+        "PSI": 12.429634,
+        "KS": 1.0,
+        "raw-wasserstein": 2365.357152
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "SWaT",
+      "skill_source": 0.5183,
+      "skill_target": -1038658767.5967,
+      "degradation": 1038658768.115,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.339616,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 126.063205
+      }
+    },
+    {
+      "source_family": "LTDB",
+      "target_family": "SED",
+      "skill_source": 0.6401,
+      "skill_target": -0.6915,
+      "degradation": 1.3317,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.647402,
+        "PSI": 9.305305,
+        "KS": 0.407333,
+        "raw-wasserstein": 171.655664
+      }
+    },
+    {
+      "source_family": "Exathlon",
+      "target_family": "OPPORTUNITY",
+      "skill_source": -0.3377,
+      "skill_target": -0.4103,
+      "degradation": 0.0726,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.393077,
+        "PSI": 4.682662,
+        "KS": 0.945667,
+        "raw-wasserstein": 8.921807
+      }
+    },
+    {
+      "source_family": "YAHOO",
+      "target_family": "MSL",
+      "skill_source": 0.4305,
+      "skill_target": -1670.0204,
+      "degradation": 1670.4509,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.372011,
+        "PSI": 12.433856,
+        "KS": 0.576,
+        "raw-wasserstein": 0.913631
+      }
+    },
+    {
+      "source_family": "Power",
+      "target_family": "Exathlon",
+      "skill_source": 0.1121,
+      "skill_target": -0.2017,
+      "degradation": 0.3137,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.486757,
+        "PSI": 12.425991,
+        "KS": 1.0,
+        "raw-wasserstein": 694793.234045
+      }
+    },
+    {
+      "source_family": "UCR",
+      "target_family": "SED",
+      "skill_source": 0.047,
+      "skill_target": -0.0074,
+      "degradation": 0.0545,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.664174,
+        "PSI": 9.752601,
+        "KS": 0.734333,
+        "raw-wasserstein": 1.104112
+      }
+    },
+    {
+      "source_family": "Stock",
+      "target_family": "MITDB",
+      "skill_source": 0.4423,
+      "skill_target": -1260673.806,
+      "degradation": 1260674.2483,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.474677,
+        "PSI": 12.434056,
+        "KS": 1.0,
+        "raw-wasserstein": 5.724189
+      }
+    },
+    {
+      "source_family": "MITDB",
+      "target_family": "SWaT",
+      "skill_source": 0.9095,
+      "skill_target": -3.9113,
+      "degradation": 4.8208,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.630648,
+        "PSI": 12.315648,
+        "KS": 0.997667,
+        "raw-wasserstein": 7.472691
+      }
+    },
+    {
+      "source_family": "Daphnet",
+      "target_family": "CATSv2",
+      "skill_source": 0.5183,
+      "skill_target": -352980837.5712,
+      "degradation": 352980838.0895,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.3533,
+        "PSI": 11.222582,
+        "KS": 1.0,
+        "raw-wasserstein": 126.021951
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "Stock",
+      "skill_source": 0.7819,
+      "skill_target": -0.0776,
+      "degradation": 0.8595,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.265623,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 104.834092
+      }
+    },
+    {
+      "source_family": "IOPS",
+      "target_family": "YAHOO",
+      "skill_source": 0.4342,
+      "skill_target": 0.3178,
+      "degradation": 0.1164,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.080842,
+        "PSI": 10.076464,
+        "KS": 0.876,
+        "raw-wasserstein": 3212.748763
+      }
+    },
+    {
+      "source_family": "MGAB",
+      "target_family": "MITDB",
+      "skill_source": 0.8913,
+      "skill_target": 0.35,
+      "degradation": 0.5413,
+      "target_model_worthless": false,
+      "detector_scores": {
+        "QWC-shape": 0.352314,
+        "PSI": 2.440304,
+        "KS": 0.687667,
+        "raw-wasserstein": 3.339634
+      }
+    },
+    {
+      "source_family": "NAB",
+      "target_family": "NEK",
+      "skill_source": 0.2973,
+      "skill_target": -294423.2074,
+      "degradation": 294423.5047,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.7408,
+        "PSI": 12.433888,
+        "KS": 1.0,
+        "raw-wasserstein": 2.094622
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "YAHOO",
+      "skill_source": 0.6241,
+      "skill_target": -1.3187,
+      "degradation": 1.9427,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.401915,
+        "PSI": 10.17269,
+        "KS": 0.878,
+        "raw-wasserstein": 3487.820214
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "MSL",
+      "skill_source": 0.7819,
+      "skill_target": -6.1327,
+      "degradation": 6.9147,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.37742,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 8.338202
+      }
+    },
+    {
+      "source_family": "SED",
+      "target_family": "UCR",
+      "skill_source": 0.0162,
+      "skill_target": -0.084,
+      "degradation": 0.1002,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.500334,
+        "PSI": 8.241988,
+        "KS": 0.614667,
+        "raw-wasserstein": 0.80192
+      }
+    },
+    {
+      "source_family": "SWaT",
+      "target_family": "Power",
+      "skill_source": 0.0989,
+      "skill_target": -23.3497,
+      "degradation": 23.4486,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.384448,
+        "PSI": 11.604709,
+        "KS": 1.0,
+        "raw-wasserstein": 24325.777452
+      }
+    },
+    {
+      "source_family": "Exathlon",
+      "target_family": "Power",
+      "skill_source": -0.3377,
+      "skill_target": -5.2037,
+      "degradation": 4.8661,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.40206,
+        "PSI": 12.428292,
+        "KS": 0.969,
+        "raw-wasserstein": 11.904483
+      }
+    },
+    {
+      "source_family": "YAHOO",
+      "target_family": "NEK",
+      "skill_source": 0.4305,
+      "skill_target": -1200.1505,
+      "degradation": 1200.581,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.469301,
+        "PSI": 12.433856,
+        "KS": 0.576,
+        "raw-wasserstein": 0.914046
+      }
+    },
+    {
+      "source_family": "WSD",
+      "target_family": "MITDB",
+      "skill_source": 0.4106,
+      "skill_target": -2598.1733,
+      "degradation": 2598.5839,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.462258,
+        "PSI": 12.441835,
+        "KS": 1.0,
+        "raw-wasserstein": 2.781948
+      }
+    },
+    {
+      "source_family": "NAB",
+      "target_family": "SWaT",
+      "skill_source": 0.2973,
+      "skill_target": -5491552.0179,
+      "degradation": 5491552.3152,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.643384,
+        "PSI": 12.433888,
+        "KS": 1.0,
+        "raw-wasserstein": 2.045479
+      }
+    },
+    {
+      "source_family": "TODS",
+      "target_family": "MGAB",
+      "skill_source": 0.7819,
+      "skill_target": -37.0606,
+      "degradation": 37.8425,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.185925,
+        "PSI": 12.433856,
+        "KS": 1.0,
+        "raw-wasserstein": 9.355656
+      }
+    },
+    {
+      "source_family": "SMAP",
+      "target_family": "UCR",
+      "skill_source": 0.9809,
+      "skill_target": -7.2121,
+      "degradation": 8.1929,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.403822,
+        "PSI": 11.188718,
+        "KS": 0.956,
+        "raw-wasserstein": 6870.312968
+      }
+    },
+    {
+      "source_family": "WSD",
+      "target_family": "LTDB",
+      "skill_source": 0.4106,
+      "skill_target": -547.0844,
+      "degradation": 547.4949,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.591587,
+        "PSI": 12.441835,
+        "KS": 1.0,
+        "raw-wasserstein": 2.782014
+      }
+    },
+    {
+      "source_family": "SVDB",
+      "target_family": "NEK",
+      "skill_source": 0.6241,
+      "skill_target": -1.1595,
+      "degradation": 1.7835,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.442602,
+        "PSI": 3.004252,
+        "KS": 0.531333,
+        "raw-wasserstein": 0.579118
+      }
+    },
+    {
+      "source_family": "TAO",
+      "target_family": "SMD",
+      "skill_source": 0.4998,
+      "skill_target": -958075298.1659,
+      "degradation": 958075298.6658,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.828852,
+        "PSI": 12.482009,
+        "KS": 1.0,
+        "raw-wasserstein": 1.04366
+      }
+    },
+    {
+      "source_family": "NEK",
+      "target_family": "MITDB",
+      "skill_source": -146.6933,
+      "skill_target": -2.3208,
+      "degradation": -144.3725,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.542426,
+        "PSI": 1.213432,
+        "KS": 0.514333,
+        "raw-wasserstein": 0.345063
+      }
+    },
+    {
+      "source_family": "LTDB",
+      "target_family": "Daphnet",
+      "skill_source": 0.6401,
+      "skill_target": -39.755,
+      "degradation": 40.3951,
+      "target_model_worthless": true,
+      "detector_scores": {
+        "QWC-shape": 0.488074,
+        "PSI": 12.451806,
+        "KS": 1.0,
+        "raw-wasserstein": 1114.370846
+      }
+    }
+  ]
+}

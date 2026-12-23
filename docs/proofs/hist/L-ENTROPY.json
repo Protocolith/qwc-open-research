@@ -1,0 +1,214 @@
+{
+ "law": "L-ENTROPY",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "entropy_production_rate_vs_diffusion_exponent",
+  "series_financial": 10,
+  "median_abs_gap_financial": 0.02,
+  "series_nonfinancial": 30,
+  "median_abs_gap_nonfinancial": 0.015,
+  "per_series": {
+   "BTCUSDT_1h": {
+    "entropy_rate": 0.524,
+    "H": 0.489
+   },
+   "ETHUSDT_1h": {
+    "entropy_rate": 0.534,
+    "H": 0.505
+   },
+   "SOLUSDT_1h": {
+    "entropy_rate": 0.518,
+    "H": 0.489
+   },
+   "BNBUSDT_1h": {
+    "entropy_rate": 0.509,
+    "H": 0.488
+   },
+   "ADAUSDT_1h": {
+    "entropy_rate": 0.513,
+    "H": 0.495
+   },
+   "AVAXUSDT_1h": {
+    "entropy_rate": 0.514,
+    "H": 0.493
+   },
+   "DAX_1d": {
+    "entropy_rate": 0.485,
+    "H": 0.488
+   },
+   "FTSE_1d": {
+    "entropy_rate": 0.466,
+    "H": 0.47
+   },
+   "NIKKEI_1988plus_1d": {
+    "entropy_rate": 0.493,
+    "H": 0.485
+   },
+   "SPX_1d": {
+    "entropy_rate": 0.488,
+    "H": 0.481
+   },
+   "nonfin_berlin_cloud_cover_mean": {
+    "entropy_rate": 0.06,
+    "H": 0.056
+   },
+   "nonfin_berlin_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.217,
+    "H": 0.204
+   },
+   "nonfin_berlin_precipitation_sum": {
+    "entropy_rate": 0.033,
+    "H": 0.02
+   },
+   "nonfin_berlin_relative_humidity_2m_mean": {
+    "entropy_rate": 0.034,
+    "H": 0.136
+   },
+   "nonfin_berlin_shortwave_radiation_sum": {
+    "entropy_rate": 0.168,
+    "H": 0.169
+   },
+   "nonfin_berlin_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.55,
+    "H": 0.332
+   },
+   "nonfin_berlin_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.552,
+    "H": 0.402
+   },
+   "nonfin_berlin_surface_pressure_mean": {
+    "entropy_rate": 0.17,
+    "H": 0.14
+   },
+   "nonfin_berlin_temperature_2m_mean": {
+    "entropy_rate": 0.307,
+    "H": 0.311
+   },
+   "nonfin_berlin_wind_speed_10m_max": {
+    "entropy_rate": 0.073,
+    "H": 0.06
+   },
+   "nonfin_chicago_cloud_cover_mean": {
+    "entropy_rate": 0.037,
+    "H": 0.035
+   },
+   "nonfin_chicago_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.169,
+    "H": 0.169
+   },
+   "nonfin_chicago_precipitation_sum": {
+    "entropy_rate": -0.004,
+    "H": 0.012
+   },
+   "nonfin_chicago_relative_humidity_2m_mean": {
+    "entropy_rate": 0.027,
+    "H": 0.072
+   },
+   "nonfin_chicago_shortwave_radiation_sum": {
+    "entropy_rate": 0.103,
+    "H": 0.114
+   },
+   "nonfin_chicago_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.516,
+    "H": 0.217
+   },
+   "nonfin_chicago_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.466,
+    "H": 0.397
+   },
+   "nonfin_chicago_surface_pressure_mean": {
+    "entropy_rate": 0.083,
+    "H": 0.064
+   },
+   "nonfin_chicago_temperature_2m_mean": {
+    "entropy_rate": 0.266,
+    "H": 0.277
+   },
+   "nonfin_chicago_wind_speed_10m_max": {
+    "entropy_rate": 0.044,
+    "H": 0.037
+   },
+   "nonfin_sydney_cloud_cover_mean": {
+    "entropy_rate": 0.061,
+    "H": 0.054
+   },
+   "nonfin_sydney_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.119,
+    "H": 0.114
+   },
+   "nonfin_sydney_precipitation_sum": {
+    "entropy_rate": 0.151,
+    "H": 0.036
+   },
+   "nonfin_sydney_relative_humidity_2m_mean": {
+    "entropy_rate": 0.022,
+    "H": 0.08
+   },
+   "nonfin_sydney_shortwave_radiation_sum": {
+    "entropy_rate": 0.126,
+    "H": 0.115
+   },
+   "nonfin_sydney_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.73,
+    "H": 0.265
+   },
+   "nonfin_sydney_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.434,
+    "H": 0.267
+   },
+   "nonfin_sydney_surface_pressure_mean": {
+    "entropy_rate": 0.135,
+    "H": 0.117
+   },
+   "nonfin_sydney_temperature_2m_mean": {
+    "entropy_rate": 0.246,
+    "H": 0.198
+   },
+   "nonfin_sydney_wind_speed_10m_max": {
+    "entropy_rate": 0.047,
+    "H": 0.034
+   }
+  }
+ },
+ "bm_control": {
+  "bm": {
+   "entropy_rate": 0.493,
+   "H": 0.496
+  },
+  "fgn_H0.3": {
+   "entropy_rate": 0.298,
+   "H": 0.301
+  },
+  "fgn_H0.7": {
+   "entropy_rate": 0.695,
+   "H": 0.699
+  },
+  "t3": {
+   "entropy_rate": 0.53,
+   "H": 0.496
+  },
+  "garch": {
+   "entropy_rate": 0.5,
+   "H": 0.507
+  },
+  "ar1_0.3": {
+   "entropy_rate": 0.567,
+   "H": 0.561
+  }
+ },
+ "verdict": "PASS",
+ "status": "proven-cross-validation",
+ "n": 40,
+ "notes": "First HIST record. Claim: for a self-similar process dH_e/dlogT equals the diffusion exponent H, so the entropy rate is an independent estimator of H and a gap flags non-self-similarity. Controls: BM 0.493/0.496, fGn(0.3) 0.298/0.301, fGn(0.7) 0.695/0.699 — the identity holds to ~0.01. iid t(3), not self-similar at small T, opens a gap (0.53 vs 0.496). Financial series (10): median |rate - H| 0.020 — crypto 1h shows a small positive gap of the same size as iid t(3) (fat tails at short horizons), indices almost none. Non-financial weather levels (30): median gap 0.015, so most still satisfy the identity; it breaks on slowly integrating quantities (soil moisture up to 0.46, soil temperature), which are not self-similar diffusions — the gap flags exactly those. A cross-validation of L-DIFF, not an edge.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

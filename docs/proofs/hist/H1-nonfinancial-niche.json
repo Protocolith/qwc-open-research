@@ -1,0 +1,60 @@
+{
+ "law": "H1-nonfinancial-niche",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "silent_tail_auc_financial_vs_nonfinancial",
+  "financial": {
+   "qwc": 0.67,
+   "best_standard": 0.5136,
+   "advantage_pct": 30.38,
+   "gap": 0.1331,
+   "gap_ci95": [
+    0.0804,
+    0.186
+   ],
+   "wilcoxon_p": 4.2573354094714135e-05,
+   "win_rate": 0.717,
+   "runs": 60
+  },
+  "nonfinancial": {
+   "qwc": 0.738,
+   "best_standard": 0.5272,
+   "advantage_pct": 40.01,
+   "gap": 0.1535,
+   "gap_ci95": [
+    0.1346,
+    0.1723
+   ],
+   "wilcoxon_p": 1.4751747352510582e-34,
+   "win_rate": 0.812,
+   "runs": 330
+  },
+  "fixed_threshold_baseline": {
+   "financial": 0.399,
+   "nonfinancial": 0.431,
+   "note": "industrial-standard baseline sits BELOW coin level on this change type"
+  },
+  "n_series": {
+   "financial": 6,
+   "nonfinancial": 33
+  }
+ },
+ "bm_control": {
+  "value": "n/a: comparison with industry baselines, not with chance"
+ },
+ "verdict": "DIRECTIONAL",
+ "status": "proven-significant-advantage",
+ "n": 390,
+ "notes": "FIRST statistically significant positive result after seven checks against honest baselines. Same single-law detector, one configuration for all series and both classes. Advantage is significant on BOTH classes: financial gap +0.133 CI[+0.080,+0.186] p=4.3e-05 (72% of runs won); non-financial gap +0.154 CI[+0.135,+0.172] p=1.5e-34 (81% won, 330 runs). Non-financial gap is larger but the CIs OVERLAP, so 'the niche is wider outside finance' is NOT proven — verdict is DIRECTIONAL, not SUPPORTED. Notable: the fixed-threshold baseline, which is what most physical installations actually run, scores 0.431 — below coin level. Scope note: still the same narrow niche (silent tail thickening at constant variance) and still an injected-change benchmark, not a customer deployment. Panel stored IN-REPO at data/research/nonfin (30 series x 5112 bars, Open-Meteo) plus 3 NCEI station series — deliberately not a scratchpad, after the C-pillar reproducibility failure.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

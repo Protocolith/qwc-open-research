@@ -1,0 +1,86 @@
+{
+ "law": "H9-data-quality",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "data_fault_detection_vs_standard_dq_checks",
+  "n_series": 36,
+  "fault_types": [
+   "stuck",
+   "rescale",
+   "quantize",
+   "interpolate",
+   "spikes",
+   "smooth"
+  ],
+  "mean_auc": {
+   "qwc": 0.823,
+   "range_check": 0.483,
+   "variance_check": 0.754,
+   "repeat_check": 0.647
+  },
+  "worst_case_auc": {
+   "qwc": 0.75,
+   "whole_standard_battery": 0.697
+  },
+  "significant_wins": [
+   "rescale",
+   "interpolate"
+  ],
+  "per_fault": {
+   "stuck": {
+    "qwc": 0.9075,
+    "gap": -0.0722,
+    "p": 5.588002933394011e-49,
+    "shape_only": false
+   },
+   "rescale": {
+    "qwc": 0.8989,
+    "gap": 0.0404,
+    "p": 3.2237420222593373e-09,
+    "shape_only": false
+   },
+   "quantize": {
+    "qwc": 0.75,
+    "gap": -0.188,
+    "p": 5.066865550135622e-47,
+    "shape_only": true
+   },
+   "interpolate": {
+    "qwc": 0.8481,
+    "gap": 0.0291,
+    "p": 0.0003579939837614189,
+    "shape_only": true
+   },
+   "spikes": {
+    "qwc": 0.7801,
+    "gap": 0.0194,
+    "p": 0.012455298468947088,
+    "shape_only": false
+   },
+   "smooth": {
+    "qwc": 0.7513,
+    "gap": -0.0913,
+    "p": 1.6646984791430892e-20,
+    "shape_only": true
+   }
+  }
+ },
+ "bm_control": {
+  "value": "standard data-quality checks: range, variance, repeated-value"
+ },
+ "verdict": "PARTIAL-SUPPORTED",
+ "status": "proven-operational-advantage",
+ "n": 1728,
+ "notes": "FIRST non-refuted, non-laboratory result against honest competitors, and it follows FROM WHAT WAS PROVEN rather than from hope. Chain of reasoning: H1 established the detector finds LARGE, CLEAN shape changes; H1-real established it does NOT find subtle real regime changes. Data-quality faults are precisely large, clean shape changes — so the application was being sought in the wrong place all along. Result on 36 series x 6 realistic telemetry faults, against the checks actually used for data quality (range, variance, repeated-value): QWC wins significantly on rescale (p=3e-09), interpolate (p=4e-04) and spikes (p=0.012), and loses to the relevant specialist on stuck, quantize and smooth. THE REAL FINDING IS UNIVERSALITY, NOT PEAK ACCURACY: mean AUC 0.823 vs 0.754 for the best single check, and — decisively — QWC's WORST case across all six faults is 0.750 while the worst case of the ENTIRE three-check battery combined is 0.697. Each standard check is a specialist that collapses outside its specialty (range 0.257 on stuck; repeat 0.377 on interpolate). One detector, no per-fault-type configuration. CRUCIAL DIFFERENCE FROM H1: there the injected Student-t segment was a PROXY for a market regime change, and H1-real showed the proxy did not transfer. Here the injection IS the phenomenon — a stuck sensor literally is a constant segment, a unit change literally is a rescale. So the injected-vs-real gap that killed H1 does not apply in the same way. STILL REQUIRED before any claim: validation on REAL logged faults from an operator.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

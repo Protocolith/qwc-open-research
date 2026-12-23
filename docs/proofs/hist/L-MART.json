@@ -1,0 +1,37 @@
+{
+ "law": "L-MART",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "mean_tstat",
+  "value": 1.16,
+  "pvalue": 0.24
+ },
+ "bm_control": {
+  "value": 1.11
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 19999,
+ "notes": "martingale holds; no drift (A1). BM also martingale (baseline).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r1_martingale",
+  "metric": "median |t| over 21 crypto series",
+  "value": 1.4116,
+  "criterion": "< 3.0",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

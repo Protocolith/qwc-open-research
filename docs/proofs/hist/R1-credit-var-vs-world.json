@@ -1,0 +1,85 @@
+{
+ "law": "R1-credit-var-vs-world",
+ "mode": "head-to-head",
+ "asof": "2026-08-15",
+ "statistic": {
+  "name": "credit_spread_VaR_ES_vs_industry_best_practice",
+  "scope": "credit SPREAD risk (FRTB CSR / credit VaR / CVA); NOT obligor default risk",
+  "panel": "24 credit series, 2002-2026 (GFC, EU crisis, energy, COVID, 2022, SVB)",
+  "design": "surgical: identical GARCH scale in every arm; ONLY the source of the shape pool differs",
+  "at_99": {
+   "evt-750": {
+    "breaches": 38.8,
+    "expected": 37.5,
+    "kupiec_ok": 1.0,
+    "pinball": 0.00017318746721628041,
+    "mean_es": 0.01670298636860201
+   },
+   "fhs-750": {
+    "breaches": 42.0,
+    "expected": 37.5,
+    "kupiec_ok": 1.0,
+    "pinball": 0.00017395279581457256,
+    "mean_es": 0.016593976404232394
+   },
+   "qwc-shape-evt": {
+    "breaches": 45.1,
+    "expected": 37.5,
+    "kupiec_ok": 0.875,
+    "pinball": 0.0001721809081611518,
+    "mean_es": 0.016329002101030634
+   },
+   "shape-placebo": {
+    "breaches": 51.1,
+    "expected": 37.5,
+    "kupiec_ok": 0.292,
+    "pinball": 0.00017337044765329416,
+    "mean_es": 0.01593005996885848
+   },
+   "fhs-250": {
+    "breaches": 51.3,
+    "expected": 37.5,
+    "kupiec_ok": 0.292,
+    "pinball": 0.00017342113822071836,
+    "mean_es": 0.015908324106532448
+   },
+   "ewma": {
+    "breaches": 99.8,
+    "expected": 37.5,
+    "kupiec_ok": 0.0,
+    "pinball": 0.0001987678595155784,
+    "mean_es": 0.011292054147450709
+   }
+  },
+  "vs_best": {
+   "competitor": "evt-750 (McNeil-Frey conditional EVT)",
+   "series_won": 12,
+   "of": 24,
+   "wilcoxon_p": 0.29,
+   "verdict": "dead heat on pinball"
+  },
+  "vs_placebo": {
+   "series_won": 18,
+   "of": 24,
+   "wilcoxon_p": 0.0048,
+   "meaning": "the TIMING of our shape breaks carries real information"
+  }
+ },
+ "bm_control": {
+  "value": "n/a: comparison with the current industry standard"
+ },
+ "verdict": "NO-ADVANTAGE-VS-BEST-PRACTICE",
+ "status": "boundary-proven",
+ "n": 24,
+ "notes": "Against a correctly configured world standard (conditional EVT of McNeil-Frey, FHS of Barone-Adesi) there is NO advantage: pinball loss is a tie (12/24, p=0.29), and on the Kupiec test, the measure regulators look at, ours is WORSE (88% against 100%). Capital is cheaper by 2.2%, which is not enough. TWO positive side results. (1) A placebo control with the same number of regime changes at RANDOM times collapses (Kupiec 29% against our 88%, p=0.0048, 18/24), so the moment at which the detector fires carries real information about the tail; the law is alive, but its contribution is not enough to beat a long, correct pool. (2) RiskMetrics EWMA, a very widely used method, fails on credit: 99.8 breaches instead of 37.5, Kupiec fails on EVERY series, and the Basel green zone is only 20%. A DEFECT found and fixed on the way: a fixed detector threshold from the 2007-2010 warm-up (the 2008 crisis) was unreachable and the detector stayed silent for 4116 days; it was replaced by a rolling threshold on the past with a target rate of 1/250.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

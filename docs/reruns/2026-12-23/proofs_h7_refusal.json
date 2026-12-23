@@ -1,0 +1,20 @@
+{
+ "law": "H7-refusal-gatekeeper",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "REFUTED",
+ "target": 0.75,
+ "horizon": 3,
+ "n_points": 2240,
+ "publish_rate": 0.227,
+ "foreign_model": "EWMA, calibrated on train to the same target",
+ "coverage_where_published": 0.78,
+ "coverage_where_refused": 0.7585,
+ "coverage_diff": 0.0214,
+ "z": 1.0,
+ "p_value": 0.31707365772470064,
+ "gain_qwc_pp": -2.144,
+ "gain_trivial_vol_filter_pp": 0.381,
+ "notes": "The refusal is NOT informative about other models: difference of coverage +0.021 (p=0.317). Where we are silent, other models work no worse.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

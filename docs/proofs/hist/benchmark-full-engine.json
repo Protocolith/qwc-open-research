@@ -1,0 +1,30 @@
+{
+ "law": "benchmark-full-engine",
+ "mode": "HIST",
+ "asof": "2026-08-08",
+ "statistic": {
+  "name": "auc_silent_tail_thickening_at_constant_variance",
+  "z_score_gaussian": 0.415,
+  "variance_change_classic": 0.459,
+  "qwc_proxy_2026_07_31": 0.628,
+  "qwc_single_law_L_SHIFT": 0.651,
+  "qwc_full_engine": 0.637
+ },
+ "bm_control": {
+  "value": "standard detectors at/below coin level on this change type"
+ },
+ "verdict": "PASS-BUT-HYPOTHESIS-REFUTED",
+ "status": "proven-with-refuted-upside",
+ "n": 12,
+ "notes": "A1 closed. Hypothesis 'full engine reaches 0.75+' is REFUTED: proven law functionals (L-EVT + dark-fraction + L-SHIFT on variance-normalised windows) give 0.637 vs the crude proxy's 0.628 — only +1.4%. So 0.64 was NOT a loose lower bound. Two real findings: (1) the SINGLE law L-SHIFT alone scores 0.651, BEATING the three-law combination — combining dilutes, so the honest detector is one law with no weights; (2) the standing advantage is relative, not absolute: 0.651 vs 0.459 for the best standard detector = +42%, while z-score sits at 0.415, BELOW coin level. Standard monitoring is not merely weaker here, it is systematically wrong.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

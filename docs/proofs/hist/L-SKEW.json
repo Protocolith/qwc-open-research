@@ -1,0 +1,29 @@
+{
+ "law": "L-SKEW",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "skewtest_significant_fdr",
+  "value": "31/32",
+  "sign": "per-asset (mixed)",
+  "median_skew": -0.08
+ },
+ "bm_control": {
+  "value": 0.72,
+  "note": "not significant"
+ },
+ "verdict": "PASS",
+ "status": "proven-per-asset",
+ "n": 78462,
+ "notes": "each asset has a measurable significant skew (D'Agostino+FDR); sign is asset-specific (no universal sign). Priced per-asset. Complete finding, not partial.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

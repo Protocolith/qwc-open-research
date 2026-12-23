@@ -1,0 +1,92 @@
+{
+ "benchmark": "Gate G: physical-measure calibration against realised outcomes",
+ "generated_utc": "2026-08-24T13:22:43Z",
+ "preregistration": {
+  "seed": 20260824,
+  "hypothesis": "The measured F predicts realised outcomes better than the Gaussian.",
+  "primary_metric": "Brier score on the binary outcome S_T > K",
+  "mechanism_control": "hist-sim — if it matches QWC, the contribution is not the measure",
+  "market_column_is_reference_only": true,
+  "clustering": "bootstrap clustered by expiry date; effective n = number of expiries",
+  "prior": {
+   "vs_gaussian": "expected WIN, strongest in the tails",
+   "vs_hist_sim": "expected PARITY — this is the honest control",
+   "vs_market": "not claimed either way; calm 7-week window cannot see the tail"
+  }
+ },
+ "n_options": 23351,
+ "n_expiry_clusters": 52,
+ "effective_n_note": "expiry clusters are the independent unit, not options",
+ "brier": {
+  "QWC-Fmeasure": 0.06205784557951778,
+  "hist-sim": 0.0620827081808504,
+  "gaussian-realized": 0.06406383575013667,
+  "market-implied": 0.061536221083136146
+ },
+ "comparisons": {
+  "gaussian-realized": {
+   "delta_brier": -0.002006,
+   "ci95": [
+    -0.003178,
+    -0.00079
+   ],
+   "n_options": 23351,
+   "n_expiry_clusters": 52,
+   "qwc_better": true
+  },
+  "hist-sim": {
+   "delta_brier": -2.5e-05,
+   "ci95": [
+    -0.001066,
+    0.001077
+   ],
+   "n_options": 23351,
+   "n_expiry_clusters": 52,
+   "qwc_better": false
+  },
+  "market-implied": {
+   "delta_brier": 0.000522,
+   "ci95": [
+    -0.001945,
+    0.002567
+   ],
+   "n_options": 23351,
+   "n_expiry_clusters": 52,
+   "qwc_better": false
+  }
+ },
+ "tails": {
+  "gaussian-realized": {
+   "delta_brier": -0.000153,
+   "ci95": [
+    -0.000705,
+    0.000875
+   ],
+   "n_options": 6281,
+   "n_expiry_clusters": 52,
+   "qwc_better": false
+  },
+  "hist-sim": {
+   "delta_brier": 9.3e-05,
+   "ci95": [
+    -2.4e-05,
+    0.000371
+   ],
+   "n_options": 6281,
+   "n_expiry_clusters": 52,
+   "qwc_better": false
+  }
+ },
+ "verdict": "BEATS-GAUSSIAN-BUT-EQUALS-HISTSIM",
+ "notes": "F beats the Gaussian null but does NOT differ from ordinary historical simulation. Honest conclusion: the value here is in dropping the Gaussian assumption, not in anything specific to our method; any quant can run a historical simulation.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

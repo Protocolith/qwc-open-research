@@ -1,0 +1,55 @@
+{
+  "generated": "2026-12-23 11:31:04",
+  "benchmark": "NAB (Numenta Anomaly Benchmark), third-party labels and scoring",
+  "series": 58,
+  "anomaly_windows": 116,
+  "our_config": {
+    "WR": 60,
+    "WB": 180,
+    "note": "identical to W1.3/W2.1/W2.2/R1 — no per-series tuning"
+  },
+  "our_scores": {
+    "standard": {
+      "score": 9.45,
+      "threshold": 0.9997177310595307
+    },
+    "reward_low_FP_rate": {
+      "score": 0.0,
+      "threshold": 1.0
+    },
+    "reward_low_FN_rate": {
+      "score": 16.39,
+      "threshold": 0.9997177310595307
+    }
+  },
+  "scorer_self_check": {
+    "method": "random (unambiguous reference)",
+    "ours": 10.55,
+    "published": 16.831768350517237,
+    "delta": 6.281768350517236,
+    "passed": false
+  },
+  "published_leaderboard": {
+    "ARTime": 74.85377223215792,
+    "numenta": 70.10105611943965,
+    "contextOSE": 69.89956896844828,
+    "htmjava": 65.54990960125,
+    "numentaTM": 64.55346441254311,
+    "earthgeckoSkyline": 58.20022252594827,
+    "knncad": 57.99434335898808,
+    "relativeEntropy": 54.64274893469828,
+    "randomCutForest": 51.717054557073276,
+    "twitterADVec": 47.06195725408189,
+    "windowedGaussian": 39.649523496077585,
+    "skyline": 35.687043255862065,
+    "random": 16.831768350517237,
+    "expose": 16.43666922426724,
+    "null": 0.0
+  },
+  "windowedGaussian_cross_check": {
+    "score": 32.29,
+    "threshold": 0.999999999999912
+  },
+  "our_rank_standard": 15,
+  "of": 16
+}

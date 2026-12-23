@@ -1,0 +1,27 @@
+{
+ "law": "L-DPF",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "hold_probability_term_structure",
+  "value": "monotone, calibrated",
+  "coverage": "OOS-passing"
+ },
+ "bm_control": {
+  "value": "first-passage BM"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 19999,
+ "notes": "term structure of hold-probability (code+tests+OOS); monotone decreasing (L-THETA). Live via /v3/qwc/hold.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "law": "L-THETA",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "hold_probability_monotone_in_T_out_of_sample",
+  "series": 10,
+  "in_sample_violations": 0,
+  "oos_violations_gt_2se": 0,
+  "oos_cells": 480,
+  "oos_hold_mae_median": 0.0064,
+  "per_series": {
+   "BTCUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0062
+   },
+   "ETHUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0049
+   },
+   "SOLUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0057
+   },
+   "BNBUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0061
+   },
+   "ADAUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0055
+   },
+   "AVAXUSDT_1h": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0066
+   },
+   "DAX_1d": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0174
+   },
+   "FTSE_1d": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0141
+   },
+   "NIKKEI_1988plus_1d": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0092
+   },
+   "SPX_1d": {
+    "in_sample_violations": 0,
+    "oos_violations": 0,
+    "oos_cells": 48,
+    "oos_hold_mae": 0.0222
+   }
+  }
+ },
+ "bm_control": {
+  "bm": {
+   "in_sample_violations": 0,
+   "oos_violations": 0,
+   "oos_cells": 48,
+   "oos_hold_mae": 0.0056
+  },
+  "t3": {
+   "in_sample_violations": 0,
+   "oos_violations": 0,
+   "oos_cells": 48,
+   "oos_hold_mae": 0.0061
+  },
+  "periodic_mechanism_control": {
+   "in_sample_violations": 17,
+   "oos_violations": 11,
+   "oos_cells": 48,
+   "oos_hold_mae": 0.0033
+  }
+ },
+ "verdict": "PASS-NOT-DISTINCTIVE",
+ "status": "proven-correctness",
+ "n": 10,
+ "notes": "First HIST record (earlier: LIVE-HOLDS without numbers; showcase '30/30 sign matches'). Out of sample the realized hold frequency rose with T by more than 2 SE in 0 of 480 cells across 10 series. But Brownian motion and iid t(3) show the same (0 and 0 violations): monotone decay of hold probability is a property of ANY diffusion whose spread grows with T, not a discovery about markets. The mechanism control proves the check can fail: a periodic series (period 8) breaks it with 17 in-sample and 11 out-of-sample violations. Status: correctness of the calibrated term structure, not an edge.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r5_theta",
+  "metric": "share of out-of-sample violations (1680 cells)",
+  "value": 0.0,
+  "criterion": "<= 0.0228",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

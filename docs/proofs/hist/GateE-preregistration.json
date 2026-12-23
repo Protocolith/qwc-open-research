@@ -1,0 +1,885 @@
+{
+ "seed": 20260823,
+ "eligibility_rule": "family qualifies iff all its series share ONE domain label (tenant-differentiated, not kind-differentiated) and n>=6; computed from filenames only, never from results",
+ "eligible_families": [
+  "Exathlon",
+  "IOPS",
+  "LTDB",
+  "MGAB",
+  "MITDB",
+  "MSL",
+  "NEK",
+  "OPPORTUNITY",
+  "SMAP",
+  "SMD",
+  "SVDB",
+  "Stock",
+  "TODS",
+  "WSD"
+ ],
+ "rejected_families": {
+  "NAB": "mixed-kind",
+  "Daphnet": "too-few-series",
+  "SED": "too-few-series",
+  "TAO": "too-few-series",
+  "CATSv2": "too-few-series",
+  "Power": "too-few-series",
+  "UCR": "mixed-kind",
+  "SWaT": "too-few-series",
+  "YAHOO": "mixed-kind"
+ },
+ "n_pairs": 168,
+ "pairs": [
+  {
+   "family": "Exathlon",
+   "source_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+   "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv",
+   "target_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+   "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv",
+   "target_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+   "target_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+   "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "814_Exathlon_id_5_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "Exathlon",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "267_IOPS_id_8_WebService_tr_1534_1st_1882.csv",
+   "target_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+   "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "266_IOPS_id_7_WebService_tr_4010_1st_4110.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+   "target_file": "268_IOPS_id_9_WebService_tr_6216_1st_6316.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+   "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "268_IOPS_id_9_WebService_tr_6216_1st_6316.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+   "target_file": "266_IOPS_id_7_WebService_tr_4010_1st_4110.csv"
+  },
+  {
+   "family": "IOPS",
+   "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+   "target_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+   "target_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+   "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "220_LTDB_id_5_Medical_tr_500_1st_26.csv",
+   "target_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv",
+   "target_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+   "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv",
+   "target_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv",
+   "target_file": "220_LTDB_id_5_Medical_tr_500_1st_26.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+   "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv"
+  },
+  {
+   "family": "LTDB",
+   "source_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv",
+   "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+   "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+   "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "target_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv",
+   "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+   "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv"
+  },
+  {
+   "family": "MGAB",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "233_MGAB_id_9_Synthetic_tr_25000_1st_41300.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+   "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "target_file": "171_MITDB_id_2_Medical_tr_50000_1st_88864.csv"
+  },
+  {
+   "family": "MITDB",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+   "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+   "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+   "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+  },
+  {
+   "family": "MSL",
+   "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+   "target_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+   "target_file": "281_NEK_id_5_WebService_tr_500_1st_974.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv",
+   "target_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "283_NEK_id_7_WebService_tr_500_1st_777.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv",
+   "target_file": "283_NEK_id_7_WebService_tr_500_1st_777.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv",
+   "target_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv",
+   "target_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+   "target_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+   "target_file": "279_NEK_id_3_WebService_tr_500_1st_974.csv"
+  },
+  {
+   "family": "NEK",
+   "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+   "target_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+   "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+   "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv",
+   "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv",
+   "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+   "target_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+   "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv",
+   "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv"
+  },
+  {
+   "family": "OPPORTUNITY",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+   "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "537_SMAP_id_7_Sensor_tr_2077_1st_5394.csv",
+   "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+   "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+   "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+   "target_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv"
+  },
+  {
+   "family": "SMAP",
+   "source_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv",
+   "target_file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "187_SMD_id_10_Facility_tr_5000_1st_15849.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "178_SMD_id_1_Facility_tr_6000_1st_10609.csv",
+   "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+   "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv",
+   "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "target_file": "183_SMD_id_6_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SMD",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+   "target_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+   "target_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "237_SVDB_id_1_Medical_tr_11587_1st_11687.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv",
+   "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "243_SVDB_id_7_Medical_tr_11393_1st_11493.csv",
+   "target_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+  },
+  {
+   "family": "SVDB",
+   "source_file": "238_SVDB_id_2_Medical_tr_25000_1st_71963.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "160_Stock_id_12_Finance_tr_500_1st_14.csv",
+   "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+   "target_file": "156_Stock_id_8_Finance_tr_500_1st_24.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+   "target_file": "151_Stock_id_3_Finance_tr_500_1st_62.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+   "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv",
+   "target_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+   "target_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+   "target_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv",
+   "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+   "target_file": "151_Stock_id_3_Finance_tr_500_1st_62.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+   "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "155_Stock_id_7_Finance_tr_500_1st_18.csv",
+   "target_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv"
+  },
+  {
+   "family": "Stock",
+   "source_file": "156_Stock_id_8_Finance_tr_500_1st_24.csv",
+   "target_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv",
+   "target_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+   "target_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv",
+   "target_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+   "target_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+   "target_file": "287_TODS_id_1_Synthetic_tr_500_1st_11.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv",
+   "target_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv",
+   "target_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv",
+   "target_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "292_TODS_id_6_Synthetic_tr_500_1st_11.csv",
+   "target_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "289_TODS_id_3_Synthetic_tr_500_1st_26.csv",
+   "target_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+   "target_file": "290_TODS_id_4_Synthetic_tr_500_1st_26.csv"
+  },
+  {
+   "family": "TODS",
+   "source_file": "290_TODS_id_4_Synthetic_tr_500_1st_26.csv",
+   "target_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "060_WSD_id_32_WebService_tr_4576_1st_4766.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv",
+   "target_file": "040_WSD_id_12_WebService_tr_4559_1st_9714.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "049_WSD_id_21_WebService_tr_4297_1st_7097.csv",
+   "target_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv",
+   "target_file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+   "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+   "target_file": "039_WSD_id_11_WebService_tr_1746_1st_1846.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "060_WSD_id_32_WebService_tr_4576_1st_4766.csv",
+   "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+   "target_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv"
+  },
+  {
+   "family": "WSD",
+   "source_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+   "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+  }
+ ],
+ "win_criterion": "same as Gate B: event recall after transfer significantly higher than the best real competitor (paired Wilcoxon + bootstrap CI excluding zero) AND usable-share exact McNemar significant; fa_drift reported honestly whatever it shows.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

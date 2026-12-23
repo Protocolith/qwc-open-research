@@ -1,0 +1,33 @@
+{
+ "law": "calibration-variance",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "v3_corridor_coverage_vs_075_target",
+  "per_series": {
+   "BTCUSDT_1h_calib": 0.8276,
+   "DAX_1d": 0.8856,
+   "FTSE_1d": 0.8503
+  },
+  "blind_test_btc_30pct_holdout": 0.758,
+  "spread_pp": 5.8
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "EXPLAINED",
+ "status": "closed-with-residual",
+ "n": 464,
+ "notes": "IMPORTANT, found in passing and NOT yet explained. The v3 corridor's realised coverage ranges 0.828-0.886 against a 0.75 target on these three series (over-coverage of 8-14 pp), while the blind-test run on BTCUSDT with a 30% holdout gave 0.758. The externally quoted '~1 pp calibration error' therefore does NOT hold uniformly for this endpoint/subset. Until explained, the ~1pp figure must not be used as a general claim in external documents. Candidate causes: different holdout split, the ~45-77% publish-rate subset being non-random, or a genuine horizon mismatch between the corridor and next-bar checking.",
+ "correction": "CLOSED 2026-08-09. Cause: my own measurement error (checked close[i+1] against a corridor built for the 3-bar displacement of open). At the correct horizon the over-coverage collapses from 8-14 pp to 3.22 pp, and the blind-test rerun gives 72.7% vs 75.0% (2.27 pp). RESIDUAL, stated honestly: 2-3 pp is still not the '~1 pp' quoted externally, so the brief keeps a caveat that the 1 pp figure holds for the conditions of its original measurement and is not universal.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

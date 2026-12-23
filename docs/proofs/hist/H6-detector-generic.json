@@ -1,0 +1,77 @@
+{
+ "law": "H6-detector-generic",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "our_measure_vs_textbook_two_sample_measures",
+  "measures": {
+   "QWC (Wasserstein)": {
+    "auc": 0.7184
+   },
+   "energy distance": {
+    "auc": 0.6974,
+    "gap_vs_qwc": 0.021,
+    "ci95": [
+     0.0147,
+     0.0272
+    ],
+    "wilcoxon_p": 1.6566450708290008e-11
+   },
+   "kurtosis difference": {
+    "auc": 0.686,
+    "gap_vs_qwc": 0.0324,
+    "ci95": [
+     0.0117,
+     0.0528
+    ],
+    "wilcoxon_p": 0.025010078568561845
+   },
+   "Anderson-Darling": {
+    "auc": 0.6836,
+    "gap_vs_qwc": 0.0348,
+    "ci95": [
+     0.0269,
+     0.0432
+    ],
+    "wilcoxon_p": 6.952924846520016e-16
+   },
+   "Cramer-von Mises": {
+    "auc": 0.6683,
+    "gap_vs_qwc": 0.0501,
+    "ci95": [
+     0.0376,
+     0.0628
+    ],
+    "wilcoxon_p": 4.240473879731208e-15
+   },
+   "Kolmogorov-Smirnov": {
+    "auc": 0.649,
+    "gap_vs_qwc": 0.0694,
+    "ci95": [
+     0.0547,
+     0.085
+    ],
+    "wilcoxon_p": 7.440028668124545e-17
+   }
+  },
+  "n_series": 24,
+  "runs": 192
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "SPECIFIC-CHOICE-MATTERS",
+ "status": "proven",
+ "n": 192,
+ "notes": "Asked whether the winning detector is actually ours. Our measure beats all five textbook two-sample measures significantly (p 0.025 to 7e-17) on the injected-change task. BUT the margins are small (+0.021 to +0.069 AUC) and our measure is itself a textbook quantity. Honest reading: the CLASS of approach (comparing variance-normalised windows) is common knowledge; within that class our specific choice measurably wins but by a modest margin. This is an engineering choice, not an invention — it does not by itself constitute patentable subject matter, and the moat must be sought in the validation corpus, the calibration and the refusal rules. Note this whole comparison inherits H1's injected-change design, which H1-real showed does not transfer to real data.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

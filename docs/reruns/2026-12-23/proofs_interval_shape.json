@@ -1,0 +1,71 @@
+{
+ "law": "L-EFFICIENCY-shape (diagnostic)",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "SHAPE-WRONG",
+ "median_delta_vs_best_pct": 31.23,
+ "per_series": {
+  "DAX_1d": {
+   "qwc_raw": {
+    "coverage": 0.9208,
+    "width_pct": 3.8217,
+    "interval_score": 4.2176
+   },
+   "qwc_squeezed": {
+    "coverage": 0.7624,
+    "width_pct": 2.8666,
+    "interval_score": 3.7946
+   },
+   "squeeze_factor": 0.75,
+   "gauss": {
+    "coverage": 0.7822,
+    "width_pct": 2.2548,
+    "interval_score": 3.1676
+   },
+   "hist": {
+    "coverage": 0.7624,
+    "width_pct": 2.2164,
+    "interval_score": 3.135
+   },
+   "ewma": {
+    "coverage": 0.7327,
+    "width_pct": 2.0208,
+    "interval_score": 2.9116
+   },
+   "_delta_vs_best_pct": 30.33,
+   "_best_baseline": "ewma"
+  },
+  "FTSE_1d": {
+   "qwc_raw": {
+    "coverage": 0.8514,
+    "width_pct": 2.8316,
+    "interval_score": 3.2976
+   },
+   "qwc_squeezed": {
+    "coverage": 0.7973,
+    "width_pct": 2.2689,
+    "interval_score": 3.1283
+   },
+   "squeeze_factor": 0.801,
+   "gauss": {
+    "coverage": 0.8378,
+    "width_pct": 1.602,
+    "interval_score": 2.4588
+   },
+   "hist": {
+    "coverage": 0.8108,
+    "width_pct": 1.5305,
+    "interval_score": 2.4445
+   },
+   "ewma": {
+    "coverage": 0.7973,
+    "width_pct": 1.4777,
+    "interval_score": 2.3676
+   },
+   "_delta_vs_best_pct": 32.13,
+   "_best_baseline": "ewma"
+  }
+ },
+ "notes": "Even at equal coverage QWC is worse by +31.2%. The corridor is misplaced, not only too wide. Scaling cannot fix it.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

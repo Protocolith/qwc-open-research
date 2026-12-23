@@ -1,0 +1,41 @@
+{
+ "law": "Q-unity",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "qsim_reproduces_fingerprints",
+  "df": [
+   1.84,
+   2.5
+  ],
+  "dark": [
+   0.43,
+   0.37
+  ],
+  "lb": [
+   26483,
+   30852
+  ],
+  "H": [
+   0.0,
+   0.0
+  ]
+ },
+ "bm_control": {
+  "value": "none_match"
+ },
+ "verdict": "PASS",
+ "status": "unity-proven",
+ "n": 78462,
+ "notes": "ONE calibrated Q (AR(1) log-vol phi=0.993 + jumps ~15%) reproduces df/dark/clustering/H of BTC together.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

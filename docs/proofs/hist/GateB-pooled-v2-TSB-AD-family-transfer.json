@@ -1,0 +1,1288 @@
+{
+ "benchmark": "TSB-AD-U Gate B POOLED: deduplicated union of both preregistered runs",
+ "source_runs": [
+  "GateB-TSB-AD-family-transfer.json",
+  "GateB-expanded-TSB-AD-family-transfer.json",
+  "GateB-run3-TSB-AD-family-transfer.json"
+ ],
+ "preferred_on_overlap": "GateB-run3-TSB-AD-family-transfer.json",
+ "n_pooled_pairs": 237,
+ "families_represented": [
+  "CATSv2",
+  "Daphnet",
+  "Exathlon",
+  "IOPS",
+  "LTDB",
+  "MGAB",
+  "MITDB",
+  "MSL",
+  "NAB",
+  "NEK",
+  "OPPORTUNITY",
+  "Power",
+  "SED",
+  "SMAP",
+  "SMD",
+  "SVDB",
+  "SWaT",
+  "Stock",
+  "TAO",
+  "TODS",
+  "UCR",
+  "WSD",
+  "YAHOO"
+ ],
+ "n_families_represented": 23,
+ "pairs": [
+  {
+   "source_family": "CATSv2",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "MITDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "SMD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "MSL",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "NEK",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "TODS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "Daphnet",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "MGAB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "Daphnet",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MITDB",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MSL",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "NEK",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SVDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "WSD",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "IOPS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "SMD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "SWaT",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "LTDB",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "IOPS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "NEK",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "Power",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "TAO",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MGAB",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "SMAP",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "LTDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "MGAB",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "MSL",
+   "target_family": "TODS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "SVDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "TODS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "Power",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "SMD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "TODS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "LTDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "MSL",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "UCR",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "YAHOO",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "MITDB",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "NAB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "NEK",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "YAHOO",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SMAP",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "LTDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "MGAB",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "Power",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "SVDB",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "TODS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "WSD",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "Daphnet",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "SWaT",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "TODS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "CATSv2",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "MGAB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "MITDB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "MSL",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "NAB",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "SMD",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "TAO",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "TODS",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "WSD",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "IOPS",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "MSL",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "NEK",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "SMD",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "TODS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "CATSv2",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "MSL",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "SMD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "CATSv2",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "LTDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "MITDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "MSL",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "NEK",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SWaT",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TAO",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TODS",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "CATSv2",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "Exathlon",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "IOPS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "MGAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "NAB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "SMAP",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "SMD",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "Stock",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "TODS",
+   "from_run": "GateB-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "YAHOO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "Daphnet",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "OPPORTUNITY",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "Power",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SED",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SMD",
+   "from_run": "GateB-expanded-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SVDB",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "TAO",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "TODS",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "UCR",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "WSD",
+   "from_run": "GateB-run3-TSB-AD-family-transfer.json"
+  }
+ ],
+ "summary": {
+  "BOCPD": {
+   "n_pairs": 237,
+   "fa_drift_mean": 0.2012,
+   "event_recall_mean": 0.2168,
+   "usable_share": 0.0042
+  },
+  "CUSUM": {
+   "n_pairs": 237,
+   "fa_drift_mean": 0.3771,
+   "event_recall_mean": 0.404,
+   "usable_share": 0.038
+  },
+  "QWC-LSHIFT-fixed": {
+   "n_pairs": 237,
+   "fa_drift_mean": 0.1796,
+   "event_recall_mean": 0.6593,
+   "usable_share": 0.3418
+  },
+  "range-check": {
+   "n_pairs": 237,
+   "fa_drift_mean": 0.1654,
+   "event_recall_mean": 0.4683,
+   "usable_share": 0.1983
+  }
+ },
+ "comparison": {
+  "n_paired_pairs": 237,
+  "best_drift_competitor": "range-check",
+  "fa_drift_ours_minus_best": {
+   "delta": 0.0142,
+   "ci95": [
+    -0.0194,
+    0.0491
+   ],
+   "p": 0.977557
+  },
+  "event_recall_ours_minus_best": {
+   "delta": 0.1911,
+   "ci95": [
+    0.1242,
+    0.2586
+   ],
+   "p": 0.0
+  },
+  "usable_share_mcnemar_ours_vs_best": {
+   "ours_usable": 81,
+   "competitor_usable": 47,
+   "discordant_pairs": 84,
+   "ours_only": 59,
+   "competitor_only": 25,
+   "p_exact_mcnemar": 0.000266
+  }
+ },
+ "notes": "This is a deduplication/aggregation pass over two already-run, already-saved Gate B results, not a new experiment: it removes double-counting of the 11 (source, target) family pairs that both runs happened to draw, then recomputes every statistic once on the union.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

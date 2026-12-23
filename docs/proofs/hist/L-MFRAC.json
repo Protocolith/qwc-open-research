@@ -1,0 +1,28 @@
+{
+ "law": "L-MFRAC",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "mfdfa_width_Dh",
+  "value": 0.19,
+  "business_time": 0.05,
+  "method": "MFDFA"
+ },
+ "bm_control": {
+  "value": 0.02
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 78462,
+ "notes": "multifractal Dh~0.19 (MFDFA robust); collapses to 0.05 in business time (clock/MMAR). Old neg-q metric retracted.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

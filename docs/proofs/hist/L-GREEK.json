@@ -1,0 +1,28 @@
+{
+ "law": "L-GREEK",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "mc_vs_bs_gaussian_limit",
+  "value_C": 0.2025,
+  "bs_C": 0.2025,
+  "atm_smile_ratio": 0.818
+ },
+ "bm_control": {
+  "value": "matches_BS"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 300000,
+ "notes": "MC greeks = Black-Scholes in Gaussian limit; measured-F yields a volatility smile (ATM x0.82).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

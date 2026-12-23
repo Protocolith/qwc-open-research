@@ -1,0 +1,26 @@
+{
+ "law": "L-FDT",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "response_acf_corr",
+  "value": 0.99
+ },
+ "bm_control": {
+  "value": 0.65
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 19999,
+ "notes": "linear response after shock tracks ACF of |r| (fluctuation-dissipation of volatility).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

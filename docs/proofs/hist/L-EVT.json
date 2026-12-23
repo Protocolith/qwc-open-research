@@ -1,0 +1,33 @@
+{
+ "law": "L-EVT",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "tail_index_alpha",
+  "value": 2.5,
+  "range": [
+   2.3,
+   2.9
+  ],
+  "tail": "power-law",
+  "r2_ccdf": 0.994
+ },
+ "bm_control": {
+  "value": null,
+  "note": "tempered/thin"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 78462,
+ "notes": "tail is POWER-LAW (Pareto R2 0.99, 32/32); alpha~2.5 via df/Hill/CCDF; GPD@q95=4.28 was artifact.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

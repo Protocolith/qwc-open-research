@@ -1,0 +1,45 @@
+{
+ "law": "L-LEAD-increment (candidate)",
+ "mode": "HIST",
+ "asof": "2026-08-08",
+ "verdict": "REFUTED",
+ "horizon": 5,
+ "median_gain_pp": 0.0069314610826820555,
+ "positive_series": 3,
+ "total_series": 5,
+ "bm_control_gain_pp": 0.021081349206342193,
+ "per_series": {
+  "SPX_1d": {
+   "vol_only": 0.802313935257919,
+   "vol_plus_shape": 0.8021538234237229,
+   "gain_pp": -0.016011183419617492
+  },
+  "NIKKEI_1d": {
+   "vol_only": 0.6973314789940422,
+   "vol_plus_shape": 0.6966695324286183,
+   "gain_pp": -0.06619465654239542
+  },
+  "GOLD_1d": {
+   "vol_only": 0.7105152853071033,
+   "vol_plus_shape": 0.7117369571899625,
+   "gain_pp": 0.12216718828592654
+  },
+  "WTI_1d": {
+   "vol_only": 0.7208032681208872,
+   "vol_plus_shape": 0.7208725827317141,
+   "gain_pp": 0.0069314610826820555
+  },
+  "FTSE_1d": {
+   "vol_only": 0.7882437952467608,
+   "vol_plus_shape": 0.7902021109955811,
+   "gain_pp": 0.19583157488203273
+  },
+  "_BM_control": {
+   "vol_only": 0.5512431795634921,
+   "vol_plus_shape": 0.5514539930555555,
+   "gain_pp": 0.021081349206342193
+  }
+ },
+ "notes": "There is no gain: +0.01 pp. The shape is redundant given volatility for predicting large moves.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

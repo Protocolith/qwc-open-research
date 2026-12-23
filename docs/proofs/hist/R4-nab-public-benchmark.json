@@ -1,0 +1,84 @@
+{
+ "law": "R4-nab-public-benchmark",
+ "mode": "external-third-party",
+ "asof": "2026-08-15",
+ "statistic": {
+  "name": "NAB_public_benchmark_58_series_116_windows",
+  "why_this_matters": "FIRST external check in the project's history: labels, scoring function and 15 competitor scores were all fixed by a third party BEFORE we ran",
+  "our_config": {
+   "WR": 60,
+   "WB": 180,
+   "note": "identical to W1.3/W2.1/W2.2/R1 — zero per-series tuning"
+  },
+  "our_scores": {
+   "standard": {
+    "score": 9.45,
+    "threshold": 0.9997177310595307
+   },
+   "reward_low_FP_rate": {
+    "score": 0.0,
+    "threshold": 1.0
+   },
+   "reward_low_FN_rate": {
+    "score": 16.39,
+    "threshold": 0.9997177310595307
+   }
+  },
+  "scorer_validation": {
+   "null_detector": 0.0,
+   "must_be": 0.0,
+   "perfect_detector": 99.975,
+   "must_be_2": 100.0,
+   "random_20_seed_sets": {
+    "mean": 10.14,
+    "range": [
+     3.95,
+     18.46
+    ],
+    "published_single_run": 16.83,
+    "conclusion": "published value lies INSIDE our seed spread -> single-seed check was the wrong test; the two exact invariants validate the scorer"
+   },
+   "windowedGaussian_cross_check": {
+    "ours": 32.29,
+    "published": 39.65,
+    "conclusion": "our re-implementations run ~7 points light; not enough to explain the gap"
+   }
+  },
+  "leaderboard_standard": {
+   "ARTime": 74.85377223215792,
+   "numenta": 70.10105611943965,
+   "contextOSE": 69.89956896844828,
+   "htmjava": 65.54990960125,
+   "numentaTM": 64.55346441254311,
+   "earthgeckoSkyline": 58.20022252594827,
+   "knncad": 57.99434335898808,
+   "relativeEntropy": 54.64274893469828,
+   "randomCutForest": 51.717054557073276,
+   "twitterADVec": 47.06195725408189,
+   "windowedGaussian": 39.649523496077585,
+   "skyline": 35.687043255862065,
+   "random": 16.831768350517237,
+   "expose": 16.43666922426724,
+   "null": 0.0
+  },
+  "our_rank": 15,
+  "of": 16
+ },
+ "bm_control": {
+  "value": "n/a: external public benchmark"
+ },
+ "verdict": "FAILS-EXTERNAL-BENCHMARK",
+ "status": "boundary-proven",
+ "n": 58,
+ "notes": "THE FIRST EXTERNAL CHECK IN THE HISTORY OF THE PROJECT, and the claim of universality DID NOT SURVIVE it. Standard profile: our score is 9.45 while the RANDOM detector averages 10.14, that is, the level of a coin. Leaders: ARTime 74.85, Numenta 70.10, and even the weakest real method, skyline, has 35.69, about four times ours. Profile reward_low_FN: 16.39 against 22.62 for random, also below. THE NUMBER IS TRUSTWORTHY by two exact invariants: a silent detector gives exactly 0.000, a perfect one 99.975. The first self-check (one seed of a random detector) was rejected as unsuitable: the spread over seeds is 3.95-18.46. WHAT IT MEANS. Either our claim \"one setting works on any series\" is MUCH narrower than we stated (our instrument detects a change of distribution SHAPE, while NAB is dominated by single outliers and level shifts, a task it was not built for), or the method is weaker than internal checks showed. Both readings require narrowing the public wording IMMEDIATELY. TWO DEFECTS OF OUR OWN INSTRUMENT found by this run: (1) the resolution of a tail probability cannot be better than 1/length of history; at 100 points the score stuck at one and produced a stream of false alarms; raised to 500; (2) the method is structurally unsuited to single outliers, because a window of 60 points smears them.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

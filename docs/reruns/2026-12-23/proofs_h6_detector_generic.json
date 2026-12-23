@@ -1,0 +1,60 @@
+{
+ "law": "H6-detector-generic",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "SPECIFIC-CHOICE-MATTERS",
+ "n_series": 24,
+ "runs": 192,
+ "measures": {
+  "QWC (Wasserstein)": {
+   "auc": 0.7184
+  },
+  "energy distance": {
+   "auc": 0.6974,
+   "gap_vs_qwc": 0.021,
+   "ci95": [
+    0.0147,
+    0.0272
+   ],
+   "wilcoxon_p": 1.6566450708290008e-11
+  },
+  "kurtosis difference": {
+   "auc": 0.686,
+   "gap_vs_qwc": 0.0324,
+   "ci95": [
+    0.0117,
+    0.0528
+   ],
+   "wilcoxon_p": 0.025010078568561845
+  },
+  "Anderson-Darling": {
+   "auc": 0.6836,
+   "gap_vs_qwc": 0.0348,
+   "ci95": [
+    0.0269,
+    0.0432
+   ],
+   "wilcoxon_p": 6.952924846520016e-16
+  },
+  "Cramer-von Mises": {
+   "auc": 0.6683,
+   "gap_vs_qwc": 0.0501,
+   "ci95": [
+    0.0376,
+    0.0628
+   ],
+   "wilcoxon_p": 4.240473879731208e-15
+  },
+  "Kolmogorov-Smirnov": {
+   "auc": 0.649,
+   "gap_vs_qwc": 0.0694,
+   "ci95": [
+    0.0547,
+    0.085
+   ],
+   "wilcoxon_p": 7.440028668124545e-17
+  }
+ },
+ "notes": "Our quantity is significantly better than ALL textbook measures. The specific technical choice matters.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

@@ -1,0 +1,6572 @@
+{
+ "benchmark": "Gate E: tenant->tenant threshold transfer within one system type (SaaS setting)",
+ "generated_utc": "2026-08-23T17:54:00Z",
+ "preregistration": {
+  "seed": 20260823,
+  "eligibility_rule": "family qualifies iff all its series share ONE domain label (tenant-differentiated, not kind-differentiated) and n>=6; computed from filenames only, never from results",
+  "eligible_families": [
+   "Exathlon",
+   "IOPS",
+   "LTDB",
+   "MGAB",
+   "MITDB",
+   "MSL",
+   "NEK",
+   "OPPORTUNITY",
+   "SMAP",
+   "SMD",
+   "SVDB",
+   "Stock",
+   "TODS",
+   "WSD"
+  ],
+  "rejected_families": {
+   "NAB": "mixed-kind",
+   "Daphnet": "too-few-series",
+   "SED": "too-few-series",
+   "TAO": "too-few-series",
+   "CATSv2": "too-few-series",
+   "Power": "too-few-series",
+   "UCR": "mixed-kind",
+   "SWaT": "too-few-series",
+   "YAHOO": "mixed-kind"
+  },
+  "n_pairs": 168,
+  "pairs": [
+   {
+    "family": "Exathlon",
+    "source_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv",
+    "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+    "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv",
+    "target_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+    "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv",
+    "target_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+    "target_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+    "target_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+    "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "814_Exathlon_id_5_Facility_tr_10766_1st_12590.csv",
+    "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+    "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv",
+    "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "Exathlon",
+    "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+    "target_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv",
+    "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "267_IOPS_id_8_WebService_tr_1534_1st_1882.csv",
+    "target_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+    "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+    "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+    "target_file": "266_IOPS_id_7_WebService_tr_4010_1st_4110.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+    "target_file": "268_IOPS_id_9_WebService_tr_6216_1st_6316.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+    "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+    "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+    "target_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+    "target_file": "268_IOPS_id_9_WebService_tr_6216_1st_6316.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+    "target_file": "266_IOPS_id_7_WebService_tr_4010_1st_4110.csv"
+   },
+   {
+    "family": "IOPS",
+    "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+    "target_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+    "target_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+    "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "220_LTDB_id_5_Medical_tr_500_1st_26.csv",
+    "target_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+    "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv",
+    "target_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+    "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv",
+    "target_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "216_LTDB_id_1_Medical_tr_500_1st_266.csv",
+    "target_file": "220_LTDB_id_5_Medical_tr_500_1st_26.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+    "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+    "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+    "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv"
+   },
+   {
+    "family": "LTDB",
+    "source_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv",
+    "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+    "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv",
+    "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+    "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+    "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+    "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+    "target_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+    "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+    "target_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+    "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv",
+    "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+    "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv"
+   },
+   {
+    "family": "MGAB",
+    "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+    "target_file": "233_MGAB_id_9_Synthetic_tr_25000_1st_41300.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+    "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+    "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+    "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+    "target_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+    "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+    "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+    "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+    "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+    "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+    "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+    "target_file": "171_MITDB_id_2_Medical_tr_50000_1st_88864.csv"
+   },
+   {
+    "family": "MITDB",
+    "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+    "target_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+    "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+    "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+    "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+    "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+    "target_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+    "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+    "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+    "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+    "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+    "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+    "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv"
+   },
+   {
+    "family": "MSL",
+    "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+    "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+    "target_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+    "target_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+    "target_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+    "target_file": "281_NEK_id_5_WebService_tr_500_1st_974.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv",
+    "target_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+    "target_file": "283_NEK_id_7_WebService_tr_500_1st_777.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv",
+    "target_file": "283_NEK_id_7_WebService_tr_500_1st_777.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "282_NEK_id_6_WebService_tr_500_1st_64.csv",
+    "target_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv",
+    "target_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+    "target_file": "278_NEK_id_2_WebService_tr_500_1st_64.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+    "target_file": "279_NEK_id_3_WebService_tr_500_1st_974.csv"
+   },
+   {
+    "family": "NEK",
+    "source_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+    "target_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+    "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+    "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+    "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+    "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv",
+    "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv",
+    "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+    "target_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+    "target_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+    "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+    "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv",
+    "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv"
+   },
+   {
+    "family": "OPPORTUNITY",
+    "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+    "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+    "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "537_SMAP_id_7_Sensor_tr_2077_1st_5394.csv",
+    "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+    "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+    "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+    "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+    "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+    "target_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+    "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+    "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+    "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+    "target_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv"
+   },
+   {
+    "family": "SMAP",
+    "source_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv",
+    "target_file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+    "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+    "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "187_SMD_id_10_Facility_tr_5000_1st_15849.csv",
+    "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "178_SMD_id_1_Facility_tr_6000_1st_10609.csv",
+    "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+    "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+    "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+    "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+    "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv",
+    "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+    "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+    "target_file": "183_SMD_id_6_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SMD",
+    "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+    "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+    "target_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+    "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+    "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+    "target_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+    "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+    "target_file": "237_SVDB_id_1_Medical_tr_11587_1st_11687.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+    "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+    "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv",
+    "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "243_SVDB_id_7_Medical_tr_11393_1st_11493.csv",
+    "target_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+    "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv"
+   },
+   {
+    "family": "SVDB",
+    "source_file": "238_SVDB_id_2_Medical_tr_25000_1st_71963.csv",
+    "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "160_Stock_id_12_Finance_tr_500_1st_14.csv",
+    "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+    "target_file": "156_Stock_id_8_Finance_tr_500_1st_24.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+    "target_file": "151_Stock_id_3_Finance_tr_500_1st_62.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+    "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv",
+    "target_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+    "target_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+    "target_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "162_Stock_id_14_Finance_tr_500_1st_4.csv",
+    "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv",
+    "target_file": "151_Stock_id_3_Finance_tr_500_1st_62.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv",
+    "target_file": "166_Stock_id_18_Finance_tr_500_1st_18.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "155_Stock_id_7_Finance_tr_500_1st_18.csv",
+    "target_file": "165_Stock_id_17_Finance_tr_500_1st_7.csv"
+   },
+   {
+    "family": "Stock",
+    "source_file": "156_Stock_id_8_Finance_tr_500_1st_24.csv",
+    "target_file": "149_Stock_id_1_Finance_tr_500_1st_7.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv",
+    "target_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+    "target_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv",
+    "target_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+    "target_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+    "target_file": "287_TODS_id_1_Synthetic_tr_500_1st_11.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv",
+    "target_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "294_TODS_id_8_Synthetic_tr_500_1st_200.csv",
+    "target_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv",
+    "target_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "292_TODS_id_6_Synthetic_tr_500_1st_11.csv",
+    "target_file": "293_TODS_id_7_Synthetic_tr_500_1st_7.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "289_TODS_id_3_Synthetic_tr_500_1st_26.csv",
+    "target_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+    "target_file": "290_TODS_id_4_Synthetic_tr_500_1st_26.csv"
+   },
+   {
+    "family": "TODS",
+    "source_file": "290_TODS_id_4_Synthetic_tr_500_1st_26.csv",
+    "target_file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "060_WSD_id_32_WebService_tr_4576_1st_4766.csv",
+    "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+    "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv",
+    "target_file": "040_WSD_id_12_WebService_tr_4559_1st_9714.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+    "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "049_WSD_id_21_WebService_tr_4297_1st_7097.csv",
+    "target_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv",
+    "target_file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+    "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+    "target_file": "039_WSD_id_11_WebService_tr_1746_1st_1846.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "060_WSD_id_32_WebService_tr_4576_1st_4766.csv",
+    "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+    "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+    "target_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv"
+   },
+   {
+    "family": "WSD",
+    "source_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+    "target_file": "032_WSD_id_4_WebService_tr_4559_1st_11822.csv"
+   }
+  ],
+  "win_criterion": "same as Gate B: event recall after transfer significantly higher than the best real competitor (paired Wilcoxon + bootstrap CI excluding zero) AND usable-share exact McNemar significant; fa_drift reported honestly whatever it shows."
+ },
+ "n_scored_pairs": 126,
+ "summary": {
+  "QWC-LSHIFT-fixed": {
+   "n_pairs": 126,
+   "fa_drift_mean": 0.1078,
+   "event_recall_mean": 0.7191,
+   "usable_share": 0.4841
+  },
+  "BOCPD": {
+   "n_pairs": 126,
+   "fa_drift_mean": 0.1499,
+   "event_recall_mean": 0.2897,
+   "usable_share": 0.2063
+  },
+  "CUSUM": {
+   "n_pairs": 126,
+   "fa_drift_mean": 0.4323,
+   "event_recall_mean": 0.6099,
+   "usable_share": 0.0635
+  },
+  "range-check": {
+   "n_pairs": 126,
+   "fa_drift_mean": 0.1387,
+   "event_recall_mean": 0.7101,
+   "usable_share": 0.3095
+  }
+ },
+ "comparison": {
+  "n_paired_pairs": 126,
+  "best_drift_competitor": "range-check",
+  "fa_drift_ours_minus_best": {
+   "delta": -0.0309,
+   "ci95": [
+    -0.0658,
+    0.0053
+   ],
+   "p": 0.004254
+  },
+  "event_recall_ours_minus_best": {
+   "delta": 0.009,
+   "ci95": [
+    -0.0966,
+    0.1141
+   ],
+   "p": 0.567631
+  },
+  "usable_share_mcnemar_ours_vs_best": {
+   "ours_usable": 61,
+   "competitor_usable": 39,
+   "discordant_pairs": 52,
+   "ours_only": 37,
+   "competitor_only": 15,
+   "p_exact_mcnemar": 0.003185
+  }
+ },
+ "per_family": {
+  "Exathlon": {
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "n_pairs": 12,
+   "ours_recall": 0.917,
+   "best_competitor_recall": 0.583
+  },
+  "IOPS": {
+   "vertical": "SaaS (service KPIs)",
+   "n_pairs": 10,
+   "ours_recall": 0.925,
+   "best_competitor_recall": 1.0
+  },
+  "LTDB": {
+   "vertical": "clinical (patients)",
+   "n_pairs": 7,
+   "ours_recall": 0.72,
+   "best_competitor_recall": 0.988
+  },
+  "MGAB": {
+   "vertical": "synthetic",
+   "n_pairs": 12,
+   "ours_recall": 0.667,
+   "best_competitor_recall": 0.333
+  },
+  "MITDB": {
+   "vertical": "clinical (patients)",
+   "n_pairs": 12,
+   "ours_recall": 0.917,
+   "best_competitor_recall": 0.583
+  },
+  "MSL": {
+   "vertical": "aerospace (spacecraft channels)",
+   "n_pairs": 12,
+   "ours_recall": 0.625,
+   "best_competitor_recall": 0.667
+  },
+  "NEK": {
+   "vertical": "SaaS (web services)",
+   "n_pairs": 4,
+   "ours_recall": 0.875,
+   "best_competitor_recall": 0.875
+  },
+  "OPPORTUNITY": {
+   "vertical": "wearables (subjects)",
+   "n_pairs": 12,
+   "ours_recall": 0.667,
+   "best_competitor_recall": 1.0
+  },
+  "SMAP": {
+   "vertical": "aerospace (spacecraft channels)",
+   "n_pairs": 12,
+   "ours_recall": 0.389,
+   "best_competitor_recall": 1.0
+  },
+  "SMD": {
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "n_pairs": 12,
+   "ours_recall": 0.646,
+   "best_competitor_recall": 0.979
+  },
+  "SVDB": {
+   "vertical": "clinical (patients)",
+   "n_pairs": 12,
+   "ours_recall": 0.667,
+   "best_competitor_recall": 0.858
+  },
+  "TODS": {
+   "vertical": "synthetic",
+   "n_pairs": 1,
+   "ours_recall": 0.652,
+   "best_competitor_recall": 1.0
+  },
+  "WSD": {
+   "vertical": "SaaS (web services)",
+   "n_pairs": 8,
+   "ours_recall": 0.781,
+   "best_competitor_recall": 0.406
+  }
+ },
+ "verdict": "PARTIAL",
+ "notes": "Only one of the two mandatory axes is significant, as in Gate B. The judgement is cautious.",
+ "per_pair": [
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5901099363274878,
+     "fa_rate": 0.010587102983638113,
+     "fa_drift": 0.039412897016361886,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1839.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999982983,
+     "fa_rate": 0.10659287776708373,
+     "fa_drift": 0.05659287776708373,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 21.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 279.72531145174474,
+     "fa_rate": 0.9992781520692974,
+     "fa_drift": 0.9492781520692973,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 1.0,
+     "fa_rate": 0.4574109720885467,
+     "fa_drift": 0.4074109720885467,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+   "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.40781831764442955,
+     "fa_rate": 0.045476419634263715,
+     "fa_drift": 0.004523580365736288,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 32.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 131.4070122539978,
+     "fa_rate": 0.5187680461982676,
+     "fa_drift": 0.46876804619826756,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 15.099999999999998,
+     "fa_rate": 0.006737247353224254,
+     "fa_drift": 0.043262752646775746,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 18.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv",
+   "target_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2652060913675254,
+     "fa_rate": 0.39340712223291624,
+     "fa_drift": 0.34340712223291625,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 411.6804362621924,
+     "fa_rate": 0.8780076997112608,
+     "fa_drift": 0.8280076997112608,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.8000000000000007,
+     "fa_rate": 0.5091434071222329,
+     "fa_drift": 0.45914340712223295,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+   "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.40781831764442955,
+     "fa_rate": 0.571944177093359,
+     "fa_drift": 0.5219441770933589,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 131.4070122539978,
+     "fa_rate": 0.5187680461982676,
+     "fa_drift": 0.46876804619826756,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 12.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 15.099999999999998,
+     "fa_rate": 0.048845043310875844,
+     "fa_drift": 0.0011549566891241592,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv",
+   "target_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.40781831764442955,
+     "fa_rate": 0.3243510996631662,
+     "fa_drift": 0.27435109966316623,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1906.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 131.4070122539978,
+     "fa_rate": 1.0,
+     "fa_drift": 0.95,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 15.099999999999998,
+     "fa_rate": 0.54428373291064,
+     "fa_drift": 0.49428373291064004,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.35644255046528894,
+     "fa_rate": 0.010587102983638113,
+     "fa_drift": 0.039412897016361886,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 32.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1674025.7676067005,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 165.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+   "target_file": "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7887873135582129,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 568142918209.1475,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 69206016.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv",
+   "target_file": "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7887873135582129,
+     "fa_rate": 0.07651588065447545,
+     "fa_drift": 0.02651588065447545,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1932.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 568142918209.1475,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 69206016.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "814_Exathlon_id_5_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2652060913675254,
+     "fa_rate": 0.16000962463907603,
+     "fa_drift": 0.11000962463907603,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 411.6804362621924,
+     "fa_rate": 0.9990375360923965,
+     "fa_drift": 0.9490375360923965,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.8000000000000007,
+     "fa_rate": 0.4408084696823869,
+     "fa_drift": 0.3908084696823869,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.35644255046528894,
+     "fa_rate": 0.0940808469682387,
+     "fa_drift": 0.04408084696823869,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 28.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1674025.7676067005,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 165.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv",
+   "target_file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3733060497675984,
+     "fa_rate": 0.02550529355149182,
+     "fa_drift": 0.024494706448508183,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 580421.0933873786,
+     "fa_rate": 0.5187680461982676,
+     "fa_drift": 0.46876804619826756,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 278.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 55266.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "Exathlon",
+   "vertical": "SaaS/infra (Spark streaming jobs)",
+   "source_file": "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+   "target_file": "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.35644255046528894,
+     "fa_rate": 0.0940808469682387,
+     "fa_drift": 0.04408084696823869,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 28.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1674025.7676067005,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 165.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3688.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3316945410882426,
+     "fa_rate": 0.030181757545439385,
+     "fa_drift": 0.019818242454560618,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 30.802498241935826,
+     "fa_rate": 1.0,
+     "fa_drift": 0.95,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 1.69985289222,
+     "fa_rate": 0.3416708354177089,
+     "fa_drift": 0.2916708354177089,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "267_IOPS_id_8_WebService_tr_1534_1st_1882.csv",
+   "target_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.563270231415721,
+     "fa_rate": 0.02869536202869536,
+     "fa_drift": 0.021304637971304642,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 61.70873652001677,
+     "fa_rate": 0.9941608274941608,
+     "fa_drift": 0.9441608274941607,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 1.377133741957725,
+     "fa_rate": 0.009342676009342675,
+     "fa_drift": 0.04065732399065733,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.40830778446417615,
+     "fa_rate": 0.029848257462064366,
+     "fa_drift": 0.020151742537935637,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 3860.912504445859,
+     "fa_rate": 0.984992496248124,
+     "fa_drift": 0.934992496248124,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.59999990464,
+     "fa_rate": 0.6313156578289144,
+     "fa_drift": 0.5813156578289144,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv",
+   "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.40830778446417615,
+     "fa_rate": 0.3381429298930572,
+     "fa_drift": 0.28814292989305723,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 105.0,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 3860.912504445859,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 105.0,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.59999990464,
+     "fa_rate": 0.30538108979799694,
+     "fa_drift": 0.25538108979799695,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 37.5,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "266_IOPS_id_7_WebService_tr_4010_1st_4110.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.24617005227522976,
+     "fa_rate": 0.05408573342263898,
+     "fa_drift": 0.0040857334226389805,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 2.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 114.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 113658.53771695534,
+     "fa_rate": 0.4778968519758875,
+     "fa_drift": 0.4278968519758875,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 62.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 4.140000000000001,
+     "fa_rate": 0.024614869390488948,
+     "fa_drift": 0.025385130609511055,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+   "target_file": "262_IOPS_id_3_WebService_tr_7028_1st_7128.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2574585868545773,
+     "fa_rate": 0.04385526096381524,
+     "fa_drift": 0.00614473903618476,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 5564.508973432355,
+     "fa_rate": 0.9786559946639987,
+     "fa_drift": 0.9286559946639986,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.45250003933548627,
+     "fa_rate": 0.6673336668334167,
+     "fa_drift": 0.6173336668334166,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+   "target_file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6316544958664471,
+     "fa_rate": 0.026141571889322694,
+     "fa_drift": 0.02385842811067731,
+     "usable": true,
+     "event_recall": 0.25,
+     "delay_median": 103.5,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 105.0,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 334.9180856496733,
+     "fa_rate": 0.31047360380241046,
+     "fa_drift": 0.26047360380241047,
+     "usable": false,
+     "event_recall": 0.625,
+     "delay_median": 68.0,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.22239255076986542,
+     "fa_rate": 0.4893905958241385,
+     "fa_drift": 0.43939059582413853,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "269_IOPS_id_10_WebService_tr_1216_1st_1728.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.24617005227522976,
+     "fa_rate": 0.21008926717874196,
+     "fa_drift": 0.16008926717874195,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 124.5,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 113658.53771695534,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 124.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 4.140000000000001,
+     "fa_rate": 0.015777454847415405,
+     "fa_drift": 0.0342225451525846,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 6.5,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+   "target_file": "268_IOPS_id_9_WebService_tr_6216_1st_6316.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.24617005227522976,
+     "fa_rate": 0.16210374639769454,
+     "fa_drift": 0.11210374639769453,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 113658.53771695534,
+     "fa_rate": 0.8451008645533141,
+     "fa_drift": 0.7951008645533141,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 4.140000000000001,
+     "fa_rate": 0.4329971181556196,
+     "fa_drift": 0.3829971181556196,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "IOPS",
+   "vertical": "SaaS (service KPIs)",
+   "source_file": "261_IOPS_id_2_WebService_tr_2178_1st_2278.csv",
+   "target_file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6316544958664471,
+     "fa_rate": 0.027731373204143,
+     "fa_drift": 0.022268626795857,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 3.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 114.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 334.9180856496733,
+     "fa_rate": 0.9787838289341797,
+     "fa_drift": 0.9287838289341797,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.22239255076986542,
+     "fa_rate": 0.2935182091546943,
+     "fa_drift": 0.2435182091546943,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+   "target_file": "218_LTDB_id_3_Medical_tr_500_1st_266.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6383028928540764,
+     "fa_rate": 0.12103929024081116,
+     "fa_drift": 0.07103929024081115,
+     "usable": true,
+     "event_recall": 0.8333333333333334,
+     "delay_median": 154.0,
+     "n_events": 12
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 210.0,
+     "n_events": 12
+    },
+    "CUSUM": {
+     "threshold": 7.218527086964279,
+     "fa_rate": 0.7667934093789607,
+     "fa_drift": 0.7167934093789606,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 12
+    },
+    "range-check": {
+     "threshold": 0.20999999999999996,
+     "fa_rate": 0.15652724968314322,
+     "fa_drift": 0.10652724968314321,
+     "usable": false,
+     "event_recall": 0.9166666666666666,
+     "delay_median": 154.5,
+     "n_events": 12
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv",
+   "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6383028928540764,
+     "fa_rate": 0.192777482740308,
+     "fa_drift": 0.142777482740308,
+     "usable": false,
+     "event_recall": 0.6666666666666666,
+     "delay_median": 50.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 248.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 7.218527086964279,
+     "fa_rate": 0.010975393875022128,
+     "fa_drift": 0.03902460612497788,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 50.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.20999999999999996,
+     "fa_rate": 0.15418658169587537,
+     "fa_drift": 0.10418658169587537,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 48.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8716969591790533,
+     "fa_rate": 0.004618937644341801,
+     "fa_drift": 0.045381062355658204,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 121.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 371.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 11.07152818639281,
+     "fa_rate": 0.14265411263101793,
+     "fa_drift": 0.09265411263101793,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 55.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.15000000000000002,
+     "fa_rate": 0.16645940664416414,
+     "fa_drift": 0.11645940664416414,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+   "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7769123850080916,
+     "fa_rate": 0.057692307692307696,
+     "fa_drift": 0.007692307692307693,
+     "usable": true,
+     "event_recall": 0.75,
+     "delay_median": 325.0,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 669.0,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 19.91367740333304,
+     "fa_rate": 0.14985486211901305,
+     "fa_drift": 0.09985486211901305,
+     "usable": true,
+     "event_recall": 0.25,
+     "delay_median": 664.0,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.5599999999999996,
+     "fa_rate": 0.16545718432510886,
+     "fa_drift": 0.11545718432510886,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 36.0,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8716969591790533,
+     "fa_rate": 0.0003540449637103912,
+     "fa_drift": 0.04964595503628961,
+     "usable": false,
+     "event_recall": 0.6666666666666666,
+     "delay_median": 195.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 248.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 11.07152818639281,
+     "fa_rate": 0.0024783147459727386,
+     "fa_drift": 0.047521685254027266,
+     "usable": false,
+     "event_recall": 0.6666666666666666,
+     "delay_median": 51.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.15000000000000002,
+     "fa_rate": 0.2501327668613914,
+     "fa_drift": 0.20013276686139142,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 48.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+   "target_file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7898174053093293,
+     "fa_rate": 0.03872801563332741,
+     "fa_drift": 0.011271984366672594,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 21.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 371.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 4.804090837702881,
+     "fa_rate": 0.24746846686800497,
+     "fa_drift": 0.19746846686800495,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 53.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.3500000000000001,
+     "fa_rate": 0.07425830520518742,
+     "fa_drift": 0.024258305205187417,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "LTDB",
+   "vertical": "clinical (patients)",
+   "source_file": "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv",
+   "target_file": "221_LTDB_id_6_Medical_tr_500_1st_26.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8716969591790533,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.125,
+     "delay_median": 617.0,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 669.0,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 11.07152818639281,
+     "fa_rate": 0.3515965166908563,
+     "fa_drift": 0.3015965166908563,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 111.5,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.15000000000000002,
+     "fa_rate": 0.29390420899854863,
+     "fa_drift": 0.24390420899854864,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 27.5,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+   "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.30394015017609055,
+     "fa_rate": 0.0691275167785235,
+     "fa_drift": 0.019127516778523493,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9999998717343542,
+     "fa_rate": 0.05855704697986577,
+     "fa_drift": 0.00855704697986577,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 112.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 2281.1865424366238,
+     "fa_rate": 0.5335570469798657,
+     "fa_drift": 0.48355704697986573,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 60.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.12626567717426562,
+     "fa_rate": 0.1395973154362416,
+     "fa_drift": 0.0895973154362416,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.30572472810996854,
+     "fa_rate": 0.05568561872909699,
+     "fa_drift": 0.005685618729096988,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 51.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999400098531,
+     "fa_rate": 0.04983277591973244,
+     "fa_drift": 0.00016722408026756397,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2300.854470097409,
+     "fa_rate": 0.5188963210702341,
+     "fa_drift": 0.4688963210702341,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16460822210272985,
+     "fa_rate": 0.053177257525083614,
+     "fa_drift": 0.0031772575250836113,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31540815746264134,
+     "fa_rate": 0.03461538461538462,
+     "fa_drift": 0.015384615384615385,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 16.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999535232932,
+     "fa_rate": 0.025585284280936454,
+     "fa_drift": 0.02441471571906355,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2271.2129519835185,
+     "fa_rate": 0.5270903010033445,
+     "fa_drift": 0.47709030100334454,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16658077341139954,
+     "fa_rate": 0.03595317725752508,
+     "fa_drift": 0.014046822742474922,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31160999324849964,
+     "fa_rate": 0.05167224080267559,
+     "fa_drift": 0.0016722408026755842,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999579437151,
+     "fa_rate": 0.036120401337792644,
+     "fa_drift": 0.013879598662207358,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 17.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2280.485484098631,
+     "fa_rate": 0.5193979933110368,
+     "fa_drift": 0.46939799331103677,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16616593547572545,
+     "fa_rate": 0.07123745819397993,
+     "fa_drift": 0.02123745819397993,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv",
+   "target_file": "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.30394015017609055,
+     "fa_rate": 0.061036789297658864,
+     "fa_drift": 0.011036789297658861,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 16.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999998717343542,
+     "fa_rate": 0.06404682274247492,
+     "fa_drift": 0.014046822742474915,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2281.1865424366238,
+     "fa_rate": 0.5255852842809364,
+     "fa_drift": 0.47558528428093644,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.12626567717426562,
+     "fa_rate": 0.06739130434782609,
+     "fa_drift": 0.017391304347826084,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 107.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31160999324849964,
+     "fa_rate": 0.047658862876254184,
+     "fa_drift": 0.0023411371237458192,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999579437151,
+     "fa_rate": 0.03260869565217391,
+     "fa_drift": 0.01739130434782609,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2280.485484098631,
+     "fa_rate": 0.5284280936454849,
+     "fa_drift": 0.47842809364548494,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16616593547572545,
+     "fa_rate": 0.06254180602006688,
+     "fa_drift": 0.012541806020066881,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31319725727661024,
+     "fa_rate": 0.042140468227424746,
+     "fa_drift": 0.007859531772575257,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 65.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999163188775,
+     "fa_rate": 0.06020066889632107,
+     "fa_drift": 0.010200668896321069,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2294.1846344027404,
+     "fa_rate": 0.5198996655518394,
+     "fa_drift": 0.46989966555183943,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16742585680732036,
+     "fa_rate": 0.04431438127090301,
+     "fa_drift": 0.0056856187290969945,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "target_file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31540815746264134,
+     "fa_rate": 0.04381270903010034,
+     "fa_drift": 0.006187290969899666,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999535232932,
+     "fa_rate": 0.051337792642140466,
+     "fa_drift": 0.0013377926421404632,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 101.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2271.2129519835185,
+     "fa_rate": 0.5301003344481605,
+     "fa_drift": 0.4801003344481605,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16658077341139954,
+     "fa_rate": 0.07173913043478261,
+     "fa_drift": 0.021739130434782608,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 96.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31160999324849964,
+     "fa_rate": 0.044816053511705686,
+     "fa_drift": 0.0051839464882943165,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 64.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999579437151,
+     "fa_rate": 0.04147157190635452,
+     "fa_drift": 0.008528428093645485,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2280.485484098631,
+     "fa_rate": 0.5225752508361204,
+     "fa_drift": 0.47257525083612045,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16616593547572545,
+     "fa_rate": 0.053177257525083614,
+     "fa_drift": 0.0031772575250836113,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv",
+   "target_file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31403776422593754,
+     "fa_rate": 0.04665551839464883,
+     "fa_drift": 0.0033444816053511753,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.999999829409219,
+     "fa_rate": 0.1020066889632107,
+     "fa_drift": 0.0520066889632107,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 16.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2297.3345431241114,
+     "fa_rate": 0.5172240802675585,
+     "fa_drift": 0.4672240802675585,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.14629850883292783,
+     "fa_rate": 0.09180602006688963,
+     "fa_drift": 0.04180602006688963,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+   "target_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31023221476308044,
+     "fa_rate": 0.058221476510067115,
+     "fa_drift": 0.008221476510067112,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9999999287486979,
+     "fa_rate": 0.03976510067114094,
+     "fa_drift": 0.010234899328859064,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 115.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 2289.3524363986894,
+     "fa_rate": 0.5312080536912752,
+     "fa_drift": 0.48120805369127523,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 60.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.17275964811599342,
+     "fa_rate": 0.03540268456375839,
+     "fa_drift": 0.014597315436241612,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MGAB",
+   "vertical": "synthetic",
+   "source_file": "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv",
+   "target_file": "233_MGAB_id_9_Synthetic_tr_25000_1st_41300.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31160999324849964,
+     "fa_rate": 0.05301003344481605,
+     "fa_drift": 0.0030100334448160473,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999579437151,
+     "fa_rate": 0.03260869565217391,
+     "fa_drift": 0.01739130434782609,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2280.485484098631,
+     "fa_rate": 0.5232441471571906,
+     "fa_drift": 0.4732441471571906,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.16616593547572545,
+     "fa_rate": 0.05351170568561873,
+     "fa_drift": 0.0035117056856187254,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.9068102506180808,
+     "fa_rate": 0.010153482880755607,
+     "fa_drift": 0.0398465171192444,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1094.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1145.3688407420427,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.265,
+     "fa_rate": 0.0717827626918536,
+     "fa_drift": 0.0217827626918536,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 169.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7276153943025488,
+     "fa_rate": 0.08665879574970484,
+     "fa_drift": 0.036658795749704834,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 23.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 902.9742018204812,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.77,
+     "fa_rate": 0.29208972845336484,
+     "fa_drift": 0.24208972845336485,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 160.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+   "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8038264689994158,
+     "fa_rate": 0.16261158760721162,
+     "fa_drift": 0.11261158760721161,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 43.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 574.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 80.32783542944219,
+     "fa_rate": 0.965342201995449,
+     "fa_drift": 0.9153422019954489,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.945,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 574.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7458356497728578,
+     "fa_rate": 0.034177439348326545,
+     "fa_drift": 0.015822560651673458,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 295.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 706.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1095.5881279689384,
+     "fa_rate": 0.5957145386931114,
+     "fa_drift": 0.5457145386931114,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 636.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.175,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 706.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.9068102506180808,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 1145.3688407420427,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 2.265,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7012310140225323,
+     "fa_rate": 0.11599079157074553,
+     "fa_drift": 0.06599079157074553,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 33.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 706.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 714.7685407420882,
+     "fa_rate": 0.7692580131043032,
+     "fa_drift": 0.7192580131043032,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 1.07,
+     "fa_rate": 0.20028333628475298,
+     "fa_drift": 0.150283336284753,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7030191532039459,
+     "fa_rate": 0.11351159907915707,
+     "fa_drift": 0.06351159907915707,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 33.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 706.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 42.381002546040364,
+     "fa_rate": 0.9861873561182929,
+     "fa_drift": 0.9361873561182928,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.6352499999999986,
+     "fa_rate": 0.23056490171772623,
+     "fa_drift": 0.1805649017177262,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7276153943025488,
+     "fa_rate": 0.08500088542588985,
+     "fa_drift": 0.03500088542588985,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 33.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 706.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 902.9742018204812,
+     "fa_rate": 0.7104657340180627,
+     "fa_drift": 0.6604657340180626,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.77,
+     "fa_rate": 0.2289711351159908,
+     "fa_drift": 0.17897113511599078,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7458356497728578,
+     "fa_rate": 0.004673770798280052,
+     "fa_drift": 0.04532622920171995,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 451.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 1095.5881279689384,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 2.175,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 651.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+   "target_file": "173_MITDB_id_4_Medical_tr_13620_1st_13720.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7276153943025488,
+     "fa_rate": 0.307544197444425,
+     "fa_drift": 0.257544197444425,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 574.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 902.9742018204812,
+     "fa_rate": 0.6210397339401366,
+     "fa_drift": 0.5710397339401365,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 391.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.77,
+     "fa_rate": 0.2065464729564152,
+     "fa_drift": 0.15654647295641522,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 136.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "176_MITDB_id_7_Medical_tr_6232_1st_6332.csv",
+   "target_file": "171_MITDB_id_2_Medical_tr_50000_1st_88864.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7030191532039459,
+     "fa_rate": 0.10014054813773718,
+     "fa_drift": 0.050140548137737176,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 38.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 616.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 42.381002546040364,
+     "fa_rate": 0.969255094869993,
+     "fa_drift": 0.9192550948699929,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.6352499999999986,
+     "fa_rate": 0.23770203794799719,
+     "fa_drift": 0.18770203794799717,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MITDB",
+   "vertical": "clinical (patients)",
+   "source_file": "177_MITDB_id_8_Medical_tr_17675_1st_17775.csv",
+   "target_file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7458356497728578,
+     "fa_rate": 0.024557260920897283,
+     "fa_drift": 0.02544273907910272,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 209.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1095.5881279689384,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2.175,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 3530.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6236478459014644,
+     "fa_rate": 0.10092213114754098,
+     "fa_drift": 0.050922131147540975,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 133.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.8550239422458147,
+     "fa_rate": 0.8539959016393442,
+     "fa_drift": 0.8039959016393442,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 473.58057421905164,
+     "fa_rate": 0.7182377049180327,
+     "fa_drift": 0.6682377049180327,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 51.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.07196549944592334,
+     "fa_rate": 0.3729508196721312,
+     "fa_drift": 0.3229508196721312,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 39.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8707456471666651,
+     "fa_rate": 0.03581267217630854,
+     "fa_drift": 0.014187327823691462,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 110.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 252.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 405.5333693340369,
+     "fa_rate": 0.6505968778696052,
+     "fa_drift": 0.6005968778696051,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 75.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.7707488299531983,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 252.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7011529297909906,
+     "fa_rate": 0.10090948462537895,
+     "fa_drift": 0.05090948462537895,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999996465959,
+     "fa_rate": 0.9380684278908619,
+     "fa_drift": 0.8880684278908618,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 609.2430141481343,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.18031588648425328,
+     "fa_rate": 0.23819835426591598,
+     "fa_drift": 0.18819835426591597,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+   "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3871846297738748,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999969081701389,
+     "fa_rate": 0.0671286271113036,
+     "fa_drift": 0.0171286271113036,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 64.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 0.7939195889879844,
+     "fa_rate": 0.7271546123863144,
+     "fa_drift": 0.6771546123863144,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 64.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.0,
+     "fa_rate": 0.0017323516673884798,
+     "fa_drift": 0.048267648332611525,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 65.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7011529297909906,
+     "fa_rate": 0.12291760468257541,
+     "fa_drift": 0.07291760468257541,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999996465959,
+     "fa_rate": 0.9765871229176046,
+     "fa_drift": 0.9265871229176046,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 609.2430141481343,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 302.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.18031588648425328,
+     "fa_rate": 0.3836109860423233,
+     "fa_drift": 0.3336109860423233,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 28.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7011529297909906,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999996465959,
+     "fa_rate": 0.010949985202722699,
+     "fa_drift": 0.03905001479727731,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 245.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 609.2430141481343,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.18031588648425328,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "target_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.0,
+     "fa_rate": 0.9077868852459017,
+     "fa_drift": 0.8577868852459016,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9587665842716178,
+     "fa_rate": 0.8217213114754098,
+     "fa_drift": 0.7717213114754098,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 0.0,
+     "fa_rate": 1.0,
+     "fa_drift": 0.95,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.0,
+     "fa_rate": 0.45901639344262296,
+     "fa_drift": 0.40901639344262297,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 39.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+   "target_file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8638772067175209,
+     "fa_rate": 0.0194889562581204,
+     "fa_drift": 0.030511043741879604,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 172.25055536556064,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 1.96787815204766,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "141_MSL_id_2_Sensor_tr_500_1st_550.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8707456471666651,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 405.5333693340369,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.7707488299531983,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+   "target_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8638772067175209,
+     "fa_rate": 0.03856749311294766,
+     "fa_drift": 0.011432506887052343,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 109.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 252.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 172.25055536556064,
+     "fa_rate": 0.9123048668503214,
+     "fa_drift": 0.8623048668503214,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 1.96787815204766,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 252.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "target_file": "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.0,
+     "fa_rate": 0.46788990825688076,
+     "fa_drift": 0.41788990825688077,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 7.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9587665842716178,
+     "fa_rate": 0.4619709973364901,
+     "fa_drift": 0.4119709973364901,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 0.0,
+     "fa_rate": 0.232909144717372,
+     "fa_drift": 0.18290914471737202,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 16.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 262.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "MSL",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "147_MSL_id_8_Sensor_tr_590_1st_690.csv",
+   "target_file": "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6236478459014644,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.8550239422458147,
+     "fa_rate": 0.4058033780857514,
+     "fa_drift": 0.3558033780857514,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 473.58057421905164,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 242.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.07196549944592334,
+     "fa_rate": 0.0017323516673884798,
+     "fa_drift": 0.048267648332611525,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 65.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "NEK",
+   "vertical": "SaaS (web services)",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.20001899010428748,
+     "fa_rate": 0.18699186991869918,
+     "fa_drift": 0.13699186991869916,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 97.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 40.73234402618292,
+     "fa_rate": 0.6016260162601627,
+     "fa_drift": 0.5516260162601626,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.8359311845034116,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 4.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "NEK",
+   "vertical": "SaaS (web services)",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.20001899010428748,
+     "fa_rate": 0.44568527918781725,
+     "fa_drift": 0.39568527918781726,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 114.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 144.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 40.73234402618292,
+     "fa_rate": 0.09137055837563451,
+     "fa_drift": 0.04137055837563451,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 47.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.8359311845034116,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 144.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "NEK",
+   "vertical": "SaaS (web services)",
+   "source_file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+   "target_file": "281_NEK_id_5_WebService_tr_500_1st_974.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31909017146202684,
+     "fa_rate": 0.016243654822335026,
+     "fa_drift": 0.03375634517766497,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 99.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 118.02074782188944,
+     "fa_rate": 0.3532994923857868,
+     "fa_drift": 0.3032994923857868,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 41.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.37670730057308344,
+     "fa_rate": 0.27614213197969545,
+     "fa_drift": 0.22614213197969546,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "NEK",
+   "vertical": "SaaS (web services)",
+   "source_file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+   "target_file": "283_NEK_id_7_WebService_tr_500_1st_777.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.20001899010428748,
+     "fa_rate": 0.09024134312696747,
+     "fa_drift": 0.04024134312696746,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 48.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 114.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 40.73234402618292,
+     "fa_rate": 0.22455403987408185,
+     "fa_drift": 0.17455403987408186,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 70.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.8359311845034116,
+     "fa_rate": 0.08919202518363065,
+     "fa_drift": 0.039192025183630644,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+   "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 1.1299317814083512,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 938.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 938.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 6573.6274644023515,
+     "fa_rate": 0.9936720303742542,
+     "fa_drift": 0.9436720303742542,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 3.0,
+     "fa_rate": 0.5250406798047369,
+     "fa_drift": 0.4750406798047369,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.308252216997865,
+     "fa_rate": 0.13734275374806135,
+     "fa_drift": 0.08734275374806134,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 394.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 187741.39457196856,
+     "fa_rate": 0.48922970877132516,
+     "fa_drift": 0.43922970877132517,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 394.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 455.0,
+     "fa_rate": 0.013096674134068585,
+     "fa_drift": 0.03690332586593142,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 214.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3371891901445926,
+     "fa_rate": 0.18642745709828393,
+     "fa_drift": 0.1364274570982839,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 10.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1744.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 87074.6547350072,
+     "fa_rate": 0.42238689547581904,
+     "fa_drift": 0.37238689547581905,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1580.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 160.0,
+     "fa_rate": 0.3451638065522621,
+     "fa_drift": 0.2951638065522621,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+   "target_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8584890420468709,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 938.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 938.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 31848.259795572536,
+     "fa_rate": 0.9783041041403001,
+     "fa_drift": 0.9283041041403001,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 23.0,
+     "fa_rate": 0.3760621949014645,
+     "fa_drift": 0.3260621949014645,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv",
+   "target_file": "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.43050577418915453,
+     "fa_rate": 0.0906786271450858,
+     "fa_drift": 0.0406786271450858,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 12.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1744.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 76596.68106190301,
+     "fa_rate": 0.453393135725429,
+     "fa_drift": 0.403393135725429,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1551.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 287.0,
+     "fa_rate": 0.296606864274571,
+     "fa_drift": 0.246606864274571,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv",
+   "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.649168285346671,
+     "fa_rate": 0.009468917249897077,
+     "fa_drift": 0.04053108275010293,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 109.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 2284.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 846945.5275362548,
+     "fa_rate": 0.6729106628242075,
+     "fa_drift": 0.6229106628242075,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1823.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 420.0,
+     "fa_rate": 0.03664059283655825,
+     "fa_drift": 0.01335940716344175,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 3.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.308252216997865,
+     "fa_rate": 0.2558015943312666,
+     "fa_drift": 0.2058015943312666,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 133.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 710.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 187741.39457196856,
+     "fa_rate": 0.9328609388839681,
+     "fa_drift": 0.8828609388839681,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 455.0,
+     "fa_rate": 0.02604074402125775,
+     "fa_drift": 0.023959255978742253,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 12.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+   "target_file": "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 1.1299317814083512,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 660.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 660.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 6573.6274644023515,
+     "fa_rate": 0.9724220623501199,
+     "fa_drift": 0.9224220623501198,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 3.0,
+     "fa_rate": 0.5443645083932853,
+     "fa_drift": 0.49436450839328533,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3371891901445926,
+     "fa_rate": 0.10494571773220748,
+     "fa_drift": 0.05494571773220748,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 394.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 87074.6547350072,
+     "fa_rate": 0.8490435981388936,
+     "fa_drift": 0.7990435981388936,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 160.0,
+     "fa_rate": 0.08685162846803378,
+     "fa_drift": 0.036851628468033776,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv",
+   "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8584890420468709,
+     "fa_rate": 0.003236245954692557,
+     "fa_drift": 0.04676375404530744,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 876.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 876.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 31848.259795572536,
+     "fa_rate": 0.8906868033081625,
+     "fa_drift": 0.8406868033081625,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 23.0,
+     "fa_rate": 0.4122617763394462,
+     "fa_drift": 0.36226177633944623,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv",
+   "target_file": "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.371864704005163,
+     "fa_rate": 0.20082704063286588,
+     "fa_drift": 0.1508270406328659,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 876.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 397729.36480687995,
+     "fa_rate": 0.5586120100683207,
+     "fa_drift": 0.5086120100683207,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 682.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 328.0,
+     "fa_rate": 0.09439050701186623,
+     "fa_drift": 0.044390507011866226,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "OPPORTUNITY",
+   "vertical": "wearables (subjects)",
+   "source_file": "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+   "target_file": "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3371891901445926,
+     "fa_rate": 0.1813503499382462,
+     "fa_drift": 0.13135034993824618,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 90.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 2284.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 87074.6547350072,
+     "fa_rate": 0.9569781803211198,
+     "fa_drift": 0.9069781803211198,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 160.0,
+     "fa_rate": 0.17249897076986415,
+     "fa_drift": 0.12249897076986414,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+   "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.38836317092115824,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 151.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9755396249063623,
+     "fa_rate": 0.03924445259490189,
+     "fa_drift": 0.010755547405098112,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 16.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1799.4875166585857,
+     "fa_rate": 0.6700898587933247,
+     "fa_drift": 0.6200898587933247,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.037433425901417294,
+     "fa_rate": 0.00476801760498808,
+     "fa_drift": 0.04523198239501192,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 17.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "537_SMAP_id_7_Sensor_tr_2077_1st_5394.csv",
+   "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5253647735129908,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 181.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9946329007115933,
+     "fa_rate": 0.04663657855147217,
+     "fa_drift": 0.0033634214485278313,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 49.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1883.1351751324903,
+     "fa_rate": 0.5953148506339996,
+     "fa_drift": 0.5453148506339995,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.04076738609112707,
+     "fa_rate": 0.006232538147431765,
+     "fa_drift": 0.04376746185256824,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 50.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+   "target_file": "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 5.689893001203927e-17,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 151.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 151.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1903.6999999991008,
+     "fa_rate": 0.6510177883733724,
+     "fa_drift": 0.6010177883733724,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 1.2,
+     "fa_rate": 0.00476801760498808,
+     "fa_drift": 0.04523198239501192,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 17.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.38836317092115824,
+     "fa_rate": 0.032302882945467175,
+     "fa_drift": 0.017697117054532828,
+     "usable": true,
+     "event_recall": 0.6666666666666666,
+     "delay_median": 79.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9755396249063623,
+     "fa_rate": 0.6405001736714137,
+     "fa_drift": 0.5905001736714136,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 18.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 1799.4875166585857,
+     "fa_rate": 0.6842653699201111,
+     "fa_drift": 0.6342653699201111,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.037433425901417294,
+     "fa_rate": 0.08544633553317124,
+     "fa_drift": 0.03544633553317124,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+   "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.014545199428949409,
+     "fa_rate": 0.9591002044989775,
+     "fa_drift": 0.9091002044989774,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.935413993405511,
+     "fa_rate": 0.8775278345830493,
+     "fa_drift": 0.8275278345830492,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1217.304877563354,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 702.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.005284220903552406,
+     "fa_rate": 0.4428538968416269,
+     "fa_drift": 0.3928538968416269,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 56.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.0,
+     "fa_rate": 0.17888155609586662,
+     "fa_drift": 0.1288815560958666,
+     "usable": false,
+     "event_recall": 0.6666666666666666,
+     "delay_median": 79.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9382154268272478,
+     "fa_rate": 0.691559569294894,
+     "fa_drift": 0.641559569294894,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 18.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 1729.4999999991862,
+     "fa_rate": 0.6964223688780826,
+     "fa_drift": 0.6464223688780826,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.0,
+     "fa_rate": 0.08544633553317124,
+     "fa_drift": 0.03544633553317124,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+   "target_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.014545199428949409,
+     "fa_rate": 0.21862745098039216,
+     "fa_drift": 0.16862745098039217,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 161.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.935413993405511,
+     "fa_rate": 0.08019607843137255,
+     "fa_drift": 0.03019607843137255,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 32.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1217.304877563354,
+     "fa_rate": 0.46372549019607845,
+     "fa_drift": 0.41372549019607846,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.005284220903552406,
+     "fa_rate": 0.3696078431372549,
+     "fa_drift": 0.31960784313725493,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 33.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "target_file": "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.0,
+     "fa_rate": 0.9591002044989775,
+     "fa_drift": 0.9091002044989774,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9382154268272478,
+     "fa_rate": 0.8768461713246989,
+     "fa_drift": 0.8268461713246988,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1729.4999999991862,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 702.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.0,
+     "fa_rate": 0.4428538968416269,
+     "fa_drift": 0.3928538968416269,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 56.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 1.0080121345529056,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 181.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9377487845031518,
+     "fa_rate": 0.08252740167633785,
+     "fa_drift": 0.032527401676337844,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 49.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1724.6563924205825,
+     "fa_rate": 0.6294863528906082,
+     "fa_drift": 0.5794863528906081,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.01169590643274876,
+     "fa_rate": 0.006232538147431765,
+     "fa_drift": 0.04376746185256824,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 50.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 1.0080121345529056,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 90.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9377487845031518,
+     "fa_rate": 0.6917332407085793,
+     "fa_drift": 0.6417332407085793,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 18.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 1724.6563924205825,
+     "fa_rate": 0.6972907259465092,
+     "fa_drift": 0.6472907259465092,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.01169590643274876,
+     "fa_rate": 0.08544633553317124,
+     "fa_drift": 0.03544633553317124,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 19.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+   "target_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 1.0080121345529056,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 896.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9377487845031518,
+     "fa_rate": 0.8579402735138152,
+     "fa_drift": 0.8079402735138151,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1724.6563924205825,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 896.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.01169590643274876,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 46.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMAP",
+   "vertical": "aerospace (spacecraft channels)",
+   "source_file": "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv",
+   "target_file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.31520799915823855,
+     "fa_rate": 0.5705363703159442,
+     "fa_drift": 0.5205363703159441,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.997957799127316,
+     "fa_rate": 0.9919177075679647,
+     "fa_drift": 0.9419177075679647,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 1.919629142240973,
+     "fa_rate": 0.899338721528288,
+     "fa_drift": 0.8493387215282879,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.0016632950341846087,
+     "fa_rate": 0.4399338721528288,
+     "fa_drift": 0.3899338721528288,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 49.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.90453329230543,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 117.5,
+     "n_events": 4
+    },
+    "BOCPD": {
+     "threshold": 0.913194951026302,
+     "fa_rate": 0.03364896854920527,
+     "fa_drift": 0.01635103145079473,
+     "usable": true,
+     "event_recall": 0.25,
+     "delay_median": 107.0,
+     "n_events": 4
+    },
+    "CUSUM": {
+     "threshold": 58.99576137508885,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 117.5,
+     "n_events": 4
+    },
+    "range-check": {
+     "threshold": 0.04109600000000001,
+     "fa_rate": 0.020798106188704767,
+     "fa_drift": 0.029201893811295235,
+     "usable": true,
+     "event_recall": 0.75,
+     "delay_median": 9.0,
+     "n_events": 4
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.90453329230543,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.913194951026302,
+     "fa_rate": 0.10309984586401781,
+     "fa_drift": 0.05309984586401781,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 58.99576137508885,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.04109600000000001,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 11.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "187_SMD_id_10_Facility_tr_5000_1st_15849.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2977597601794265,
+     "fa_rate": 0.008734372324028086,
+     "fa_drift": 0.041265627675971916,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 10.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9997351217236643,
+     "fa_rate": 0.07073128960438431,
+     "fa_drift": 0.020731289604384306,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 10.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 270.33847474189696,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.05058644999999974,
+     "fa_rate": 0.0029114574413426956,
+     "fa_drift": 0.047088542558657305,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "178_SMD_id_1_Facility_tr_6000_1st_10609.csv",
+   "target_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6051623313573836,
+     "fa_rate": 0.0125021407775304,
+     "fa_drift": 0.03749785922246961,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 34.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 866.4690066544576,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.19752999999999998,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 14.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.29739044948568183,
+     "fa_rate": 0.3411233307148468,
+     "fa_drift": 0.2911233307148468,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 426.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 600.8855059155601,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 426.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.14448300000000003,
+     "fa_rate": 0.02140612725844462,
+     "fa_drift": 0.028593872741555382,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 17.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.345895436779641,
+     "fa_rate": 0.0025689330364788493,
+     "fa_drift": 0.04743106696352115,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 10.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9260444206177704,
+     "fa_rate": 0.11200548039047782,
+     "fa_drift": 0.06200548039047782,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 8.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 0.0010137437636450093,
+     "fa_rate": 1.0,
+     "fa_drift": 0.95,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.000954,
+     "fa_rate": 0.47045727008049326,
+     "fa_drift": 0.4204572700804933,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.90453329230543,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 426.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.913194951026302,
+     "fa_rate": 0.2835820895522388,
+     "fa_drift": 0.2335820895522388,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 58.99576137508885,
+     "fa_rate": 0.8163786331500392,
+     "fa_drift": 0.7663786331500392,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.04109600000000001,
+     "fa_rate": 0.1345247446975648,
+     "fa_drift": 0.08452474469756481,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+   "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2891476607548639,
+     "fa_rate": 0.16098647028600788,
+     "fa_drift": 0.11098647028600787,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999260662280455,
+     "fa_rate": 0.20054803904778215,
+     "fa_drift": 0.15054803904778213,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 129.75173030857482,
+     "fa_rate": 0.9076896728891933,
+     "fa_drift": 0.8576896728891933,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.038925749999999426,
+     "fa_rate": 0.332591197122795,
+     "fa_drift": 0.282591197122795,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "185_SMD_id_8_Facility_tr_5000_1st_15144.csv",
+   "target_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.38179798579782936,
+     "fa_rate": 0.043843123822572355,
+     "fa_drift": 0.006156876177427648,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 13.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.9999999908118912,
+     "fa_rate": 0.13820859736256208,
+     "fa_drift": 0.08820859736256208,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 50.97482976038211,
+     "fa_rate": 0.9621510532625449,
+     "fa_drift": 0.9121510532625449,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.06557624999999921,
+     "fa_rate": 0.16869326939544443,
+     "fa_drift": 0.11869326939544443,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+   "target_file": "188_SMD_id_11_Facility_tr_500_1st_392.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.345895436779641,
+     "fa_rate": 0.05191072032465337,
+     "fa_drift": 0.0019107203246533644,
+     "usable": true,
+     "event_recall": 0.75,
+     "delay_median": 58.5,
+     "n_events": 4
+    },
+    "BOCPD": {
+     "threshold": 0.9260444206177704,
+     "fa_rate": 0.019952654717619207,
+     "fa_drift": 0.030047345282380795,
+     "usable": true,
+     "event_recall": 0.25,
+     "delay_median": 107.0,
+     "n_events": 4
+    },
+    "CUSUM": {
+     "threshold": 0.0010137437636450093,
+     "fa_rate": 0.33834967872844096,
+     "fa_drift": 0.288349678728441,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 4
+    },
+    "range-check": {
+     "threshold": 0.000954,
+     "fa_rate": 0.12850862360500506,
+     "fa_drift": 0.07850862360500506,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 4
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+   "target_file": "183_SMD_id_6_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.29739044948568183,
+     "fa_rate": 0.23719815036821373,
+     "fa_drift": 0.18719815036821374,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 600.8855059155601,
+     "fa_rate": 0.18787463606781984,
+     "fa_drift": 0.13787463606781986,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.14448300000000003,
+     "fa_rate": 0.004281555060798082,
+     "fa_drift": 0.04571844493920192,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SMD",
+   "vertical": "SaaS/infra (Alibaba server machines)",
+   "source_file": "184_SMD_id_7_Facility_tr_7119_1st_15849.csv",
+   "target_file": "189_SMD_id_12_Facility_tr_5925_1st_17580.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.90453329230543,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 322.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 0.913194951026302,
+     "fa_rate": 0.11508820003425244,
+     "fa_drift": 0.06508820003425243,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 8.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 58.99576137508885,
+     "fa_rate": 0.8590512073985271,
+     "fa_drift": 0.8090512073985271,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.04109600000000001,
+     "fa_rate": 0.019695153279671175,
+     "fa_drift": 0.030304846720328828,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+   "target_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7378901013744127,
+     "fa_rate": 0.003783319002579536,
+     "fa_drift": 0.04621668099742047,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 114.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 192.5,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 11.799930603412777,
+     "fa_rate": 0.025107480653482374,
+     "fa_drift": 0.02489251934651763,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 118.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 1.4567499999999904,
+     "fa_rate": 0.0010318142734307824,
+     "fa_drift": 0.04896818572656922,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 117.5,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6379657044868868,
+     "fa_rate": 0.04519670631290027,
+     "fa_drift": 0.004803293687099731,
+     "usable": true,
+     "event_recall": 0.2,
+     "delay_median": 214.0,
+     "n_events": 5
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999999999,
+     "fa_rate": 0.9436413540713632,
+     "fa_drift": 0.8936413540713631,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 5
+    },
+    "CUSUM": {
+     "threshold": 1.9561929436866023,
+     "fa_rate": 0.7123513266239707,
+     "fa_drift": 0.6623513266239707,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 5
+    },
+    "range-check": {
+     "threshold": 0.2749999999999999,
+     "fa_rate": 0.06825251601097895,
+     "fa_drift": 0.01825251601097895,
+     "usable": true,
+     "event_recall": 0.8,
+     "delay_median": 55.0,
+     "n_events": 5
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.4351205634913697,
+     "fa_rate": 0.3971333682922566,
+     "fa_drift": 0.3471333682922566,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 17.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 279.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 9.019153910676158,
+     "fa_rate": 0.03880440482433141,
+     "fa_drift": 0.011195595175668593,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 131.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.48,
+     "fa_rate": 0.01782905086523335,
+     "fa_drift": 0.03217094913476665,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 97.5,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+   "target_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7378901013744127,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 250.0,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 250.0,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 11.799930603412777,
+     "fa_rate": 0.13167701863354037,
+     "fa_drift": 0.08167701863354036,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 1.4567499999999904,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 250.0,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6553024598999446,
+     "fa_rate": 0.3018993668777074,
+     "fa_drift": 0.2518993668777074,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 20.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1594.5,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 4.8463680239460265,
+     "fa_rate": 0.11962679106964345,
+     "fa_drift": 0.06962679106964345,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 37.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.1499999999999999,
+     "fa_rate": 0.22459180273242252,
+     "fa_drift": 0.17459180273242253,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 54.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "237_SVDB_id_1_Medical_tr_11587_1st_11687.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6379657044868868,
+     "fa_rate": 0.08630456514495169,
+     "fa_drift": 0.036304565144951687,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 162.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999999999,
+     "fa_rate": 0.9746751082972342,
+     "fa_drift": 0.9246751082972342,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 1.9561929436866023,
+     "fa_rate": 0.20993002332555816,
+     "fa_drift": 0.15993002332555817,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 36.5,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.2749999999999999,
+     "fa_rate": 0.20259913362212595,
+     "fa_drift": 0.15259913362212596,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 53.5,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6379657044868868,
+     "fa_rate": 0.02149973780807551,
+     "fa_drift": 0.028500262191924492,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 70.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999999999,
+     "fa_rate": 0.9860164306939346,
+     "fa_drift": 0.9360164306939346,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 1.9561929436866023,
+     "fa_rate": 0.42597447998601645,
+     "fa_drift": 0.37597447998601646,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.2749999999999999,
+     "fa_rate": 0.021849327040727146,
+     "fa_drift": 0.028150672959272857,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 97.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6273449398410016,
+     "fa_rate": 0.0484903934126258,
+     "fa_drift": 0.0015096065873742015,
+     "usable": true,
+     "event_recall": 0.2,
+     "delay_median": 214.0,
+     "n_events": 5
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 214.0,
+     "n_events": 5
+    },
+    "CUSUM": {
+     "threshold": 9.82425114494457,
+     "fa_rate": 0.4212259835315645,
+     "fa_drift": 0.3712259835315645,
+     "usable": false,
+     "event_recall": 0.8,
+     "delay_median": 0.0,
+     "n_events": 5
+    },
+    "range-check": {
+     "threshold": 0.1399999999999999,
+     "fa_rate": 0.23330283623055809,
+     "fa_drift": 0.1833028362305581,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 40.0,
+     "n_events": 5
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv",
+   "target_file": "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5479644962878134,
+     "fa_rate": 0.4828390536487837,
+     "fa_drift": 0.4328390536487837,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 19.5,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1594.5,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 8.206170310328133,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 87.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.54,
+     "fa_rate": 0.12829056981006332,
+     "fa_drift": 0.07829056981006331,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 55.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "243_SVDB_id_7_Medical_tr_11393_1st_11493.csv",
+   "target_file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6351880003776212,
+     "fa_rate": 0.0005095974180397486,
+     "fa_drift": 0.049490402581960254,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 226.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 226.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 9.192868795753022,
+     "fa_rate": 0.15304909121793783,
+     "fa_drift": 0.10304909121793783,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 226.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.43500000000000005,
+     "fa_rate": 0.059113300492610835,
+     "fa_drift": 0.009113300492610832,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 226.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "target_file": "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6553024598999446,
+     "fa_rate": 0.008390141583639224,
+     "fa_drift": 0.04160985841636078,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 71.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 279.0,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 4.8463680239460265,
+     "fa_rate": 0.23859465128474042,
+     "fa_drift": 0.1885946512847404,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 0.1499999999999999,
+     "fa_rate": 0.07463730117112392,
+     "fa_drift": 0.02463730117112392,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 30.0,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "SVDB",
+   "vertical": "clinical (patients)",
+   "source_file": "238_SVDB_id_2_Medical_tr_25000_1st_71963.csv",
+   "target_file": "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5866014057835803,
+     "fa_rate": 0.07136322049405307,
+     "fa_drift": 0.021363220494053065,
+     "usable": true,
+     "event_recall": 0.6,
+     "delay_median": 92.0,
+     "n_events": 5
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 214.0,
+     "n_events": 5
+    },
+    "CUSUM": {
+     "threshold": 4.4659005675025085,
+     "fa_rate": 0.5218664226898445,
+     "fa_drift": 0.4718664226898445,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 5
+    },
+    "range-check": {
+     "threshold": 0.32000000000000006,
+     "fa_rate": 0.06093321134492223,
+     "fa_drift": 0.010933211344922228,
+     "usable": true,
+     "event_recall": 0.8,
+     "delay_median": 55.0,
+     "n_events": 5
+    }
+   }
+  },
+  {
+   "family": "TODS",
+   "vertical": "synthetic",
+   "source_file": "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv",
+   "target_file": "288_TODS_id_2_Synthetic_tr_500_1st_65.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.4159467713748495,
+     "fa_rate": 0.05727155727155727,
+     "fa_drift": 0.007271557271557268,
+     "usable": true,
+     "event_recall": 0.6517857142857143,
+     "delay_median": 74.0,
+     "n_events": 112
+    },
+    "BOCPD": {
+     "threshold": 0.9999999962385441,
+     "fa_rate": 0.9875589875589875,
+     "fa_drift": 0.9375589875589875,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 112
+    },
+    "CUSUM": {
+     "threshold": 10128.60405233261,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 101.0,
+     "n_events": 112
+    },
+    "range-check": {
+     "threshold": 0.06698731192500595,
+     "fa_rate": 0.13191763191763192,
+     "fa_drift": 0.08191763191763192,
+     "usable": true,
+     "event_recall": 0.45535714285714285,
+     "delay_median": 101.0,
+     "n_events": 112
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "060_WSD_id_32_WebService_tr_4576_1st_4766.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2595575184464317,
+     "fa_rate": 0.036214953271028034,
+     "fa_drift": 0.013785046728971968,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 3470303.8702880023,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 351.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6022981190829767,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2746.2684884917817,
+     "fa_rate": 0.9055407209612817,
+     "fa_drift": 0.8555407209612816,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.6666667461400002,
+     "fa_rate": 0.21061415220293725,
+     "fa_drift": 0.16061415220293723,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 4.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv",
+   "target_file": "040_WSD_id_12_WebService_tr_4559_1st_9714.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.23592212230843243,
+     "fa_rate": 0.3280440955403374,
+     "fa_drift": 0.27804409554033743,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 8.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 113.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 8117.799225062287,
+     "fa_rate": 0.9996659428762318,
+     "fa_drift": 0.9496659428762317,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 0.8000001907300005,
+     "fa_rate": 0.7386003006514114,
+     "fa_drift": 0.6886003006514113,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 7.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2987626078106128,
+     "fa_rate": 0.028037383177570093,
+     "fa_drift": 0.02196261682242991,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 7.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 17493767.9478034,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 2013.0999999999995,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "049_WSD_id_21_WebService_tr_4297_1st_7097.csv",
+   "target_file": "043_WSD_id_15_WebService_tr_4521_1st_6828.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.1676792626785343,
+     "fa_rate": 0.43543543543543545,
+     "fa_drift": 0.38543543543543546,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 1.0,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999989454,
+     "fa_rate": 0.7240573907240574,
+     "fa_drift": 0.6740573907240573,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.5,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 97315.90981598596,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 103.0,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 3.0799999999999983,
+     "fa_rate": 0.009843176509843177,
+     "fa_drift": 0.040156823490156826,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 52.5,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+   "target_file": "039_WSD_id_11_WebService_tr_1746_1st_1846.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.6022981190829767,
+     "fa_rate": 0.005580923389142567,
+     "fa_drift": 0.044419076610857436,
+     "usable": false,
+     "event_recall": 0.25,
+     "delay_median": 118.0,
+     "n_events": 4
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 118.0,
+     "n_events": 4
+    },
+    "CUSUM": {
+     "threshold": 2746.2684884917817,
+     "fa_rate": 0.984948418738373,
+     "fa_drift": 0.934948418738373,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 4
+    },
+    "range-check": {
+     "threshold": 0.6666667461400002,
+     "fa_rate": 0.4226281075596144,
+     "fa_drift": 0.3726281075596144,
+     "usable": false,
+     "event_recall": 0.75,
+     "delay_median": 2.0,
+     "n_events": 4
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+   "target_file": "058_WSD_id_30_WebService_tr_1136_1st_1236.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.25770405560628745,
+     "fa_rate": 0.03688251001335113,
+     "fa_drift": 0.01311748998664887,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 6.0,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 2188082.6893424555,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 401.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 108.0,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "family": "WSD",
+   "vertical": "SaaS (web services)",
+   "source_file": "054_WSD_id_26_WebService_tr_2409_1st_2509.csv",
+   "target_file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.25770405560628745,
+     "fa_rate": 0.8052827632915679,
+     "fa_drift": 0.7552827632915678,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_events": 7
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_events": 7
+    },
+    "CUSUM": {
+     "threshold": 2188082.6893424555,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_events": 7
+    },
+    "range-check": {
+     "threshold": 401.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_events": 7
+    }
+   }
+  }
+ ],
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

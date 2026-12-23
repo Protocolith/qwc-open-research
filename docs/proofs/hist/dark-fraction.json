@@ -1,0 +1,40 @@
+{
+ "law": "dark-fraction",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "dark_fraction_q01",
+  "value": 0.38,
+  "corridor": [
+   0.28,
+   0.44
+  ]
+ },
+ "bm_control": {
+  "value": -0.009
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 19999,
+ "notes": "38% of tail ES invisible to Gaussian; stable +-4pp; BM~0.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r3a_dark_lo/r3b_dark_hi",
+  "metric": "median dark fraction",
+  "value": 0.3314,
+  "criterion": "[0.28; 0.44]",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

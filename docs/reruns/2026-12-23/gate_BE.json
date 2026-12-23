@@ -1,0 +1,131 @@
+{
+  "benchmark": "Stratified pool of Gate B (cross-domain) + Gate E (within-tenant)",
+  "generated_utc": "2026-12-23T09:17:47Z",
+  "method": "Cochran-Mantel-Haenszel for matched pairs on usable-share; recall and fa_drift reported per stratum with a heterogeneity test, deliberately NOT pooled",
+  "competitor": "range-check",
+  "competitor_identical_in_both_strata": true,
+  "overlap_audit": {
+    "gate_e_families": [
+      "Exathlon",
+      "IOPS",
+      "LTDB",
+      "MGAB",
+      "MITDB",
+      "MSL",
+      "NEK",
+      "OPPORTUNITY",
+      "SMAP",
+      "SMD",
+      "SVDB",
+      "TODS",
+      "WSD"
+    ],
+    "families_also_in_gate_b": [
+      "Exathlon",
+      "IOPS",
+      "LTDB",
+      "MGAB",
+      "MITDB",
+      "MSL",
+      "NEK",
+      "OPPORTUNITY",
+      "SMAP",
+      "SMD",
+      "SVDB",
+      "TODS",
+      "WSD"
+    ],
+    "n_gate_e_distinct_series": 103,
+    "note": "units differ (family vs series): shared material, not duplicated pairs"
+  },
+  "strata": {
+    "cross_domain_gateB": {
+      "n_pairs": 237,
+      "usable_2x2": {
+        "b_ours_only": 59,
+        "c_competitor_only": 25,
+        "both": 22,
+        "neither": 131,
+        "n": 237,
+        "discordant": 84
+      },
+      "usable_share_ours": 0.3418,
+      "usable_share_competitor": 0.1983,
+      "recall": {
+        "n": 237,
+        "delta": 0.1911,
+        "ci95": [
+          0.1246,
+          0.2578
+        ],
+        "p": 3.6e-07,
+        "se": 0.03422
+      },
+      "fa_drift": {
+        "n": 237,
+        "delta": 0.0142,
+        "ci95": [
+          -0.0223,
+          0.0488
+        ],
+        "p": 0.97755667,
+        "se": 0.01764
+      }
+    },
+    "within_tenant_gateE": {
+      "n_pairs": 126,
+      "usable_2x2": {
+        "b_ours_only": 37,
+        "c_competitor_only": 15,
+        "both": 24,
+        "neither": 50,
+        "n": 126,
+        "discordant": 52
+      },
+      "usable_share_ours": 0.4841,
+      "usable_share_competitor": 0.3095,
+      "recall": {
+        "n": 126,
+        "delta": 0.009,
+        "ci95": [
+          -0.0919,
+          0.1095
+        ],
+        "p": 0.56763129,
+        "se": 0.05299
+      },
+      "fa_drift": {
+        "n": 126,
+        "delta": -0.0309,
+        "ci95": [
+          -0.0666,
+          0.0046
+        ],
+        "p": 0.00425436,
+        "se": 0.01799
+      }
+    }
+  },
+  "combined_usable_share": {
+    "b_ours_only": 96,
+    "c_competitor_only": 40,
+    "discordant": 136,
+    "cmh_chi2": 23.0588,
+    "cmh_p": 1.5711978242376258e-06,
+    "exact_binomial_p": 1.7393820303561728e-06,
+    "matched_odds_ratio": 2.4,
+    "or_ci95": [
+      1.6597,
+      3.4706
+    ],
+    "heterogeneity_p": 0.9093203612498024
+  },
+  "recall_heterogeneity": {
+    "z": 2.887,
+    "p": 0.003891
+  },
+  "recall_pooled": null,
+  "why_recall_not_pooled": "Significant in the cross-domain regime (+0.191) and absent between tenants of the same type (+0.009). An average over two different regimes would be misleading.",
+  "verdict": "PORTABILITY-CONFIRMED-ACROSS-BOTH-REGIMES",
+  "notes": "The threshold-portability advantage is significant when two DIFFERENT transfer regimes are combined (between domains and between tenants); the effect has the same direction in both strata. Recall is deliberately NOT pooled: it is significant only in the cross-domain regime and absent between tenants of the same type."
+}

@@ -1,0 +1,29 @@
+{
+ "law": "L-DISP",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "ljungbox_r2_lag20_median",
+  "value": 10257.0,
+  "pvalue": 0.0
+ },
+ "bm_control": {
+  "value": 26.2,
+  "pvalue": 0.158
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 78462,
+ "notes": "vol clustering strong; BM silent. Business-time collapses LB 28x (clock-driven).",
+ "qualification_2026_08_09": "Checked against practice (W1.1): the law correctly STATES clustering, but as a FORECAST it is at parity with HAR-RV (-0.4%, p=0.687) and loses to a plain EWMA on QLIKE. Stating a property is not the same as having a forecasting advantage.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

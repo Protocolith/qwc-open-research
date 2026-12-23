@@ -1,0 +1,1957 @@
+{
+ "benchmark": "TSB-AD-U Gate B: family-held-out threshold transfer (Sentinel claim)",
+ "generated_utc": "2026-08-20T08:20:16Z",
+ "protocol": {
+  "held_out_unit": "TSB-AD source family (filename token)",
+  "target_false_alarm": 0.05,
+  "wr": 60,
+  "wb": 180,
+  "cal_series_per_family": 2,
+  "target_series_per_family": 3,
+  "max_cal_points": 3000,
+  "target_window": 6000,
+  "pre_event_context": 2000
+ },
+ "preregistration": {
+  "seed": 20260820,
+  "n_pairs": 40,
+  "n_possible_pairs": 506,
+  "pairs": [
+   {
+    "source_family": "MSL",
+    "target_family": "MGAB"
+   },
+   {
+    "source_family": "Exathlon",
+    "target_family": "Daphnet"
+   },
+   {
+    "source_family": "YAHOO",
+    "target_family": "TAO"
+   },
+   {
+    "source_family": "YAHOO",
+    "target_family": "UCR"
+   },
+   {
+    "source_family": "SMD",
+    "target_family": "UCR"
+   },
+   {
+    "source_family": "TAO",
+    "target_family": "SVDB"
+   },
+   {
+    "source_family": "SMAP",
+    "target_family": "MGAB"
+   },
+   {
+    "source_family": "WSD",
+    "target_family": "TODS"
+   },
+   {
+    "source_family": "OPPORTUNITY",
+    "target_family": "SWaT"
+   },
+   {
+    "source_family": "TODS",
+    "target_family": "IOPS"
+   },
+   {
+    "source_family": "SWaT",
+    "target_family": "UCR"
+   },
+   {
+    "source_family": "NAB",
+    "target_family": "WSD"
+   },
+   {
+    "source_family": "UCR",
+    "target_family": "Daphnet"
+   },
+   {
+    "source_family": "IOPS",
+    "target_family": "WSD"
+   },
+   {
+    "source_family": "SWaT",
+    "target_family": "LTDB"
+   },
+   {
+    "source_family": "UCR",
+    "target_family": "SED"
+   },
+   {
+    "source_family": "IOPS",
+    "target_family": "MITDB"
+   },
+   {
+    "source_family": "SMD",
+    "target_family": "Daphnet"
+   },
+   {
+    "source_family": "TAO",
+    "target_family": "MSL"
+   },
+   {
+    "source_family": "YAHOO",
+    "target_family": "SED"
+   },
+   {
+    "source_family": "UCR",
+    "target_family": "TODS"
+   },
+   {
+    "source_family": "Power",
+    "target_family": "MITDB"
+   },
+   {
+    "source_family": "IOPS",
+    "target_family": "SED"
+   },
+   {
+    "source_family": "CATSv2",
+    "target_family": "LTDB"
+   },
+   {
+    "source_family": "SED",
+    "target_family": "SMAP"
+   },
+   {
+    "source_family": "SVDB",
+    "target_family": "CATSv2"
+   },
+   {
+    "source_family": "SWaT",
+    "target_family": "IOPS"
+   },
+   {
+    "source_family": "Daphnet",
+    "target_family": "NEK"
+   },
+   {
+    "source_family": "SVDB",
+    "target_family": "SMD"
+   },
+   {
+    "source_family": "UCR",
+    "target_family": "SMAP"
+   },
+   {
+    "source_family": "NEK",
+    "target_family": "WSD"
+   },
+   {
+    "source_family": "OPPORTUNITY",
+    "target_family": "YAHOO"
+   },
+   {
+    "source_family": "TODS",
+    "target_family": "MGAB"
+   },
+   {
+    "source_family": "SMAP",
+    "target_family": "SVDB"
+   },
+   {
+    "source_family": "TAO",
+    "target_family": "YAHOO"
+   },
+   {
+    "source_family": "IOPS",
+    "target_family": "Daphnet"
+   },
+   {
+    "source_family": "NEK",
+    "target_family": "IOPS"
+   },
+   {
+    "source_family": "Stock",
+    "target_family": "SED"
+   },
+   {
+    "source_family": "IOPS",
+    "target_family": "OPPORTUNITY"
+   },
+   {
+    "source_family": "MITDB",
+    "target_family": "SMAP"
+   }
+  ],
+  "note": "Selected uniformly at random from all distinct-family ordered pairs with a fixed seed BEFORE any scoring; order and membership are fully reproducible from SEED and do not depend on any measured result."
+ },
+ "calibration_meta": {
+  "CATSv2": {
+   "calibration_files": [
+    "286_CATSv2_id_1_Sensor_tr_17792_1st_17892.csv"
+   ]
+  },
+  "Daphnet": {
+   "calibration_files": [
+    "169_Daphnet_id_1_HumanActivity_tr_9693_1st_20732.csv"
+   ]
+  },
+  "Exathlon": {
+   "calibration_files": [
+    "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv",
+    "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv"
+   ]
+  },
+  "IOPS": {
+   "calibration_files": [
+    "276_IOPS_id_17_WebService_tr_19197_1st_19297.csv",
+    "264_IOPS_id_5_WebService_tr_11665_1st_11765.csv"
+   ]
+  },
+  "MITDB": {
+   "calibration_files": [
+    "171_MITDB_id_2_Medical_tr_50000_1st_88864.csv",
+    "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv"
+   ]
+  },
+  "MSL": {
+   "calibration_files": [
+    "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv",
+    "143_MSL_id_4_Sensor_tr_980_1st_3550.csv"
+   ]
+  },
+  "NAB": {
+   "calibration_files": [
+    "023_NAB_id_23_Facility_tr_4512_1st_16551.csv",
+    "025_NAB_id_25_WebService_tr_3958_1st_4614.csv"
+   ]
+  },
+  "OPPORTUNITY": {
+   "calibration_files": [
+    "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv",
+    "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv"
+   ]
+  },
+  "Power": {
+   "calibration_files": [
+    "302_Power_id_1_Facility_tr_7685_1st_7785.csv"
+   ]
+  },
+  "SED": {
+   "calibration_files": [
+    "234_SED_id_1_Medical_tr_3740_1st_3840.csv",
+    "236_SED_id_3_Medical_tr_3740_1st_3840.csv"
+   ]
+  },
+  "SMAP": {
+   "calibration_files": [
+    "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv",
+    "547_SMAP_id_17_Sensor_tr_2133_1st_5400.csv"
+   ]
+  },
+  "SMD": {
+   "calibration_files": [
+    "196_SMD_id_19_Facility_tr_7174_1st_21230.csv",
+    "201_SMD_id_24_Facility_tr_7174_1st_21230.csv"
+   ]
+  },
+  "SVDB": {
+   "calibration_files": [
+    "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv",
+    "249_SVDB_id_13_Medical_tr_50000_1st_54982.csv"
+   ]
+  },
+  "SWaT": {
+   "calibration_files": [
+    "550_SWaT_id_1_Sensor_tr_43700_1st_43800.csv"
+   ]
+  },
+  "TODS": {
+   "calibration_files": [
+    "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv"
+   ]
+  },
+  "UCR": {
+   "calibration_files": [
+    "331_UCR_id_29_Facility_tr_50000_1st_837400.csv",
+    "525_UCR_id_223_Facility_tr_50000_1st_250720.csv"
+   ]
+  },
+  "WSD": {
+   "calibration_files": [
+    "060_WSD_id_32_WebService_tr_4576_1st_4766.csv"
+   ]
+  },
+  "YAHOO": {
+   "calibration_files": [
+    "551_YAHOO_id_1_Synthetic_tr_500_1st_893.csv",
+    "552_YAHOO_id_2_Synthetic_tr_500_1st_893.csv"
+   ]
+  }
+ },
+ "per_pair": [
+  {
+   "source_family": "MSL",
+   "target_family": "MGAB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7437717013987636,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 141.15040564224608,
+     "fa_rate": 0.9715719063545151,
+     "fa_drift": 0.921571906354515,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 1.1235939900333456,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "Daphnet",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.739951250787929,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 539910800852.66425,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 47185920.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "TAO",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3700368969511893,
+     "fa_rate": 0.13881895195783547,
+     "fa_drift": 0.08881895195783547,
+     "usable": true,
+     "event_recall": 0.7360774818401937,
+     "delay_median": 44.0,
+     "n_target_series": 2,
+     "n_events": 1239
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 101.0,
+     "n_target_series": 2,
+     "n_events": 1239
+    },
+    "CUSUM": {
+     "threshold": 525413.116768165,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 101.0,
+     "n_target_series": 2,
+     "n_events": 1239
+    },
+    "range-check": {
+     "threshold": 960.6015767273902,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 101.0,
+     "n_target_series": 2,
+     "n_events": 1239
+    }
+   }
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "UCR",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3700368969511893,
+     "fa_rate": 0.1652290027656028,
+     "fa_drift": 0.11522900276560279,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 8.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 525413.116768165,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 960.6015767273902,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "UCR",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5065347575421975,
+     "fa_rate": 0.06131029490027778,
+     "fa_drift": 0.011310294900277774,
+     "usable": true,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 1050.2649726202897,
+     "fa_rate": 0.9637284635513473,
+     "fa_drift": 0.9137284635513473,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.17596345,
+     "fa_rate": 0.5057726032034119,
+     "fa_drift": 0.4557726032034119,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "SVDB",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "MGAB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.327022395865028,
+     "fa_rate": 0.018617614269788182,
+     "fa_drift": 0.03138238573021182,
+     "usable": true,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999999768,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 1151.1878007804496,
+     "fa_rate": 0.7594760312151617,
+     "fa_drift": 0.7094760312151617,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.10632270512719183,
+     "fa_rate": 0.16705685618729096,
+     "fa_drift": 0.11705685618729096,
+     "usable": false,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "TODS",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.2595575184464317,
+     "fa_rate": 0.5918088018530216,
+     "fa_drift": 0.5418088018530216,
+     "usable": false,
+     "event_recall": 0.9583333333333334,
+     "delay_median": 0.0,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "CUSUM": {
+     "threshold": 3470303.8702880023,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "range-check": {
+     "threshold": 351.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    }
+   }
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SWaT",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3213774512642238,
+     "fa_rate": 0.8399318052661489,
+     "fa_drift": 0.7899318052661488,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 1
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1442.0,
+     "n_target_series": 1,
+     "n_events": 1
+    },
+    "CUSUM": {
+     "threshold": 185449.6905362172,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1442.0,
+     "n_target_series": 1,
+     "n_events": 1
+    },
+    "range-check": {
+     "threshold": 365.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1442.0,
+     "n_target_series": 1,
+     "n_events": 1
+    }
+   }
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "IOPS",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.4159467713748495,
+     "fa_rate": 0.2346939083698404,
+     "fa_drift": 0.1846939083698404,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 3.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "BOCPD": {
+     "threshold": 0.9999999962385441,
+     "fa_rate": 0.7925448303985272,
+     "fa_drift": 0.7425448303985271,
+     "usable": false,
+     "event_recall": 0.8,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "CUSUM": {
+     "threshold": 10128.60405233261,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 105.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "range-check": {
+     "threshold": 0.06698731192500595,
+     "fa_rate": 0.4696057563704894,
+     "fa_drift": 0.4196057563704894,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_target_series": 3,
+     "n_events": 15
+    }
+   }
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "UCR",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7477255322386581,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 130.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9965334315464183,
+     "fa_rate": 0.9805554279782637,
+     "fa_drift": 0.9305554279782636,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 2561.1675042784364,
+     "fa_rate": 0.9157966151202279,
+     "fa_drift": 0.8657966151202279,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.09611380000000003,
+     "fa_rate": 0.5254533637702495,
+     "fa_drift": 0.47545336377024955,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "WSD",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.32030392673991137,
+     "fa_rate": 0.388383721323454,
+     "fa_drift": 0.338383721323454,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "CUSUM": {
+     "threshold": 79487.46480681068,
+     "fa_rate": 0.3312012568030073,
+     "fa_drift": 0.28120125680300734,
+     "usable": false,
+     "event_recall": 0.23529411764705882,
+     "delay_median": 109.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "range-check": {
+     "threshold": 26.0,
+     "fa_rate": 0.24513269371037424,
+     "fa_drift": 0.19513269371037423,
+     "usable": false,
+     "event_recall": 0.23529411764705882,
+     "delay_median": 109.0,
+     "n_target_series": 3,
+     "n_events": 17
+    }
+   }
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "Daphnet",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.44729667926483563,
+     "fa_rate": 0.0018949648077964266,
+     "fa_drift": 0.04810503519220358,
+     "usable": false,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 683.5,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 3239430.4000000004,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 473.0,
+     "fa_rate": 0.14564158094206822,
+     "fa_drift": 0.09564158094206822,
+     "usable": true,
+     "event_recall": 1.0,
+     "delay_median": 25.0,
+     "n_target_series": 1,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "WSD",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.369525564973909,
+     "fa_rate": 0.315671483745882,
+     "fa_drift": 0.265671483745882,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "CUSUM": {
+     "threshold": 8699.089874219731,
+     "fa_rate": 0.7039276683916005,
+     "fa_drift": 0.6539276683916004,
+     "usable": false,
+     "event_recall": 0.7647058823529411,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 17
+    },
+    "range-check": {
+     "threshold": 0.5500001907399996,
+     "fa_rate": 0.3670124389781311,
+     "fa_drift": 0.3170124389781311,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 17
+    }
+   }
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "LTDB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7477255322386581,
+     "fa_rate": 0.04161932465612787,
+     "fa_drift": 0.00838067534387213,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 208.0,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "BOCPD": {
+     "threshold": 0.9965334315464183,
+     "fa_rate": 0.9886409833321377,
+     "fa_drift": 0.9386409833321376,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "CUSUM": {
+     "threshold": 2561.1675042784364,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 358.0,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "range-check": {
+     "threshold": 0.09611380000000003,
+     "fa_rate": 0.3088453270855165,
+     "fa_drift": 0.2588453270855165,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 30.5,
+     "n_target_series": 3,
+     "n_events": 28
+    }
+   }
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SED",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.44729667926483563,
+     "fa_rate": 0.5383008356545961,
+     "fa_drift": 0.4883008356545961,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 13.5,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 3239430.4000000004,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 473.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MITDB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.369525564973909,
+     "fa_rate": 0.6073437247867607,
+     "fa_drift": 0.5573437247867606,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 640.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "CUSUM": {
+     "threshold": 8699.089874219731,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 640.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "range-check": {
+     "threshold": 0.5500001907399996,
+     "fa_rate": 0.21594782754616795,
+     "fa_drift": 0.16594782754616794,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 44.0,
+     "n_target_series": 3,
+     "n_events": 4
+    }
+   }
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "Daphnet",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.5065347575421975,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 1050.2649726202897,
+     "fa_rate": 0.997022198159177,
+     "fa_drift": 0.947022198159177,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 0.17596345,
+     "fa_rate": 0.44504602057390363,
+     "fa_drift": 0.39504602057390364,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "MSL",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SED",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3700368969511893,
+     "fa_rate": 0.5722493036211699,
+     "fa_drift": 0.5222493036211698,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 525413.116768165,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 960.6015767273902,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TODS",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.44729667926483563,
+     "fa_rate": 0.05243209096651927,
+     "fa_drift": 0.0024320909665192653,
+     "usable": true,
+     "event_recall": 0.6041666666666666,
+     "delay_median": 30.5,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "CUSUM": {
+     "threshold": 3239430.4000000004,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    },
+    "range-check": {
+     "threshold": 473.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 110.0,
+     "n_target_series": 2,
+     "n_events": 48
+    }
+   }
+  },
+  {
+   "source_family": "Power",
+   "target_family": "MITDB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.654677602017871,
+     "fa_rate": 0.22717392644372014,
+     "fa_drift": 0.17717392644372015,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 640.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "CUSUM": {
+     "threshold": 3028119.039159008,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 640.0,
+     "n_target_series": 3,
+     "n_events": 4
+    },
+    "range-check": {
+     "threshold": 692.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 640.0,
+     "n_target_series": 3,
+     "n_events": 4
+    }
+   }
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SED",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.369525564973909,
+     "fa_rate": 0.5722493036211699,
+     "fa_drift": 0.5222493036211698,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 5.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 164.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 8699.089874219731,
+     "fa_rate": 0.6504178272980501,
+     "fa_drift": 0.60041782729805,
+     "usable": false,
+     "event_recall": 0.5,
+     "delay_median": 82.0,
+     "n_target_series": 2,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.5500001907399996,
+     "fa_rate": 0.7325905292479109,
+     "fa_drift": 0.6825905292479109,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 2,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "LTDB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.43465398828485563,
+     "fa_rate": 0.476430065963031,
+     "fa_drift": 0.426430065963031,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 35.5,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 358.0,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "CUSUM": {
+     "threshold": 792.9573658088202,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 358.0,
+     "n_target_series": 3,
+     "n_events": 28
+    },
+    "range-check": {
+     "threshold": 0.5245994251953379,
+     "fa_rate": 0.11719883889695211,
+     "fa_drift": 0.0671988388969521,
+     "usable": true,
+     "event_recall": 0.5714285714285714,
+     "delay_median": 126.0,
+     "n_target_series": 3,
+     "n_events": 28
+    }
+   }
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SMAP",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.8071178840241875,
+     "fa_rate": 0.0353926997604554,
+     "fa_drift": 0.014607300239544603,
+     "usable": true,
+     "event_recall": 0.8333333333333334,
+     "delay_median": 56.5,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 41468.27262459051,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 315.65523299999995,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "CATSv2",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.693066835202149,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1012.0,
+     "n_target_series": 1,
+     "n_events": 2
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1012.0,
+     "n_target_series": 1,
+     "n_events": 2
+    },
+    "CUSUM": {
+     "threshold": 10.527518154981246,
+     "fa_rate": 0.9893488745980707,
+     "fa_drift": 0.9393488745980707,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 2
+    },
+    "range-check": {
+     "threshold": 1.8002500000000008,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 1012.0,
+     "n_target_series": 1,
+     "n_events": 2
+    }
+   }
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "IOPS",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7477255322386581,
+     "fa_rate": 0.0012399164532485073,
+     "fa_drift": 0.048760083546751494,
+     "usable": false,
+     "event_recall": 0.26666666666666666,
+     "delay_median": 104.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "BOCPD": {
+     "threshold": 0.9965334315464183,
+     "fa_rate": 0.8389400606654817,
+     "fa_drift": 0.7889400606654816,
+     "usable": false,
+     "event_recall": 0.8,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "CUSUM": {
+     "threshold": 2561.1675042784364,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 105.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "range-check": {
+     "threshold": 0.09611380000000003,
+     "fa_rate": 0.43419042246793477,
+     "fa_drift": 0.3841904224679348,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 2.0,
+     "n_target_series": 3,
+     "n_events": 15
+    }
+   }
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "NEK",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.48740572093031037,
+     "fa_rate": 0.04365482233502538,
+     "fa_drift": 0.006345177664974624,
+     "usable": true,
+     "event_recall": 0.13333333333333333,
+     "delay_median": 108.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "BOCPD": {
+     "threshold": 0.9776956858308694,
+     "fa_rate": 0.42291951699400054,
+     "fa_drift": 0.37291951699400055,
+     "usable": false,
+     "event_recall": 0.8666666666666667,
+     "delay_median": 3.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "CUSUM": {
+     "threshold": 2713265.576260649,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 109.0,
+     "n_target_series": 3,
+     "n_events": 15
+    },
+    "range-check": {
+     "threshold": 9.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 109.0,
+     "n_target_series": 3,
+     "n_events": 15
+    }
+   }
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "SMD",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.693066835202149,
+     "fa_rate": 0.019256482408569225,
+     "fa_drift": 0.030743517591430777,
+     "usable": true,
+     "event_recall": 0.42857142857142855,
+     "delay_median": 103.0,
+     "n_target_series": 3,
+     "n_events": 7
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 124.0,
+     "n_target_series": 3,
+     "n_events": 7
+    },
+    "CUSUM": {
+     "threshold": 10.527518154981246,
+     "fa_rate": 0.6491941551444967,
+     "fa_drift": 0.5991941551444967,
+     "usable": false,
+     "event_recall": 0.42857142857142855,
+     "delay_median": 103.0,
+     "n_target_series": 3,
+     "n_events": 7
+    },
+    "range-check": {
+     "threshold": 1.8002500000000008,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 124.0,
+     "n_target_series": 3,
+     "n_events": 7
+    }
+   }
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SMAP",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.44729667926483563,
+     "fa_rate": 0.10535656996636283,
+     "fa_drift": 0.05535656996636283,
+     "usable": true,
+     "event_recall": 0.8333333333333334,
+     "delay_median": 21.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 3239430.4000000004,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 473.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "WSD",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "YAHOO",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.3213774512642238,
+     "fa_rate": 0.2052211677572283,
+     "fa_drift": 0.15522116775722827,
+     "usable": false,
+     "event_recall": 0.5555555555555556,
+     "delay_median": 1.0,
+     "n_target_series": 3,
+     "n_events": 9
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 102.0,
+     "n_target_series": 3,
+     "n_events": 9
+    },
+    "CUSUM": {
+     "threshold": 185449.6905362172,
+     "fa_rate": 0.5663918196372727,
+     "fa_drift": 0.5163918196372727,
+     "usable": false,
+     "event_recall": 0.7777777777777778,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 9
+    },
+    "range-check": {
+     "threshold": 365.0,
+     "fa_rate": 0.20718368073631854,
+     "fa_drift": 0.15718368073631855,
+     "usable": false,
+     "event_recall": 0.7777777777777778,
+     "delay_median": 17.0,
+     "n_target_series": 3,
+     "n_events": 9
+    }
+   }
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "MGAB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.4159467713748495,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 0.9999999962385441,
+     "fa_rate": 0.01499442586399108,
+     "fa_drift": 0.035005574136008924,
+     "usable": true,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 10128.60405233261,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.06698731192500595,
+     "fa_rate": 0.2620401337792642,
+     "fa_drift": 0.21204013377926423,
+     "usable": false,
+     "event_recall": 0.3333333333333333,
+     "delay_median": 120.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "SVDB",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.327022395865028,
+     "fa_rate": 0.5055677897477956,
+     "fa_drift": 0.4555677897477956,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 42.5,
+     "n_target_series": 3,
+     "n_events": 8
+    },
+    "BOCPD": {
+     "threshold": 0.9999999999999768,
+     "fa_rate": 0.9334330939102742,
+     "fa_drift": 0.8834330939102741,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 8
+    },
+    "CUSUM": {
+     "threshold": 1151.1878007804496,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 321.0,
+     "n_target_series": 3,
+     "n_events": 8
+    },
+    "range-check": {
+     "threshold": 0.10632270512719183,
+     "fa_rate": 0.257511659068926,
+     "fa_drift": 0.207511659068926,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 47.5,
+     "n_target_series": 3,
+     "n_events": 8
+    }
+   }
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "YAHOO",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "Daphnet",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.369525564973909,
+     "fa_rate": 0.019761775852734163,
+     "fa_drift": 0.03023822414726584,
+     "usable": true,
+     "event_recall": 0.5,
+     "delay_median": 445.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 790.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 8699.089874219731,
+     "fa_rate": 0.9756361667569031,
+     "fa_drift": 0.9256361667569031,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 0.5500001907399996,
+     "fa_rate": 0.44504602057390363,
+     "fa_drift": 0.39504602057390364,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 1,
+     "n_events": 6
+    }
+   }
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "IOPS",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "Stock",
+   "target_family": "SED",
+   "skipped": "missing_data"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "OPPORTUNITY",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.369525564973909,
+     "fa_rate": 0.29523637022278576,
+     "fa_drift": 0.24523637022278577,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 958.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "CUSUM": {
+     "threshold": 8699.089874219731,
+     "fa_rate": 0.9555636056269999,
+     "fa_drift": 0.9055636056269999,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    },
+    "range-check": {
+     "threshold": 0.5500001907399996,
+     "fa_rate": 0.5408440499909437,
+     "fa_drift": 0.4908440499909437,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 3
+    }
+   }
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "SMAP",
+   "methods": {
+    "QWC-LSHIFT-fixed": {
+     "threshold": 0.7555836830466798,
+     "fa_rate": 0.04263372637024473,
+     "fa_drift": 0.007366273629755275,
+     "usable": true,
+     "event_recall": 0.8333333333333334,
+     "delay_median": 56.5,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "BOCPD": {
+     "threshold": 1.0,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "CUSUM": {
+     "threshold": 813.9634076517839,
+     "fa_rate": 0.8349582470086082,
+     "fa_drift": 0.7849582470086082,
+     "usable": false,
+     "event_recall": 1.0,
+     "delay_median": 0.0,
+     "n_target_series": 3,
+     "n_events": 6
+    },
+    "range-check": {
+     "threshold": 2.905,
+     "fa_rate": 0.0,
+     "fa_drift": 0.05,
+     "usable": false,
+     "event_recall": 0.0,
+     "delay_median": 167.0,
+     "n_target_series": 3,
+     "n_events": 6
+    }
+   }
+  }
+ ],
+ "summary": {
+  "QWC-LSHIFT-fixed": {
+   "n_pairs": 34,
+   "fa_drift_mean": 0.1903,
+   "fa_drift_median": 0.0527,
+   "event_recall_mean": 0.6132,
+   "event_recall_median": 0.7847,
+   "usable_share": 0.3235
+  },
+  "BOCPD": {
+   "n_pairs": 34,
+   "fa_drift_mean": 0.1777,
+   "fa_drift_median": 0.05,
+   "event_recall_mean": 0.1706,
+   "event_recall_median": 0.0,
+   "usable_share": 0.0294
+  },
+  "CUSUM": {
+   "n_pairs": 34,
+   "fa_drift_mean": 0.3401,
+   "fa_drift_median": 0.05,
+   "event_recall_mean": 0.3443,
+   "event_recall_median": 0.0,
+   "usable_share": 0.0
+  },
+  "range-check": {
+   "n_pairs": 34,
+   "fa_drift_mean": 0.1851,
+   "fa_drift_median": 0.0814,
+   "event_recall_mean": 0.4486,
+   "event_recall_median": 0.2843,
+   "usable_share": 0.0588
+  }
+ },
+ "comparison": {
+  "n_paired_pairs": 34,
+  "best_drift_competitor": "BOCPD",
+  "fa_drift_ours_minus_best": {
+   "delta": 0.0126,
+   "ci95": [
+    -0.1202,
+    0.1369
+   ],
+   "p": 0.543996
+  },
+  "event_recall_ours_minus_best": {
+   "delta": 0.4426,
+   "ci95": [
+    0.2458,
+    0.632
+   ],
+   "p": 0.000474
+  },
+  "usable_share_mcnemar_ours_vs_best": {
+   "ours_usable": 11,
+   "competitor_usable": 1,
+   "discordant_pairs": 12,
+   "ours_only": 11,
+   "competitor_only": 1,
+   "p_exact_mcnemar": 0.006348
+  }
+ },
+ "verdict": "PARTIAL-ADVANTAGE",
+ "notes": "The advantage is significant on only one of the two mandatory axes (drift OR recall, not both): not enough for the claim 'transfers better'. Additionally (outside the verdict criterion, preregistered as section 4 item 4): the share of pairs with a usable threshold is significantly higher for ours, 11 of 34 against 1 for BOCPD, McNemar p=0.006348 on 12 discordant pairs.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

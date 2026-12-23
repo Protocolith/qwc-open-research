@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+title: "Quantum Wave Core: measured-distribution library, HTTP server and experiment records"
+type: software
+authors:
+  - family-names: "Shcherbyna"
+    given-names: "Rostyslav"
+    orcid: "https://orcid.org/0009-0000-3773-5789"
+doi: 10.5281/zenodo.25560531
+repository-code: "https://github.com/Protocolith/qwc-open-research"
+date-released: 2026-12-23
+license: Apache-2.0
+version: "0.1.0"
+abstract: >-
+  Source code, HTTP service, protocols and result records of a one-person research project on
+  distribution-based description of time series. Failed tests, corrections and lost data are included.
+keywords: [time series, distribution shift, threshold transfer, abstention, negative results, reproducibility]

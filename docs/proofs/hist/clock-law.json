@@ -1,0 +1,29 @@
+{
+ "law": "clock-law",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "clock_process",
+  "family": "GIG (->GH/NIG/Student-t)",
+  "ar1_phi": 0.993,
+  "tail": "power-law->inverse-gamma",
+  "jumps": 0.15
+ },
+ "bm_control": {
+  "value": "degenerate (const clock)"
+ },
+ "verdict": "PASS",
+ "status": "proven-process",
+ "n": 78462,
+ "notes": "clock = persistent AR(1) log-vol (phi=0.993) with GIG-family innovations + jumps; tail power-law=>inverse-gamma. Unconditional marginal is a MIXTURE by design (no simple closed form expected). Process fully characterized.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "law": "Q-clock",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "clock_marginal_gig_family_persistent",
+  "logRV_skew_median": 0.29,
+  "logRV_exkurt_median": 0.42,
+  "AR1_phi_median": 0.68,
+  "family": "GIG (mildly right-skewed log; nests log-normal & inverse-gamma)"
+ },
+ "bm_control": {
+  "value": "log-RV skew -0.23, exkurt 0.07, phi 0.01 (iid clock)"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 96000,
+ "notes": "A2: exact clock marginal p(v). Daily realized variance RV_t: log(RV) is mildly right-skewed (median skew +0.29, exkurt +0.42) -> NOT exactly log-normal (skew!=0); it sits in the GIG family (nests log-normal/inverse-gamma), the exact clock that yields Generalized-Hyperbolic returns. Strongly persistent at daily scale (AR(1) phi~0.68). BM control clock is symmetric & iid (phi~0). Closes p(v): Q = GIG-clock(persistent) x t(5)-innovation + jumps.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

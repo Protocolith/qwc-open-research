@@ -1,0 +1,33 @@
+{
+ "law": "H7-refusal-gatekeeper",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "is_the_engines_refusal_informative_for_OTHER_models",
+  "n_points": 2560,
+  "publish_rate": 0.262,
+  "foreign_model": "EWMA, calibrated on train to the same target",
+  "coverage_where_published": 0.7824,
+  "coverage_where_refused": 0.7581,
+  "p_value": 0.2018149056051819,
+  "gain_qwc_pp": -2.434,
+  "gain_trivial_vol_filter_pp": 1.358
+ },
+ "bm_control": {
+  "value": "trivial volatility filter at the same refusal rate"
+ },
+ "verdict": "REFUTED",
+ "status": "boundary-proven",
+ "n": 2560,
+ "notes": "Tenth check, and a new question: forget prediction — is the engine's REFUSAL informative? If foreign models were worse where we stay silent, QWC would be a model-applicability detector, a product needing no accuracy win. Tested on 2560 points, 8 series, against an EWMA calibrated to the same target. Result: the opposite. Where QWC refuses, EWMA is BETTER calibrated (0.758, error 0.81 pp) than where QWC publishes (0.782, error 3.24 pp); p=0.20, so not significant either way, but the direction is against us. A trivial 'high recent volatility' filter at the same refusal rate DOES act as a gatekeeper (+1.36 pp) while ours does not (-2.43 pp). Conclusion: the refusal encodes something about OUR acceptance contract, not about general model reliability. The gatekeeper product is closed.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

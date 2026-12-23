@@ -1,0 +1,111 @@
+{
+ "law": "calibration-horizon-fix",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "calibration_verdict": "STILL-OPEN",
+ "efficiency_verdict": "PARITY",
+ "horizon": 3,
+ "target": 0.75,
+ "median": {
+  "qwc": {
+   "coverage": 0.7833,
+   "width_pct": 4.2126,
+   "interval_score": 6.6327
+  },
+  "gauss": {
+   "coverage": 0.775,
+   "width_pct": 4.1964,
+   "interval_score": 7.0947
+  },
+  "hist": {
+   "coverage": 0.7667,
+   "width_pct": 3.8845,
+   "interval_score": 7.0028
+  },
+  "ewma": {
+   "coverage": 0.7667,
+   "width_pct": 4.4277,
+   "interval_score": 6.6597
+  }
+ },
+ "best_baseline": "ewma",
+ "coverage_error_pp": 3.33,
+ "width_delta_pct": -4.86,
+ "interval_score_delta_pct": -0.41,
+ "per_series": {
+  "DAX_1d": {
+   "qwc": {
+    "coverage": 0.7811,
+    "width_pct": 4.2126,
+    "interval_score": 6.6327
+   },
+   "gauss": {
+    "coverage": 0.7751,
+    "width_pct": 4.1964,
+    "interval_score": 7.0947
+   },
+   "hist": {
+    "coverage": 0.7515,
+    "width_pct": 3.8845,
+    "interval_score": 7.0028
+   },
+   "ewma": {
+    "coverage": 0.7811,
+    "width_pct": 4.4277,
+    "interval_score": 6.6597
+   },
+   "_n": 169,
+   "_delta_vs_best_pct": -0.41
+  },
+  "FTSE_1d": {
+   "qwc": {
+    "coverage": 0.7833,
+    "width_pct": 3.1513,
+    "interval_score": 4.6983
+   },
+   "gauss": {
+    "coverage": 0.775,
+    "width_pct": 2.8635,
+    "interval_score": 4.8195
+   },
+   "hist": {
+    "coverage": 0.7833,
+    "width_pct": 3.0824,
+    "interval_score": 5.0127
+   },
+   "ewma": {
+    "coverage": 0.7667,
+    "width_pct": 2.9691,
+    "interval_score": 4.6699
+   },
+   "_n": 120,
+   "_delta_vs_best_pct": 0.61
+  },
+  "WTI_1d": {
+   "qwc": {
+    "coverage": 0.8,
+    "width_pct": 8.04,
+    "interval_score": 15.6103
+   },
+   "gauss": {
+    "coverage": 0.7667,
+    "width_pct": 7.6517,
+    "interval_score": 14.6033
+   },
+   "hist": {
+    "coverage": 0.7667,
+    "width_pct": 7.4245,
+    "interval_score": 14.8401
+   },
+   "ewma": {
+    "coverage": 0.7667,
+    "width_pct": 7.9407,
+    "interval_score": 15.4695
+   },
+   "_n": 30,
+   "_delta_vs_best_pct": 6.9
+  }
+ },
+ "notes": "Even at the correct horizon the error is 3.33 pp, so the discrepancy is explained only in part.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

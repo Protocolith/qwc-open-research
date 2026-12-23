@@ -1,0 +1,45 @@
+{
+ "law": "R3-model-failure-prediction",
+ "mode": "head-to-head",
+ "asof": "2026-08-15",
+ "statistic": {
+  "name": "predicting_supervisory_failure_of_a_deployed_risk_model",
+  "task": "will conditional-EVT VaR(99%) take 5+ breaches in the next 250 days (exit from the Basel green zone; 2.5 expected)",
+  "panel": "24 credit series 2002-2026",
+  "single_feature_auc": {
+   "PSI": 0.4366,
+   "KS": 0.4485,
+   "BOCPD": 0.4502,
+   "CUSUM": 0.4625,
+   "vol-ratio": 0.5233,
+   "recent breaches": 0.561,
+   "QWC-shape": 0.454
+  },
+  "incremental_over_industry": {
+   "baseline": "PSI + KS + recent breaches",
+   "baseline_auc": 0.538,
+   "with_ours": 0.5596,
+   "gain": 0.0215,
+   "series_improved": 16,
+   "of": 24,
+   "wilcoxon_p": 0.3305051326751709
+  }
+ },
+ "bm_control": {
+  "value": "n/a: comparison with the industry standard for model monitoring"
+ },
+ "verdict": "NO-INCREMENTAL-VALUE",
+ "status": "boundary-proven",
+ "n": 24,
+ "notes": "Turning the target from \"compute risk\" to \"monitor the model\" gave NO advantage: AUC gain +0.0215 when our feature is added to PSI+KS+recent breaches, 16 series of 24, p=0.33, not significant. This is the seventeenth head-to-head test; the score is 4 of 17. A FINDING THAT IS NOT ABOUT US AND MATTERS MORE THAN OURS: on this task ALL distribution-shift monitors, including PSI, the world standard of model supervision, have an AUC SYSTEMATICALLY BELOW 0.5: PSI 0.437, KS 0.449, BOCPD 0.450, CUSUM 0.463, ours 0.454. This is not noise: the sign is stable across all features. Mechanism: after a regime change the model has had time to recalibrate and volatility is high, so VaR is wide and breaches are few; failures come when it is QUIET and then breaks. The industry alarm therefore fires AFTER the danger has passed. Only 'recent breaches' (0.561) and the volatility ratio (0.523) are above a coin, so the model knows more about itself than all monitors together. Result of the task: failure of a risk model at a 250-day horizon is practically UNPREDICTABLE by any existing method tested.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

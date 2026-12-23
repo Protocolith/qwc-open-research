@@ -1,0 +1,279 @@
+{
+ "law": "L-CONFORMAL",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "coverage_of_nonoverlapping_conformal_corridor",
+  "target": 0.75,
+  "horizons": [
+   1,
+   4,
+   8
+  ],
+  "series": 9,
+  "split_guarantee_held": 7,
+  "split_guarantee_failed": [
+   "NIKKEI_1d",
+   "SPX_1d"
+  ],
+  "aci_bound_held": 9,
+  "aci_coverage_range_where_bound_le_0.10": [
+   0.746,
+   0.76
+  ],
+  "per_series": {
+   "BTCUSDT_1h_calib": {
+    "n_bars": 20000,
+    "split_coverage": {
+     "1": 0.8125,
+     "4": 0.8112,
+     "8": 0.808
+    },
+    "split_p_below": {
+     "1": 1.0,
+     "4": 1.0,
+     "8": 0.9996
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7504,
+     "4": 0.7498,
+     "8": 0.7542
+    },
+    "aci_bound": {
+     "1": 0.0076,
+     "4": 0.0305,
+     "8": 0.0617
+    },
+    "aci_bound_satisfied": true
+   },
+   "DAX_1d": {
+    "n_bars": 9744,
+    "split_coverage": {
+     "1": 0.7781,
+     "4": 0.7709,
+     "8": 0.7553
+    },
+    "split_p_below": {
+     "1": 0.9993,
+     "4": 0.8835,
+     "8": 0.5851
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7486,
+     "4": 0.7518,
+     "8": 0.7558
+    },
+    "aci_bound": {
+     "1": 0.0156,
+     "4": 0.0633,
+     "8": 0.1294
+    },
+    "aci_bound_satisfied": true
+   },
+   "FTSE_1d": {
+    "n_bars": 10742,
+    "split_coverage": {
+     "1": 0.7686,
+     "4": 0.7789,
+     "8": 0.8003
+    },
+    "split_p_below": {
+     "1": 0.9869,
+     "4": 0.9579,
+     "8": 0.9833
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7493,
+     "4": 0.7545,
+     "8": 0.7608
+    },
+    "aci_bound": {
+     "1": 0.0141,
+     "4": 0.0573,
+     "8": 0.1169
+    },
+    "aci_bound_satisfied": true
+   },
+   "GOLD_1d": {
+    "n_bars": 6049,
+    "split_coverage": {
+     "1": 0.8171,
+     "4": 0.8347,
+     "8": 0.8492
+    },
+    "split_p_below": {
+     "1": 1.0,
+     "4": 0.9999,
+     "8": 0.9992
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7466,
+     "4": 0.7367,
+     "8": 0.7507
+    },
+    "aci_bound": {
+     "1": 0.0252,
+     "4": 0.1033,
+     "8": 0.2139
+    },
+    "aci_bound_satisfied": true
+   },
+   "NIKKEI_1988plus_1d": {
+    "n_bars": 9457,
+    "split_coverage": {
+     "1": 0.7494,
+     "4": 0.7394,
+     "8": 0.7462
+    },
+    "split_p_below": {
+     "1": 0.4716,
+     "4": 0.2763,
+     "8": 0.4399
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7482,
+     "4": 0.7459,
+     "8": 0.7535
+    },
+    "aci_bound": {
+     "1": 0.0161,
+     "4": 0.0653,
+     "8": 0.1334
+    },
+    "aci_bound_satisfied": true
+   },
+   "NIKKEI_1d": {
+    "n_bars": 15124,
+    "split_coverage": {
+     "1": 0.5693,
+     "4": 0.6037,
+     "8": 0.6169
+    },
+    "split_p_below": {
+     "1": 0.0,
+     "4": 0.0,
+     "8": 0.0
+    },
+    "split_consistent": false,
+    "aci_coverage": {
+     "1": 0.7489,
+     "4": 0.7475,
+     "8": 0.75
+    },
+    "aci_bound": {
+     "1": 0.01,
+     "4": 0.0405,
+     "8": 0.0821
+    },
+    "aci_bound_satisfied": true
+   },
+   "SPX_1d": {
+    "n_bars": 16740,
+    "split_coverage": {
+     "1": 0.6749,
+     "4": 0.7189,
+     "8": 0.7256
+    },
+    "split_p_below": {
+     "1": 0.0,
+     "4": 0.0102,
+     "8": 0.099
+    },
+    "split_consistent": false,
+    "aci_coverage": {
+     "1": 0.7501,
+     "4": 0.7492,
+     "8": 0.7498
+    },
+    "aci_bound": {
+     "1": 0.009,
+     "4": 0.0365,
+     "8": 0.0739
+    },
+    "aci_bound_satisfied": true
+   },
+   "USDCUSDT_1d": {
+    "n_bars": 2594,
+    "split_coverage": {
+     "1": 0.98,
+     "4": 0.9691,
+     "8": 0.9568
+    },
+    "split_p_below": {
+     "1": 1.0,
+     "4": 1.0,
+     "8": 1.0
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7597,
+     "4": 0.801,
+     "8": 0.8686
+    },
+    "aci_bound": {
+     "1": 0.0594,
+     "4": 0.2525,
+     "8": 0.5511
+    },
+    "aci_bound_satisfied": true
+   },
+   "WTI_1d": {
+    "n_bars": 6490,
+    "split_coverage": {
+     "1": 0.7498,
+     "4": 0.7435,
+     "8": 0.766
+    },
+    "split_p_below": {
+     "1": 0.4914,
+     "4": 0.3817,
+     "8": 0.7007
+    },
+    "split_consistent": true,
+    "aci_coverage": {
+     "1": 0.7465,
+     "4": 0.7468,
+     "8": 0.7543
+    },
+    "aci_bound": {
+     "1": 0.0235,
+     "4": 0.0961,
+     "8": 0.1984
+    },
+    "aci_bound_satisfied": true
+   }
+  }
+ },
+ "bm_control": {
+  "value": "iid t(4): split coverage 0.75±0.04 on all horizons; regime shift (σ×2): split fails <0.6, ACI holds 0.75±0.02 (tests/python/test_qwc_v3_conformal_state.py)"
+ },
+ "verdict": "CONDITIONAL",
+ "status": "proven-correctness",
+ "n": 9,
+ "notes": "First proof record for L-CONFORMAL (earlier results lived only in research docs). Split-conformal on non-overlapping increments held on 7/9 series; it FAILED on NIKKEI_1d, SPX_1d — long non-stationary histories where calibration on the first half does not transfer to the second. The earlier '9/9 held' was measured on 3 crypto series over 20000 hourly bars and does not generalise; it also counted 0.746 as held by eye. Coverage is now tested against sampling noise (var = a(1-a)(1/n_cal+1/n_test)). Adaptive conformal (ACI, Gibbs-Candes 2021, UNCLAMPED) satisfied its long-run bound on 9/9 series, coverage 0.746-0.760 wherever the bound is informative (<= 0.10): the distribution-free guarantee under dependence is ACI, not split. The earlier ACI failure (0.54-0.80) came from clamping alpha_t to (0,1). This is a CORRECTNESS property, not an edge: interval efficiency is PARITY with EWMA (L-EFFICIENCY, corrected).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r6_conformal_aci",
+  "metric": "share of series that satisfy the ACI bound (50 series)",
+  "value": 1.0,
+  "criterion": ">= 1.0",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "law": "R5-skab-regime-benchmark",
+ "mode": "external-third-party",
+ "asof": "2026-08-16",
+ "statistic": {
+  "name": "SKAB_changepoint_regime_task_33_experiments",
+  "why_this_matters": "disambiguates R4 (NAB) failure: does our method work on REGIME changes on a real industrial testbed (pump/valve), which is the closest real-world analog to what W1.3/W2.1/W2.2 actually proved, as opposed to NAB's mostly point outliers and level shifts",
+  "our_config": {
+   "WR": 60,
+   "WB": 180,
+   "aggregation": "max tail-probability over 8 sensors, no per-task tuning, unchanged from R4/NAB"
+  },
+  "our_scores": {
+   "standard": {
+    "score": 5.16,
+    "threshold": 0.9986684420772304
+   },
+   "reward_low_FP_rate": {
+    "score": 0.0,
+    "threshold": 1.0
+   },
+   "reward_low_FN_rate": {
+    "score": 14.15,
+    "threshold": 0.9986684420772304
+   }
+  },
+  "scorer_validation": {
+   "null_detector": 0.0,
+   "must_be": 0.0,
+   "perfect_detector": 99.942,
+   "must_be_2": 100.0,
+   "note": "random self-check unreliable on this small corpus (multiple-comparison bias); exact invariants used instead"
+  },
+  "leaderboard_standard": {
+   "MSCRED": 32.42,
+   "Isolation forest": 26.16,
+   "T-squared+Q (PCA)": 25.35,
+   "Conv-AE": 23.61,
+   "LSTM-AE": 23.51,
+   "T-squared": 19.54,
+   "MSET": 13.84,
+   "Vanilla AE": 11.41,
+   "Vanilla LSTM": 11.31,
+   "null": 0.0,
+   "ArimaFD": -0.09
+  },
+  "our_rank": 10,
+  "of": 12
+ },
+ "bm_control": {
+  "value": "n/a: external public benchmark, regime labels"
+ },
+ "verdict": "FAILS-EXTERNAL-BENCHMARK-EVEN-ON-REGIME-TASK",
+ "status": "boundary-proven",
+ "n": 33,
+ "notes": "THE SECOND external check, and it answers the question raised by R4: the claim did not fail because NAB is a foreign task for us (point outliers). SKAB contains REGIME failures of a real industrial test bench: closing a valve changes the character of the vibration/current/temperature signal for tens of seconds, a failure type as close as possible to what was shown in W1.3/W2.1/W2.2. Here our score is 5.16 in the standard profile, rank 10 of 12, close to the null level (0.00), below ALL trained methods and even below classical statistical ones (T-squared 19.54, MSET 13.84, which also compare shape/state and are close to ours in idea). THE NUMBER IS TRUSTWORTHY by EXACT invariants (same code as R4): a silent detector 0.000, a perfect one 99.942. A single check with a random detector proved UNRELIABLE on this small corpus (33 series, 125 windows): choosing a threshold among about 85 candidates on IID noise systematically inflates the score (a multiple-comparison effect; mean over 30 seeds 43.43, spread 35.5-48.8), so the exact invariants decide, not the random detector. CONCLUSION: reading (2) of R4 is right, not (1). The task type is not the reason: on a task close to our nature the result is the same, noise level. The claim 'works on any series' must be WITHDRAWN FOR ANOMALY DETECTION TASKS ALTOGETHER, not narrowed. What remains supported by W1.3/W2.1/W2.2 is a narrow niche: MARKET AND WEATHER series with a long history (750+ points) against BOCPD/CUSUM specifically, not against trained methods and not on industrial telemetry.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

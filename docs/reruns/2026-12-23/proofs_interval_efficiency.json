@@ -1,0 +1,86 @@
+{
+ "law": "L-EFFICIENCY (candidate)",
+ "mode": "HIST",
+ "asof": "2026-08-08",
+ "verdict": "REFUTED",
+ "target_coverage": 0.75,
+ "median": {
+  "qwc": {
+   "coverage": 0.86795,
+   "width_pct": 3.6690500000000004,
+   "interval_score": 4.2759
+  },
+  "gauss": {
+   "coverage": 0.7274,
+   "width_pct": 1.9678,
+   "interval_score": 3.4717000000000002
+  },
+  "hist": {
+   "coverage": 0.7283,
+   "width_pct": 1.98135,
+   "interval_score": 3.4645
+  },
+  "ewma": {
+   "coverage": 0.7457,
+   "width_pct": 2.1073,
+   "interval_score": 3.33115
+  }
+ },
+ "best_baseline": "ewma",
+ "width_delta_pct": 74.11,
+ "interval_score_delta_pct": 28.36,
+ "per_series": {
+  "DAX_1d": {
+   "qwc": {
+    "coverage": 0.8856,
+    "width_pct": 4.2358,
+    "interval_score": 4.9586
+   },
+   "gauss": {
+    "coverage": 0.7065,
+    "width_pct": 2.1053,
+    "interval_score": 3.9704
+   },
+   "hist": {
+    "coverage": 0.7015,
+    "width_pct": 2.0394,
+    "interval_score": 3.9536
+   },
+   "ewma": {
+    "coverage": 0.7363,
+    "width_pct": 2.34,
+    "interval_score": 3.7391
+   },
+   "_n": 201,
+   "_skipped_by_qwc": 59,
+   "_publish_rate": 0.773
+  },
+  "FTSE_1d": {
+   "qwc": {
+    "coverage": 0.8503,
+    "width_pct": 3.1023,
+    "interval_score": 3.5932
+   },
+   "gauss": {
+    "coverage": 0.7483,
+    "width_pct": 1.8303,
+    "interval_score": 2.973
+   },
+   "hist": {
+    "coverage": 0.7551,
+    "width_pct": 1.9233,
+    "interval_score": 2.9754
+   },
+   "ewma": {
+    "coverage": 0.7551,
+    "width_pct": 1.8746,
+    "interval_score": 2.9232
+   },
+   "_n": 147,
+   "_skipped_by_qwc": 113,
+   "_publish_rate": 0.565
+  }
+ },
+ "notes": "QWC is WORSE by interval score by +28.4% against ewma. There is no advantage in interval efficiency.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

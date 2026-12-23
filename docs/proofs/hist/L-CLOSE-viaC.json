@@ -1,0 +1,28 @@
+{
+ "law": "L-CLOSE-viaC",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "basket_inherits_F_because_of_C",
+  "single_df": 2.44,
+  "basket_df_real": 2.62,
+  "basket_df_no_C": 7.3
+ },
+ "bm_control": {
+  "value": "diversifies (df 7.3)"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 26303,
+ "notes": "L-CLOSE proven via C: real basket stays heavy (df 2.62 ~ single 2.44); destroy dependence C (shuffle) and basket thins (df 7.3). Diversification does NOT cut tail risk because of C. Spread also inherits F (df 2.54).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

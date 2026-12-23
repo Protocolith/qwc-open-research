@@ -1,0 +1,55 @@
+{
+ "law": "calibration-horizon-fix",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "coverage_and_efficiency_at_CORRECT_horizon",
+  "horizon_bars": 3,
+  "target": 0.75,
+  "median": {
+   "qwc": {
+    "coverage": 0.7822,
+    "width_pct": 3.68195,
+    "interval_score": 5.6655
+   },
+   "gauss": {
+    "coverage": 0.77085,
+    "width_pct": 3.52995,
+    "interval_score": 5.9571
+   },
+   "hist": {
+    "coverage": 0.7591,
+    "width_pct": 3.48345,
+    "interval_score": 6.00775
+   },
+   "ewma": {
+    "coverage": 0.7667,
+    "width_pct": 3.6984,
+    "interval_score": 5.6648
+   }
+  },
+  "best_baseline": "ewma",
+  "coverage_error_pp": 3.22,
+  "width_delta_pct": -0.44,
+  "interval_score_delta_pct": 0.01,
+  "blind_test_rerun_coverage": 0.727,
+  "blind_test_error_pp": 2.27
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "CORRECTS-EARLIER-RESULTS",
+ "status": "proven",
+ "n": 424,
+ "notes": "Root cause of BOTH open items found, and it was MY measurement error, not an engine defect. The corridor is built as corridor_half_width(snapshot, horizon=3, ...) over displacement[i] = open[i+3] - open[i]. I was checking containment of close[i+1] — wrong horizon AND wrong field. A 3-bar corridor naturally contains a 1-bar move far more often than 75% and is naturally wider than 1-bar baselines. At the correct horizon: coverage error falls from 8-14 pp to 3.22 pp, and against horizon-matched baselines the interval score is PARITY (+0.0%, width -0.4%). Blind-test rerun at the correct horizon: 72.7% vs 75.0% target = 2.27 pp. CONSEQUENCE: the earlier L-EFFICIENCY verdict ('65% wider, 23% worse') and L-EFFICIENCY-shape ('SHAPE-WRONG') were produced on non-comparable quantities and are hereby corrected — see those records.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

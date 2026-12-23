@@ -1,0 +1,60 @@
+{
+ "law": "H10-density-vs-replacements",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "oos_log_likelihood_vs_what_actually_replaced_BM",
+  "metric": "out-of-sample mean log-likelihood per observation (nats), median across series",
+  "n_series": 36,
+  "median_gain_vs_BM": {
+   "student": 0.0416,
+   "empirical-F": 0.018,
+   "ewma+gauss": 0.0345,
+   "ewma+student": 0.0902,
+   "ewma+empirical-F": 0.061
+  },
+  "ours_vs_BM": {
+   "median": 0.018,
+   "p": 0.048,
+   "series_won": "75%"
+  },
+  "ours_vs_riskmetrics": {
+   "median": 0.017,
+   "p": 0.0028,
+   "series_won": "86%"
+  },
+  "ours_vs_strong_standard_ewma_student": {
+   "median": -0.0001,
+   "p": 0.203,
+   "series_won": "44%"
+  },
+  "strong_standard_vs_BM": {
+   "median": 0.09,
+   "p": 7.4e-09,
+   "series_won": "89%"
+  },
+  "catastrophic_failures_below_minus_1_nat": {
+   "empirical-F": "3/36 (worst -115.3)",
+   "ewma+empirical-F": "2/36 (worst -158.3)",
+   "student": "0/36",
+   "ewma+student": "0/36"
+  }
+ },
+ "bm_control": {
+  "value": "Gaussian = Brownian motion, the very thing the registry claims to have replaced"
+ },
+ "verdict": "ONLY-BEATS-BM",
+ "status": "boundary-proven",
+ "n": 36,
+ "notes": "Direct answer to 'did we actually improve the density law, or only reject BM?'. The registry records boundary-BM/F-family/F-GH all compare against BM itself — a strawman, since the whole industry already knows BM is wrong, which is why GARCH/EWMA/Student-t exist. Tested out-of-sample log-likelihood against what ACTUALLY replaced BM in practice. (1) Our measured density does beat plain Gaussian: median +0.018 nats, p=0.048, 75% of series — so the BM rejection is confirmed, but that only re-confirms common knowledge. (2) Our measured shape on top of conditional variance beats RiskMetrics (+0.017, p=0.003, 86%). (3) BUT against the strong modern standard (EWMA + Student-t) it is a dead heat: median -0.0001, p=0.203, winning on only 44% of series. NO IMPROVEMENT. (4) Decisive diagnostic: the strong standard beats BM by +0.090 while our unconditional measured density beats it by only +0.018 — i.e. FIVE TIMES more of the gain comes from modelling CONDITIONAL VARIANCE than from getting the SHAPE right. We spent the effort on the smaller term. (5) NEW AND SERIOUS: the empirical/KDE density has a CATASTROPHIC TAIL FAILURE MODE — it has no support beyond the observed range, so one unprecedented observation drives the log-score to -115 (and -158 for the conditional variant) on 2-3 of 36 series. Parametric Student-t never fails this way (0/36) because it extrapolates. This is ironic and important: the approach sold as 'describes tails properly' fails catastrophically exactly in the tail, whenever a value lands outside the calibration sample.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

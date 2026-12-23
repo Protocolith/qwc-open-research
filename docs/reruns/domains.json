@@ -1,0 +1,128 @@
+{
+ "note": "descriptive, post hoc, not preregistered",
+ "gate_b_by_target_domain": {
+  "Medical": {
+   "pairs": 41,
+   "qwc_usable": 11,
+   "range_check_usable": 6,
+   "cusum_usable": 2,
+   "bocpd_usable": 0
+  },
+  "Sensor": {
+   "pairs": 38,
+   "qwc_usable": 14,
+   "range_check_usable": 8,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  },
+  "Web service": {
+   "pairs": 31,
+   "qwc_usable": 13,
+   "range_check_usable": 5,
+   "cusum_usable": 1,
+   "bocpd_usable": 0
+  },
+  "Facility": {
+   "pairs": 28,
+   "qwc_usable": 8,
+   "range_check_usable": 5,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  },
+  "Mixed": {
+   "pairs": 28,
+   "qwc_usable": 11,
+   "range_check_usable": 8,
+   "cusum_usable": 6,
+   "bocpd_usable": 0
+  },
+  "Synthetic": {
+   "pairs": 26,
+   "qwc_usable": 4,
+   "range_check_usable": 7,
+   "cusum_usable": 0,
+   "bocpd_usable": 1
+  },
+  "Human activity": {
+   "pairs": 20,
+   "qwc_usable": 9,
+   "range_check_usable": 3,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  },
+  "Environment": {
+   "pairs": 13,
+   "qwc_usable": 4,
+   "range_check_usable": 2,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  },
+  "Finance": {
+   "pairs": 12,
+   "qwc_usable": 6,
+   "range_check_usable": 3,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  }
+ },
+ "gate_b_finance_split": {
+  "No finance": {
+   "pairs": 225,
+   "qwc_usable": 74,
+   "range_check_usable": 44,
+   "cusum_usable": 9,
+   "bocpd_usable": 1
+  },
+  "Finance involved": {
+   "pairs": 12,
+   "qwc_usable": 6,
+   "range_check_usable": 3,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  }
+ },
+ "gate_e_by_domain": {
+  "Medical": {
+   "pairs": 31,
+   "qwc_usable": 16,
+   "range_check_usable": 9,
+   "cusum_usable": 7,
+   "bocpd_usable": 0
+  },
+  "Facility": {
+   "pairs": 24,
+   "qwc_usable": 10,
+   "range_check_usable": 6,
+   "cusum_usable": 0,
+   "bocpd_usable": 8
+  },
+  "Sensor": {
+   "pairs": 24,
+   "qwc_usable": 7,
+   "range_check_usable": 3,
+   "cusum_usable": 0,
+   "bocpd_usable": 6
+  },
+  "Web service": {
+   "pairs": 22,
+   "qwc_usable": 12,
+   "range_check_usable": 3,
+   "cusum_usable": 1,
+   "bocpd_usable": 0
+  },
+  "Synthetic": {
+   "pairs": 13,
+   "qwc_usable": 13,
+   "range_check_usable": 13,
+   "cusum_usable": 0,
+   "bocpd_usable": 12
+  },
+  "Human activity": {
+   "pairs": 12,
+   "qwc_usable": 3,
+   "range_check_usable": 5,
+   "cusum_usable": 0,
+   "bocpd_usable": 0
+  }
+ }
+}

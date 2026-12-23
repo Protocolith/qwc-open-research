@@ -1,0 +1,37 @@
+{
+ "variance": {
+  "z-score (Gaussian)": 0.7493996296296298,
+  "variance-change (classic)": 0.7095626851851852,
+  "QWC proxy (2026-07-31)": 0.6318061111111111,
+  "QWC L-SHIFT only": 0.6312660185185186,
+  "QWC FULL ENGINE": 0.6057733333333334
+ },
+ "mean": {
+  "z-score (Gaussian)": 0.9619979629629629,
+  "variance-change (classic)": 0.7149439814814815,
+  "QWC proxy (2026-07-31)": 0.5675666666666668,
+  "QWC L-SHIFT only": 0.8066035185185184,
+  "QWC FULL ENGINE": 0.7545398148148148
+ },
+ "tail_const_var": {
+  "z-score (Gaussian)": 0.3935443518518519,
+  "variance-change (classic)": 0.4938868518518518,
+  "QWC proxy (2026-07-31)": 0.6485437962962963,
+  "QWC L-SHIFT only": 0.6538912037037038,
+  "QWC FULL ENGINE": 0.6310818518518517
+ },
+ "_meta": {
+  "trials": 12,
+  "domains": [
+   "SPX_1d",
+   "NIKKEI_1d",
+   "GOLD_1d",
+   "WTI_1d",
+   "FTSE_1d"
+  ],
+  "wr": 60,
+  "wb": 180,
+  "seconds": 99.3,
+  "note": "full engine = proven law functionals (L-EVT/dark-fraction/L-SHIFT) on variance-normalised windows; equal weights after standardisation; no tuned parameters"
+ }
+}

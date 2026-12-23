@@ -1,0 +1,8 @@
+{
+ "stability": "structural across thirds",
+ "mixture_w_clayton": 0.5703617480766991,
+ "t_nu": 1.4348086370477169,
+ "clayton_theta": 0.28516712951219436,
+ "lambda_lower": 0.21505376344086022,
+ "lambda_upper": 0.16487455197132617
+}

@@ -1,0 +1,348 @@
+{
+ "law": "L-INFO",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "shuffle_debiased_mutual_information_lag1_bits",
+  "financial": {
+   "predictable_bits": 0.0297,
+   "directional_bits": 0.0014,
+   "magnitude_bits": 0.0317
+  },
+  "nonfinancial": {
+   "predictable_bits": 0.0638,
+   "directional_bits": 0.0263,
+   "magnitude_bits": 0.0265
+  },
+  "series_financial": 10,
+  "series_nonfinancial": 30,
+  "per_series": {
+   "BTCUSDT_1h": {
+    "entropy_rate": 0.524,
+    "H": 0.489,
+    "predictable_bits": 0.0408,
+    "directional_bits": 0.0019,
+    "magnitude_bits": 0.0431
+   },
+   "ETHUSDT_1h": {
+    "entropy_rate": 0.534,
+    "H": 0.505,
+    "predictable_bits": 0.0338,
+    "directional_bits": 0.0022,
+    "magnitude_bits": 0.0315
+   },
+   "SOLUSDT_1h": {
+    "entropy_rate": 0.518,
+    "H": 0.489,
+    "predictable_bits": 0.032,
+    "directional_bits": 0.0014,
+    "magnitude_bits": 0.0329
+   },
+   "BNBUSDT_1h": {
+    "entropy_rate": 0.509,
+    "H": 0.488,
+    "predictable_bits": 0.0445,
+    "directional_bits": 0.0011,
+    "magnitude_bits": 0.0442
+   },
+   "ADAUSDT_1h": {
+    "entropy_rate": 0.513,
+    "H": 0.495,
+    "predictable_bits": 0.0355,
+    "directional_bits": 0.002,
+    "magnitude_bits": 0.0381
+   },
+   "AVAXUSDT_1h": {
+    "entropy_rate": 0.514,
+    "H": 0.493,
+    "predictable_bits": 0.0273,
+    "directional_bits": 0.0019,
+    "magnitude_bits": 0.0319
+   },
+   "DAX_1d": {
+    "entropy_rate": 0.485,
+    "H": 0.488,
+    "predictable_bits": 0.0198,
+    "directional_bits": 0.0002,
+    "magnitude_bits": 0.0181
+   },
+   "FTSE_1d": {
+    "entropy_rate": 0.466,
+    "H": 0.47,
+    "predictable_bits": 0.0204,
+    "directional_bits": 0.0005,
+    "magnitude_bits": 0.0249
+   },
+   "NIKKEI_1988plus_1d": {
+    "entropy_rate": 0.493,
+    "H": 0.485,
+    "predictable_bits": 0.0148,
+    "directional_bits": 0.0003,
+    "magnitude_bits": 0.0145
+   },
+   "SPX_1d": {
+    "entropy_rate": 0.488,
+    "H": 0.481,
+    "predictable_bits": 0.0251,
+    "directional_bits": 0.0013,
+    "magnitude_bits": 0.0229
+   },
+   "nonfin_berlin_cloud_cover_mean": {
+    "entropy_rate": 0.06,
+    "H": 0.056,
+    "predictable_bits": 0.0719,
+    "directional_bits": 0.0343,
+    "magnitude_bits": 0.0121
+   },
+   "nonfin_berlin_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.217,
+    "H": 0.204,
+    "predictable_bits": 0.1431,
+    "directional_bits": 0.0213,
+    "magnitude_bits": 0.115
+   },
+   "nonfin_berlin_precipitation_sum": {
+    "entropy_rate": 0.033,
+    "H": 0.02,
+    "predictable_bits": 0.6005,
+    "directional_bits": 0.1905,
+    "magnitude_bits": 0.3203
+   },
+   "nonfin_berlin_relative_humidity_2m_mean": {
+    "entropy_rate": 0.034,
+    "H": 0.136,
+    "predictable_bits": 0.0288,
+    "directional_bits": 0.0149,
+    "magnitude_bits": 0.0126
+   },
+   "nonfin_berlin_shortwave_radiation_sum": {
+    "entropy_rate": 0.168,
+    "H": 0.169,
+    "predictable_bits": 0.1404,
+    "directional_bits": 0.0481,
+    "magnitude_bits": 0.0593
+   },
+   "nonfin_berlin_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.55,
+    "H": 0.332,
+    "predictable_bits": 0.3017,
+    "directional_bits": 0.0492,
+    "magnitude_bits": 0.1793
+   },
+   "nonfin_berlin_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.552,
+    "H": 0.402,
+    "predictable_bits": 0.0618,
+    "directional_bits": 0.034,
+    "magnitude_bits": 0.0246
+   },
+   "nonfin_berlin_surface_pressure_mean": {
+    "entropy_rate": 0.17,
+    "H": 0.14,
+    "predictable_bits": 0.0375,
+    "directional_bits": 0.016,
+    "magnitude_bits": 0.0156
+   },
+   "nonfin_berlin_temperature_2m_mean": {
+    "entropy_rate": 0.307,
+    "H": 0.311,
+    "predictable_bits": 0.025,
+    "directional_bits": 0.013,
+    "magnitude_bits": 0.008
+   },
+   "nonfin_berlin_wind_speed_10m_max": {
+    "entropy_rate": 0.073,
+    "H": 0.06,
+    "predictable_bits": 0.0306,
+    "directional_bits": 0.0244,
+    "magnitude_bits": -0.0013
+   },
+   "nonfin_chicago_cloud_cover_mean": {
+    "entropy_rate": 0.037,
+    "H": 0.035,
+    "predictable_bits": 0.084,
+    "directional_bits": 0.0338,
+    "magnitude_bits": 0.0107
+   },
+   "nonfin_chicago_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.169,
+    "H": 0.169,
+    "predictable_bits": 0.1179,
+    "directional_bits": 0.0243,
+    "magnitude_bits": 0.0842
+   },
+   "nonfin_chicago_precipitation_sum": {
+    "entropy_rate": -0.004,
+    "H": 0.012,
+    "predictable_bits": 0.6779,
+    "directional_bits": 0.2375,
+    "magnitude_bits": 0.2779
+   },
+   "nonfin_chicago_relative_humidity_2m_mean": {
+    "entropy_rate": 0.027,
+    "H": 0.072,
+    "predictable_bits": 0.01,
+    "directional_bits": 0.0066,
+    "magnitude_bits": -0.0001
+   },
+   "nonfin_chicago_shortwave_radiation_sum": {
+    "entropy_rate": 0.103,
+    "H": 0.114,
+    "predictable_bits": 0.1611,
+    "directional_bits": 0.0743,
+    "magnitude_bits": 0.0421
+   },
+   "nonfin_chicago_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.516,
+    "H": 0.217,
+    "predictable_bits": 0.3619,
+    "directional_bits": 0.0303,
+    "magnitude_bits": 0.2626
+   },
+   "nonfin_chicago_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.466,
+    "H": 0.397,
+    "predictable_bits": 0.0873,
+    "directional_bits": 0.02,
+    "magnitude_bits": 0.069
+   },
+   "nonfin_chicago_surface_pressure_mean": {
+    "entropy_rate": 0.083,
+    "H": 0.064,
+    "predictable_bits": 0.0311,
+    "directional_bits": 0.006,
+    "magnitude_bits": 0.0284
+   },
+   "nonfin_chicago_temperature_2m_mean": {
+    "entropy_rate": 0.266,
+    "H": 0.277,
+    "predictable_bits": 0.0356,
+    "directional_bits": 0.0078,
+    "magnitude_bits": 0.0172
+   },
+   "nonfin_chicago_wind_speed_10m_max": {
+    "entropy_rate": 0.044,
+    "H": 0.037,
+    "predictable_bits": 0.0547,
+    "directional_bits": 0.0344,
+    "magnitude_bits": 0.0102
+   },
+   "nonfin_sydney_cloud_cover_mean": {
+    "entropy_rate": 0.061,
+    "H": 0.054,
+    "predictable_bits": 0.0486,
+    "directional_bits": 0.0283,
+    "magnitude_bits": 0.0038
+   },
+   "nonfin_sydney_et0_fao_evapotranspiration": {
+    "entropy_rate": 0.119,
+    "H": 0.114,
+    "predictable_bits": 0.062,
+    "directional_bits": 0.0151,
+    "magnitude_bits": 0.0358
+   },
+   "nonfin_sydney_precipitation_sum": {
+    "entropy_rate": 0.151,
+    "H": 0.036,
+    "predictable_bits": 0.5157,
+    "directional_bits": 0.1659,
+    "magnitude_bits": 0.349
+   },
+   "nonfin_sydney_relative_humidity_2m_mean": {
+    "entropy_rate": 0.022,
+    "H": 0.08,
+    "predictable_bits": 0.0282,
+    "directional_bits": 0.0113,
+    "magnitude_bits": 0.0108
+   },
+   "nonfin_sydney_shortwave_radiation_sum": {
+    "entropy_rate": 0.126,
+    "H": 0.115,
+    "predictable_bits": 0.1148,
+    "directional_bits": 0.0261,
+    "magnitude_bits": 0.0474
+   },
+   "nonfin_sydney_soil_moisture_0_to_7cm_mean": {
+    "entropy_rate": 0.73,
+    "H": 0.265,
+    "predictable_bits": 0.273,
+    "directional_bits": 0.0525,
+    "magnitude_bits": 0.1839
+   },
+   "nonfin_sydney_soil_temperature_0_to_7cm_mean": {
+    "entropy_rate": 0.434,
+    "H": 0.267,
+    "predictable_bits": 0.0302,
+    "directional_bits": 0.008,
+    "magnitude_bits": 0.0153
+   },
+   "nonfin_sydney_surface_pressure_mean": {
+    "entropy_rate": 0.135,
+    "H": 0.117,
+    "predictable_bits": 0.0656,
+    "directional_bits": 0.0431,
+    "magnitude_bits": 0.0071
+   },
+   "nonfin_sydney_temperature_2m_mean": {
+    "entropy_rate": 0.246,
+    "H": 0.198,
+    "predictable_bits": 0.0614,
+    "directional_bits": 0.0178,
+    "magnitude_bits": 0.0302
+   },
+   "nonfin_sydney_wind_speed_10m_max": {
+    "entropy_rate": 0.047,
+    "H": 0.034,
+    "predictable_bits": 0.0577,
+    "directional_bits": 0.0265,
+    "magnitude_bits": 0.0104
+   }
+  }
+ },
+ "bm_control": {
+  "bm": {
+   "predictable_bits": -0.0003,
+   "directional_bits": -0.0002,
+   "magnitude_bits": -0.0002
+  },
+  "fgn_H0.3": {
+   "predictable_bits": 0.0383,
+   "directional_bits": 0.0255,
+   "magnitude_bits": 0.0039
+  },
+  "fgn_H0.7": {
+   "predictable_bits": 0.0759,
+   "directional_bits": 0.0477,
+   "magnitude_bits": 0.0053
+  },
+  "t3": {
+   "predictable_bits": -0.0,
+   "directional_bits": -0.0003,
+   "magnitude_bits": 0.0003
+  },
+  "garch": {
+   "predictable_bits": 0.0366,
+   "directional_bits": -0.0,
+   "magnitude_bits": 0.0452
+  },
+  "ar1_0.3": {
+   "predictable_bits": 0.0632,
+   "directional_bits": 0.0414,
+   "magnitude_bits": 0.0033
+  }
+ },
+ "verdict": "CORRECTED",
+ "status": "proven-with-correction",
+ "n": 40,
+ "notes": "First HIST record. The estimator is calibrated (AR(1) rho=0.3: analytic -0.5*log2(1-rho^2) = 0.068 bits, measured 0.0632; BM -0.0003). CORRECTION of the claim '>0 => structured, a predictability ceiling for forecasters': a GARCH(1,1) martingale, direction unpredictable by construction, carries 0.0366 bits — the same order as crypto 1h. Split by what is predicted: directional bits (sign of next increment) GARCH -0.0, AR(0.3) 0.0414; magnitude bits GARCH 0.0452. Financial median: total 0.0297, directional 0.0014, magnitude 0.0317. The ceiling for a DIRECTIONAL forecaster is the directional figure, not the total.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

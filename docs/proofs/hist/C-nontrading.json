@@ -1,0 +1,54 @@
+{
+ "law": "C-nontrading",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "C_on_coherent_physical_system",
+  "system": "air pollutants (shared source)",
+  "clock": 0.46,
+  "cojumps": "11.4x",
+  "lambda_tail": 0.2,
+  "asymmetry": -0.01
+ },
+ "bm_control": {
+  "value": "cross-family lambda~0.05"
+ },
+ "verdict": "PASS",
+ "status": "proven; original-panel-lost",
+ "n": 52584,
+ "notes": "A1: C-coupling (clock/co-jumps/tail-dep 0.20) HOLDS for a coherent non-trading system (air pollutants, shared driver); but asymmetry ~0 (symmetric). C-coupling is universal given a SHARED DRIVER; downside-asymmetry is MARKET-specific (fear/deleveraging). Cross-family (unrelated vars) ~0.05.",
+ "provenance": "PROVENANCE 2026-08-09. The original panel (12 hourly crypto series from the collector) was lost together with a temporary session directory, so the numbers recorded here CANNOT BE RECHECKED. The scripts were moved to a panel kept in the repository (data/research/cpanel) and run again. The regenerated values on the market panel are clearly LOWER than the originals (clock coupling 0.615 against 0.738; co-jumps 28.6x against 42.5x; lambda 0.215 against 0.471); this is expected, because crypto assets are more strongly coupled than a diversified basket of indices and commodities. The direction of all effects is preserved, the magnitudes are not. The original numbers must NOT be cited as reproduced.",
+ "regenerated_2026_08_09": {
+  "panel": "6 indices/commodities, 5580 common dates (in-repo cpanel)",
+  "clock_synchrony": 0.615,
+  "cojump_ratio": 28.6,
+  "lambda_lower": 0.215,
+  "lambda_upper": 0.165,
+  "downside_excess": 0.05,
+  "bm_control": {
+   "lin": 0.0004,
+   "clock": 0.0444,
+   "cojump": 0.0,
+   "taildep": 0.0538
+  }
+ },
+ "reproducibility": {
+  "state": "original-panel-lost",
+  "note": "original panel of 32 crypto assets lost (session scratch storage); see regenerated_2026_08_09 and C-reproducibility.json",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ },
+ "correction": "Recheck 2026-09: no true non-trading panel exists; on a relaxed proxy declared in advance (weakly correlated pairs of the crypto panel) the asymmetry is not weaker than on the full panel (ratio 1.00 where < 1 is required): FAIL. The other 11 C-* records were confirmed in direction in the same recheck.",
+ "recheck_2026_09": {
+  "experiment": "g2_c_records",
+  "metric": "c_nontrading.asymmetry_ratio_low_vs_full",
+  "value": 1.0,
+  "threshold": "< 1",
+  "verdict": "FAIL",
+  "source": "Private research log, stage 3-5 results, September 2026 (preregistration frozen before the run; approved by the author on 2026-09-28)"
+ }
+}

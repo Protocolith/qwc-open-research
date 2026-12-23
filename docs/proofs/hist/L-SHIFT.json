@@ -1,0 +1,32 @@
+{
+ "law": "L-SHIFT",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "drift_z_spike_sigma",
+  "value_low": 3.7,
+  "value_high": 6.5,
+  "regime_match": [
+   0.77,
+   0.98
+  ]
+ },
+ "bm_control": {
+  "value": null
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 19999,
+ "notes": "regime-change detector; spikes 3.7-6.5 sigma align with regime shifts; universal across 13 families.",
+ "qualification_2026_08_09": "Checked against the ACTUAL standard (W1.3): it loses to CUSUM on a mean shift and a variance jump, but on silent tail thickening it SIGNIFICANTLY beats BOCPD (+0.159, p=5.6e-09). The niche is confirmed against the standard and not only against a z-score.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

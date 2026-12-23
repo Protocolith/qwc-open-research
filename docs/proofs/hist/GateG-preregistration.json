@@ -1,0 +1,23 @@
+{
+ "seed": 20260824,
+ "hypothesis": "The measured F predicts realised outcomes better than the Gaussian.",
+ "primary_metric": "Brier score on the binary outcome S_T > K",
+ "mechanism_control": "hist-sim — if it matches QWC, the contribution is not the measure",
+ "market_column_is_reference_only": true,
+ "clustering": "bootstrap clustered by expiry date; effective n = number of expiries",
+ "prior": {
+  "vs_gaussian": "expected WIN, strongest in the tails",
+  "vs_hist_sim": "expected PARITY — this is the honest control",
+  "vs_market": "not claimed either way; calm 7-week window cannot see the tail"
+ },
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

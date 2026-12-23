@@ -1,0 +1,28 @@
+{
+ "law": "IOM-SM",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "invariant_prediction_auc",
+  "direction_auc": 0.499,
+  "magnitude_auc": 0.496,
+  "corr_future_absr": 0.009
+ },
+ "bm_control": {
+  "value": 0.498
+ },
+ "verdict": "BOUNDARY",
+ "status": "boundary-proven-both",
+ "n": 78462,
+ "notes": "invariant predicts NEITHER direction (AUC 0.499) NOR magnitude (AUC 0.496, corr 0.009): true boundary in both senses (tested). Complete honest limit, not improvable.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

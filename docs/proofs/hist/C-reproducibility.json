@@ -1,0 +1,44 @@
+{
+ "law": "C-reproducibility",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "c_pillar_scripts_input_panel_missing",
+  "scripts_affected": 10,
+  "records_affected": 11,
+  "missing_path": "session scratchpad <local path>"
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "CLOSED",
+ "status": "closed-with-caveat",
+ "n": 11,
+ "notes": "All 10 C-pillar scripts read their input panel from a session scratchpad directory that no longer exists, so the 11 C-* proof records CANNOT currently be re-run. The numbers are not shown to be wrong — they are unverifiable, which by this project's own standard (33/33 reproducible) is a defect. Any external claim resting on the C pillar must wait until the panel is rebuilt inside the repository and the records regenerated.",
+ "resolution": "Closed 2026-08-09. The panel was rebuilt from repository data (data/research/cpanel: 6 series, 5580 common dates, manifest alongside); all 9 scripts of pillar C point to it and run again; a numpy-int serialisation error in c_close_fdr was fixed on the way. Reproducibility is RESTORED for the future. WHAT CANNOT BE DONE: recover the original numbers, because those data are lost. The regenerated values are clearly lower (see the field regenerated in the C-* records), so the originals must not be cited as reproduced.",
+ "regenerated_2026_08_09": {
+  "panel": "6 indices/commodities, 5580 common dates (in-repo cpanel)",
+  "clock_synchrony": 0.615,
+  "cojump_ratio": 28.6,
+  "lambda_lower": 0.215,
+  "lambda_upper": 0.165,
+  "downside_excess": 0.05,
+  "bm_control": {
+   "lin": 0.0004,
+   "clock": 0.0444,
+   "cojump": 0.0,
+   "taildep": 0.0538
+  }
+ },
+ "records_annotated": 11,
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

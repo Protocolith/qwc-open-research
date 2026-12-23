@@ -1,0 +1,29 @@
+{
+ "law": "boundary-BM",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "bm_assumptions_rejected",
+  "gaussian": "rejected",
+  "thin_tails": "rejected(alpha~2.5)",
+  "const_sigma": "rejected(clustering)"
+ },
+ "bm_control": {
+  "value": "IS Brownian motion"
+ },
+ "verdict": "BOUNDARY",
+ "status": "refuted-complete",
+ "n": 78462,
+ "notes": "Gaussian increments / thin tails / constant-sigma REFUTED numerically. This is a complete result (rejected null), not an unfinished law. What QWC beats.",
+ "qualification_2026_08_09": "QUALIFIED 2026-08-09 by H10-density-vs-replacements: rejecting BM is correct but is NOT an achievement — the industry replaced BM decades ago. Out of sample our measured density is at PARITY with EWMA+Student-t (median -0.0001, p=0.20), and five times more of the gain over BM comes from conditional variance than from shape.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

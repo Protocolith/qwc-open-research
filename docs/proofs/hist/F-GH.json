@@ -1,0 +1,31 @@
+{
+ "law": "F-GH",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "gh_parametric_ml_fit",
+  "p_lambda_median": -1.19,
+  "beta_bar_median": -0.005,
+  "skew_LRT_significant": "0/32",
+  "tail_asym_1pct": 1.02,
+  "subfamily": "Generalized-Hyperbolic Student-t branch (p<0)"
+ },
+ "bm_control": {
+  "value": "GH p>>0 (Gaussian limit), beta_bar~0, no significant skew"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 640000,
+ "notes": "A2-final parametric capstone. A single 4-param skewed Generalized-Hyperbolic (scipy genhyperbolic) MLE reproduces the measured marginal F: median p(lambda)=-1.19 => the GH STUDENT-t BRANCH (consistent with marginal t(2.3) and clock-law-family NIG). HONEST result: the one-asset MARGINAL skew is NOT significant (LRT>3.84 in 0/32 assets, median beta_bar -0.005, 1% left/right tail ratio 1.02~1). => marginal F is ~SYMMETRIC Student-t; the downside asymmetry (C-asymmetry lambda_lower>lambda_upper, L-CLOSE basket left tail heavier) is a DEPENDENCE (C) property, NOT a marginal skew. Framework internally consistent: F symmetric, C asymmetric-downside. BM control lands at Gaussian limit (p>>0). Shape now pinned in one estimator. See a2_gh_ml_fit.py.",
+ "qualification_2026_08_09": "QUALIFIED 2026-08-09: see H10-density-vs-replacements — parity with standard practice out of sample.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

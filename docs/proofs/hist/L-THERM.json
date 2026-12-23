@@ -1,0 +1,30 @@
+{
+ "law": "L-THERM",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "anomalous_multifractal_thermodynamics",
+  "zeta1": 0.51,
+  "zeta2": 0.97,
+  "zeta4": 1.58,
+  "concave": true,
+  "einstein_2nd_order": "holds (zeta2~1)"
+ },
+ "bm_control": {
+  "value": "zeta(q)=q/2 exactly linear (monofractal, ordinary diffusion)"
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 96000,
+ "notes": "A2-final strict: partition-function scaling M(q,h)=E|R_h|^q ~ h^{zeta(q)}. HONEST form: zeta(2)=0.97~1 => variance LINEAR in time, Einstein relation / FDT intact at 2nd order (2nd law not violated). BUT zeta(q) is CONCAVE: zeta(4)=1.58 < 2*zeta(2)=1.94 => higher-moment thermodynamics ANOMALOUS/multifractal (intermittency, vol-clustering). BM is exactly zeta(q)=q/2 linear (monofractal ordinary diffusion). Not overclaimed: FDT holds at q=2, anomalous only above. See a2_lschr_strict.py.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

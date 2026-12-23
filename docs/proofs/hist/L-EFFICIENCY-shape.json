@@ -1,0 +1,32 @@
+{
+ "law": "L-EFFICIENCY-shape",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "interval_score_after_squeezing_to_equal_coverage",
+  "median_delta_vs_best_pct": 32.13,
+  "per_series_delta_pct": {
+   "BTCUSDT_1h_calib": 60.66,
+   "DAX_1d": 30.33,
+   "FTSE_1d": 32.13
+  }
+ },
+ "bm_control": {
+  "value": "n/a"
+ },
+ "verdict": "CORRECTED-VOID",
+ "status": "superseded",
+ "n": 3,
+ "notes": "Diagnostic: is the corridor merely too wide, or placed wrong? Squeezing the corridor about its midpoint to reach the 0.75 target still leaves it 30-61% worse than EWMA. So the deficit is NOT only scale — the corridor is genuinely less efficient. Rescaling cannot fix it. Note the squeeze factor is a tuned parameter, so this is diagnosis only, never a proposed product.",
+ "correction": "SUPERSEDED 2026-08-09. The 'SHAPE-WRONG' diagnosis rested on the same horizon mismatch: squeezing a 3-bar corridor to hit a 1-bar target is meaningless. At matched horizon there is no width deficit to diagnose. Verdict void.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

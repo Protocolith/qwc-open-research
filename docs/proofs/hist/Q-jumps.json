@@ -1,0 +1,41 @@
+{
+ "law": "Q-jumps",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "bipower_jump_decomposition",
+  "jump_var_fraction": 0.086,
+  "jump_intensity": 0.0057,
+  "df_raw": 2.3,
+  "df_continuous_biztime": 5.7,
+  "method": "Barndorff-Nielsen-Shephard bipower"
+ },
+ "bm_control": {
+  "value": "jump_frac 0.2% (~0), df_cont 68"
+ },
+ "verdict": "PASS",
+ "status": "proven-with-correction",
+ "n": 78462,
+ "notes": "A2: Q = BM in business time (91% continuous diffusion) + jumps (9% variance, bipower BNS; intensity 0.57% of bars). Continuous part in business time df 2.3->5.7 (jumps+clock explain most of the tail; residual df~4.5 is GENUINE (fat Student-t innovation): even a principled GARCH(1,1) clock + de-jump does NOT reach Gaussian (df raw 2.3 -> 4.4; BM -> inf). So Q = sigma_t*z_t + jumps with z_t~Student-t(df~4.5), NOT Gaussian-in-business-time (that is an approximation). Corrected earlier estimator-error attribution.",
+ "correction": "CORRECTED 2026-09-17 (see Q-innovation correction and the RnD Lab method audit). The jump decomposition (8.6% variance, 0.57% of bars) is untouched. VOIDED is only the inference that the residual business-time df ~4.5 is a GENUINE fat innovation because a GARCH(1,1) clock + de-jump does not reach Gaussian: on synthetic stochastic-volatility data with a Gaussian innovation, GARCH(1,1)-t returns df 11.1 and the EWMA+trim procedure 8.27 — an estimated clock never reaches Gaussian either. Residual df is not diagnostic of the innovation shape.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r9_jumps",
+  "metric": "median jump share; Brownian surrogate 0.000",
+  "value": 0.0879,
+  "criterion": "lower bound of the CI of the difference > 0",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

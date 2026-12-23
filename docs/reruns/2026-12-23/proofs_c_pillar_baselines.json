@@ -1,0 +1,244 @@
+{
+ "law": "C-vs-baselines",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "verdict": "NOT-SIGNIFICANT",
+ "assets": [
+  "SPX_1d",
+  "NIKKEI_1d",
+  "FTSE_1d",
+  "DAX_1d",
+  "WTI_1d",
+  "GOLD_1d"
+ ],
+ "window": 750,
+ "n_dates": 5549,
+ "levels": {
+  "0.95": {
+   "hist": {
+    "breach_rate": 0.0594,
+    "expected": 0.050000000000000044,
+    "dev_pp": 0.94,
+    "es_abs_err_pct": 1.0537,
+    "n": 960
+   },
+   "gauss": {
+    "breach_rate": 0.0458,
+    "expected": 0.050000000000000044,
+    "dev_pp": -0.42,
+    "es_abs_err_pct": 0.7981,
+    "n": 960
+   },
+   "tcop": {
+    "breach_rate": 0.0552,
+    "expected": 0.050000000000000044,
+    "dev_pp": 0.52,
+    "es_abs_err_pct": 0.8117,
+    "n": 960
+   },
+   "caware": {
+    "breach_rate": 0.0563,
+    "expected": 0.050000000000000044,
+    "dev_pp": 0.62,
+    "es_abs_err_pct": 0.83,
+    "n": 960
+   },
+   "_best": "gauss",
+   "_caware_minus_hist_pp": -0.32,
+   "_significance": {
+    "hist": {
+     "breaches": 57,
+     "kupiec_p": 0.1949,
+     "ci95_breaches": [
+      43,
+      72
+     ]
+    },
+    "gauss": {
+     "breaches": 44,
+     "kupiec_p": 0.5482,
+     "ci95_breaches": [
+      32,
+      57
+     ]
+    },
+    "tcop": {
+     "breaches": 53,
+     "kupiec_p": 0.4661,
+     "ci95_breaches": [
+      40,
+      67
+     ]
+    },
+    "caware": {
+     "breaches": 54,
+     "kupiec_p": 0.3833,
+     "ci95_breaches": [
+      40,
+      68
+     ]
+    },
+    "_mcnemar": {
+     "caware_only_breaches": 1,
+     "hist_only_breaches": 4,
+     "p": 0.375
+    }
+   }
+  },
+  "0.99": {
+   "hist": {
+    "breach_rate": 0.0146,
+    "expected": 0.010000000000000009,
+    "dev_pp": 0.46,
+    "es_abs_err_pct": 2.2258,
+    "n": 960
+   },
+   "gauss": {
+    "breach_rate": 0.0219,
+    "expected": 0.010000000000000009,
+    "dev_pp": 1.19,
+    "es_abs_err_pct": 1.003,
+    "n": 960
+   },
+   "tcop": {
+    "breach_rate": 0.0156,
+    "expected": 0.010000000000000009,
+    "dev_pp": 0.56,
+    "es_abs_err_pct": 1.0471,
+    "n": 960
+   },
+   "caware": {
+    "breach_rate": 0.0125,
+    "expected": 0.010000000000000009,
+    "dev_pp": 0.25,
+    "es_abs_err_pct": 0.9474,
+    "n": 960
+   },
+   "_best": "caware",
+   "_caware_minus_hist_pp": -0.21,
+   "_significance": {
+    "hist": {
+     "breaches": 14,
+     "kupiec_p": 0.1816,
+     "ci95_breaches": [
+      7,
+      22
+     ]
+    },
+    "gauss": {
+     "breaches": 21,
+     "kupiec_p": 0.0014,
+     "ci95_breaches": [
+      13,
+      30
+     ]
+    },
+    "tcop": {
+     "breaches": 15,
+     "kupiec_p": 0.1056,
+     "ci95_breaches": [
+      8,
+      23
+     ]
+    },
+    "caware": {
+     "breaches": 12,
+     "kupiec_p": 0.4537,
+     "ci95_breaches": [
+      6,
+      19
+     ]
+    },
+    "_mcnemar": {
+     "caware_only_breaches": 0,
+     "hist_only_breaches": 2,
+     "p": 0.5
+    }
+   }
+  }
+ },
+ "significance": {
+  "0.95": {
+   "hist": {
+    "breaches": 57,
+    "kupiec_p": 0.1949,
+    "ci95_breaches": [
+     43,
+     72
+    ]
+   },
+   "gauss": {
+    "breaches": 44,
+    "kupiec_p": 0.5482,
+    "ci95_breaches": [
+     32,
+     57
+    ]
+   },
+   "tcop": {
+    "breaches": 53,
+    "kupiec_p": 0.4661,
+    "ci95_breaches": [
+     40,
+     67
+    ]
+   },
+   "caware": {
+    "breaches": 54,
+    "kupiec_p": 0.3833,
+    "ci95_breaches": [
+     40,
+     68
+    ]
+   },
+   "_mcnemar": {
+    "caware_only_breaches": 1,
+    "hist_only_breaches": 4,
+    "p": 0.375
+   }
+  },
+  "0.99": {
+   "hist": {
+    "breaches": 14,
+    "kupiec_p": 0.1816,
+    "ci95_breaches": [
+     7,
+     22
+    ]
+   },
+   "gauss": {
+    "breaches": 21,
+    "kupiec_p": 0.0014,
+    "ci95_breaches": [
+     13,
+     30
+    ]
+   },
+   "tcop": {
+    "breaches": 15,
+    "kupiec_p": 0.1056,
+    "ci95_breaches": [
+     8,
+     23
+    ]
+   },
+   "caware": {
+    "breaches": 12,
+    "kupiec_p": 0.4537,
+    "ci95_breaches": [
+     6,
+     19
+    ]
+   },
+   "_mcnemar": {
+    "caware_only_breaches": 0,
+    "hist_only_breaches": 2,
+    "p": 0.5
+   }
+  }
+ },
+ "measured_tail_dependence_median": 0.237,
+ "notes": "The direction is in our favour (-0.21 pp at 99%), but the difference is NOT significant (McNemar p=0.5). With this amount of data it is a few breaches, so no advantage can be claimed. This needs more data, or higher-frequency data, or withdrawal of the claim.",
+ "reproducibility_note": "Prior C-pillar scripts read their panel from a session scratchpad that no longer exists; those 11 records are currently NOT reproducible. This panel is rebuilt from data/research inside the repository.",
+ "copyright": "Copyright 2026 Rostyslav Shcherbyna. Apache-2.0."
+}

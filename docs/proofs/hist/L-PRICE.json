@@ -1,0 +1,123 @@
+{
+ "law": "L-PRICE",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "tail_digital_probability_mae_out_of_sample",
+  "thresholds_atr": [
+   -2.0,
+   -1.0,
+   1.0,
+   2.0
+  ],
+  "horizons": [
+   1,
+   2,
+   3,
+   5,
+   8
+  ],
+  "series": 10,
+  "median_mae": {
+   "L-PRICE": 0.00851,
+   "gauss": 0.02617,
+   "student-t": 0.00891
+  },
+  "lprice_beats_student_t_series": 7,
+  "wilcoxon_p_vs_student_t": 0.2324,
+  "wilcoxon_p_vs_gauss": 0.0098,
+  "median_mae_ratio_vs_student_t": 0.984,
+  "median_mae_ratio_vs_gauss": 0.28,
+  "pit_ks_median": 0.0362,
+  "per_series": {
+   "BTCUSDT_1h": {
+    "L-PRICE": 0.00683,
+    "gauss": 0.03713,
+    "student-t": 0.00831,
+    "pit_ks_mean": 0.0292
+   },
+   "ETHUSDT_1h": {
+    "L-PRICE": 0.00688,
+    "gauss": 0.03838,
+    "student-t": 0.00742,
+    "pit_ks_mean": 0.035
+   },
+   "SOLUSDT_1h": {
+    "L-PRICE": 0.00746,
+    "gauss": 0.02562,
+    "student-t": 0.00749,
+    "pit_ks_mean": 0.0283
+   },
+   "BNBUSDT_1h": {
+    "L-PRICE": 0.00452,
+    "gauss": 0.02671,
+    "student-t": 0.00717,
+    "pit_ks_mean": 0.0288
+   },
+   "ADAUSDT_1h": {
+    "L-PRICE": 0.00725,
+    "gauss": 0.04652,
+    "student-t": 0.0074,
+    "pit_ks_mean": 0.0374
+   },
+   "AVAXUSDT_1h": {
+    "L-PRICE": 0.00956,
+    "gauss": 0.03568,
+    "student-t": 0.00952,
+    "pit_ks_mean": 0.0379
+   },
+   "DAX_1d": {
+    "L-PRICE": 0.0123,
+    "gauss": 0.0137,
+    "student-t": 0.01155,
+    "pit_ks_mean": 0.0338
+   },
+   "FTSE_1d": {
+    "L-PRICE": 0.01105,
+    "gauss": 0.01298,
+    "student-t": 0.0116,
+    "pit_ks_mean": 0.0396
+   },
+   "NIKKEI_1988plus_1d": {
+    "L-PRICE": 0.01876,
+    "gauss": 0.02295,
+    "student-t": 0.01825,
+    "pit_ks_mean": 0.053
+   },
+   "SPX_1d": {
+    "L-PRICE": 0.02794,
+    "gauss": 0.02549,
+    "student-t": 0.0283,
+    "pit_ks_mean": 0.0902
+   }
+  }
+ },
+ "bm_control": {
+  "bm": {
+   "L-PRICE": 0.00796,
+   "gauss": 0.00581,
+   "student-t": 0.00753,
+   "pit_ks_mean": 0.0224
+  },
+  "t3": {
+   "L-PRICE": 0.00707,
+   "gauss": 0.03906,
+   "student-t": 0.00716,
+   "pit_ks_mean": 0.0214
+  }
+ },
+ "verdict": "BEATS-GAUSS; PARITY-WITH-STUDENT-T",
+ "status": "proven-vs-gauss-only",
+ "n": 10,
+ "notes": "First HIST record. The 2026-07-27 battery compared L-PRICE only with a Gaussian of the same variance ('Black-Scholes'), a competitor that knows nothing about tails. Re-measured with an honest competitor that does: Student-t fitted by ML on the same training sample. Median tail MAE: L-PRICE 0.00851, Gauss 0.02617, Student-t 0.00891; L-PRICE beats Student-t on 7 of 10 series, Wilcoxon p = 0.232, median MAE ratio 0.98 — PARITY. Against Gauss: p = 0.0098, ratio 0.28. So the whole advantage over Black-Scholes is fat tails, which any fat-tailed fit captures; the non-parametric F adds nothing measurable on top. Against the real market smile the law loses once there are >= 5 quotes (Gate H). Martingale centering makes put-call parity exact by construction (L-ARB).",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "law": "F-family",
+ "mode": "HIST",
+ "asof": "2026-07-28",
+ "statistic": {
+  "name": "student_t_df_median",
+  "value": 2.33,
+  "range": [
+   1.64,
+   2.74
+  ]
+ },
+ "bm_control": {
+  "value": 1400000000000.0
+ },
+ "verdict": "PASS",
+ "status": "proven",
+ "n": 78462,
+ "notes": "F~Student-t df~2.3 across 32 crypto; AIC >> Gaussian; BM->Gaussian(df huge).",
+ "qualification_2026_08_09": "QUALIFIED 2026-08-09: the measured Student-t shape is real, but as a DENSITY MODEL it adds nothing over a fitted Student-t with conditional variance, and the empirical/KDE form has a catastrophic tail failure mode (up to -115 nats) that the parametric form does not. See H10-density-vs-replacements.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "the record does not name the data source or the script; n matches the panel of 32 crypto assets from the lost scratch storage read by scripts/research/vol/*; a rerun is impossible until the panel is rebuilt from the database",
+  "flagged": "2026-09-18",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ]
+ }
+}

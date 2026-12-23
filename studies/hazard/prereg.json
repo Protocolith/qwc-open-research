@@ -1,0 +1,123 @@
+{
+  "name": "qwc_hazard_lab",
+  "version": 1,
+  "hypothesis": "Signed-volume QWC features on volume bars improve the forecast of the number of volume bars until the next confirmed causal ZigZag extreme, beyond time-since-last-reversal, volatility, activity and calendar baselines.",
+  "data": {
+    "source": "data.binance.vision spot monthly klines 1h, USDT pairs",
+    "range": "2020-01 .. 2025-12 inclusive; 2026 is SEALED (never downloaded, never read)",
+    "universe_candidates_in_order": [
+      "BTC",
+      "ETH",
+      "BNB",
+      "XRP",
+      "EOS",
+      "LTC",
+      "BCH",
+      "TRX",
+      "ADA",
+      "ETC",
+      "LINK",
+      "XLM",
+      "NEO",
+      "ATOM",
+      "ONT",
+      "IOTA",
+      "QTUM",
+      "VET",
+      "DASH",
+      "ZEC",
+      "BAT",
+      "ZIL",
+      "ICX",
+      "ALGO",
+      "DOGE",
+      "XTZ",
+      "ONE",
+      "MATIC",
+      "ENJ",
+      "RVN",
+      "THETA",
+      "FTM",
+      "WAVES",
+      "HBAR",
+      "IOST",
+      "ZRX",
+      "BTT",
+      "CELR",
+      "ANKR",
+      "KAVA",
+      "OMG",
+      "NANO",
+      "HOT",
+      "XMR"
+    ],
+    "universe_rule": "candidates in this order (approximate liquidity rank at end 2019 from memory, NOT computed from data); keep a pair only if all 72 monthly files 2020-01..2025-12 exist; take the first 36 that qualify; need >= 30",
+    "survivorship": "universe requires the pair to be listed through 2025-12, so delisted pairs are excluded: survivorship bias, disclosed",
+    "columns_used": [
+      "open_time",
+      "open",
+      "high",
+      "low",
+      "close",
+      "quote_volume",
+      "taker_buy_quote"
+    ]
+  },
+  "volume_bars": {
+    "volume": "quote_volume (USDT)",
+    "threshold": "V = (1/8) * median over the previous 30 completed UTC days of daily quote volume; days strictly before the day of the first source bar of the current volume bar",
+    "closing": "source 1h bars are accumulated until accumulated quote_volume >= V; the bar closes at the end of that source bar (overshoot allowed)",
+    "warmup": "first 30 days of data produce no volume bars (first bars from 2020-01-31)"
+  },
+  "dv": {
+    "volume_dv": "(2*taker_buy_quote - quote_volume)/quote_volume summed over the source bars of the volume bar, in [-1,1]",
+    "candle_pom_dv_secondary": "2*pom-1 with pom from a withheld function on the volume-bar OHLC; reported separately as a secondary variant"
+  },
+  "event": {
+    "zigzag": "causal confirmed reversal with threshold 2*ATR14 (simple mean of true range over the last 14 volume bars, bars <= current)",
+    "confirmation": "down-leg tracking low L (including the current bar low): confirmed when close_k - L >= 2*ATR_k; mirrored for up-leg; initial direction undecided until the first confirmation",
+    "restart": "after confirmation at bar c the next leg tracks its extreme from bar c+1 on (bar c itself is excluded)",
+    "episode": "origin = confirmation bar c; T = e_next - c >= 1 (volume bars) where e_next is the extreme bar of the next confirmed pivot; horizon J=60, T>60 is right-censored at 60; episodes whose resolution is not observed before end of data are dropped; training episodes whose resolution bar falls after the end of the training period are purged",
+    "decision_time": "origin features use volume bars <= c only (t = c+1 is the first predicted bar j=1)"
+  },
+  "split": {
+    "train": "origin 2020-01-31 .. 2022-12-31",
+    "validation": "2023",
+    "test": "2024-01-01 .. 2025-12-31 (read once, at the end)",
+    "final_fit": "validation run: fit on train, evaluate on validation (sanity only, nothing is tuned). Test run: refit on train+validation, evaluate test once."
+  },
+  "models": {
+    "common": "discrete-time hazard = logistic regression (sklearn LogisticRegression, L2, C=1.0, lbfgs, max_iter=500, no tuning) on person-period rows j=1..min(T,60); time basis [log j, (log j)^2, min(j,50)/50]; features standardized with train mean/std and clipped at +-5",
+    "M0": "no covariates, only the time basis (equivalent to an unconditional discrete hazard / Kaplan-Meier)",
+    "M1_features": [
+      "log1p(c-e1) bars from extreme to confirmation",
+      "log1p(previous T)",
+      "previous leg amplitude/ATR",
+      "log realized vol (std of log-returns, last 20 bars)",
+      "log(ATR14/close)",
+      "log mean n_src of last 5 bars",
+      "log mean(bar volume/V) last 5 bars",
+      "sin/cos hour of bar c close",
+      "sin/cos day-of-week of bar c close"
+    ],
+    "M2_features": "M1 + QWC: dv_c, w_c, density_ratio_c, x_excess_c, mean w (last 5), mean x_excess (last 5), sum of w over the confirming leg (e1+1..c) = volume budget, s*sum x_excess over that leg (s = direction of the new leg), s*dv_c, alpha_c",
+    "qwc_parameters_from_owner_code_no_fitting": "WITHHELD: derives from third-party work, see WITHHELD.md",
+    "M3": "M2 with dv replaced by a block-permuted surrogate: dv sequence of each instrument is cut into blocks of 20 volume bars and the blocks are permuted within each calendar year; 20 repeats (seeds 1000..1019); all dv-derived features are recomputed (alpha stays real); model refit on surrogate features for train+validation and evaluated on surrogate test",
+    "M2c_secondary": "M2 with dv_candle (2*pom-1) instead of volume dv"
+  },
+  "metrics": {
+    "time_dependent_C": "Antolini C^td: pair (i,j) comparable if event_i and T_i<T_j; concordant if S_i(T_i)<S_j(T_i), ties 0.5; computed on all test episodes pooled",
+    "integrated_Brier": "mean over j=1..60 of mean (S_j - 1[T>j])^2 (no IPCW needed: censoring only at the horizon)",
+    "q90_coverage": "predicted q90 = first j with S_j<=0.1 (infinity if none); coverage = share of episodes with T<=q90; nominal 0.90"
+  },
+  "pass_criteria_on_test_all_required": {
+    "dC_M2_minus_M1_at_least": 0.02,
+    "cluster_bootstrap_by_instrument_1000_resamples_95CI_lower_bound_above": 0.0,
+    "bootstrap_seed": 777,
+    "real_minus_mean_surrogate_dC_above": 0.0,
+    "surrogate_p": "one-sided t-test with 19 d.o.f.: t=(dC_real-mean_surr)/sd_surr, need p<0.01 (the empirical rank p cannot go below 1/21 with 20 repeats; it is reported but not used)",
+    "secondary_not_part_of_verdict": "M2c vs M1 dC with CI"
+  },
+  "trial_count": "exactly: M0, M1, M2, M3 (20 surrogates), M2c = 24 model fits at test time; nothing is tuned or chosen after reading the test; FAIL is published as is",
+  "disclaimers": "Even a PASS only shows predictability of timing, not profit and not direction. Not investment advice. Private experiment."
+}

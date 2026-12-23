@@ -1,0 +1,55 @@
+{
+ "law": "C-vs-baselines",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "portfolio_var_es_backtest_vs_honest_baselines",
+  "panel": [
+   "SPX_1d",
+   "NIKKEI_1d",
+   "FTSE_1d",
+   "DAX_1d",
+   "WTI_1d",
+   "GOLD_1d"
+  ],
+  "n_dates": 5549,
+  "test_points": 960,
+  "window": 750,
+  "measured_lower_tail_dependence": 0.237,
+  "breaches_99": {
+   "expected": 9.6,
+   "caware": 12,
+   "hist": 14,
+   "tcop": 15,
+   "gauss": 21
+  },
+  "kupiec_p_99": {
+   "hist": 0.1816,
+   "tcop": 0.1056,
+   "caware": 0.4537,
+   "gauss": 0.0014
+  },
+  "mcnemar_caware_vs_hist_p": {
+   "0.99": 0.5,
+   "0.95": 0.375
+  },
+  "disagreement_days_99": "2/960"
+ },
+ "bm_control": {
+  "value": "n/a: comparison with industry baselines"
+ },
+ "verdict": "NOT-SIGNIFICANT",
+ "status": "boundary-proven",
+ "n": 960,
+ "notes": "H5 tested against HONEST baselines, not the Gaussian-copula strawman. Task: out-of-sample portfolio VaR/ES backtest on 6 assets, 5549 common dates, 960 test points. The C-aware model and plain historical simulation DISAGREE ON ONLY 2 DAYS OUT OF 960 at 99% (McNemar p=0.50) and 5 of 960 at 95% (p=0.38). Historical simulation, a fitted t-copula and the C-aware model are all statistically indistinguishable from nominal and from each other. The C pillar therefore adds NOTHING over what a risk desk already does for free. The ONE significant result is that the Gaussian copula is rejected by Kupiec (21 breaches vs 9.6 expected, p=0.0014) — true, but practitioners already know this and do not use it for tail risk, so beating it is not a competitive advantage. Measured lower tail dependence 0.237 (Gaussian copula implies 0) is real but does not translate into better portfolio risk numbers.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

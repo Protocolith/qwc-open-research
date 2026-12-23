@@ -1,0 +1,189 @@
+{
+ "law": "L-ARC",
+ "mode": "HIST",
+ "asof": "2026-09-13",
+ "statistic": {
+  "name": "corridor_coverage_out_of_sample",
+  "target": 0.75,
+  "horizon": 3,
+  "series": 10,
+  "oos_coverage_median": 0.7516,
+  "oos_coverage_range": [
+   0.698,
+   0.784
+  ],
+  "oos_mae_vs_target": 0.016,
+  "per_series": {
+   "BTCUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.867,
+     "oos_coverage": 0.7516,
+     "n_test": 2774
+    },
+    "1": {
+     "half_width_atr": 1.544,
+     "oos_coverage": 0.7546,
+     "n_test": 2775
+    }
+   },
+   "ETHUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.864,
+     "oos_coverage": 0.7615,
+     "n_test": 2772
+    },
+    "1": {
+     "half_width_atr": 1.465,
+     "oos_coverage": 0.7427,
+     "n_test": 2775
+    }
+   },
+   "SOLUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.92,
+     "oos_coverage": 0.7335,
+     "n_test": 2765
+    },
+    "1": {
+     "half_width_atr": 1.48,
+     "oos_coverage": 0.7569,
+     "n_test": 2768
+    }
+   },
+   "BNBUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.962,
+     "oos_coverage": 0.7635,
+     "n_test": 2769
+    },
+    "1": {
+     "half_width_atr": 1.456,
+     "oos_coverage": 0.7429,
+     "n_test": 2773
+    }
+   },
+   "ADAUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.929,
+     "oos_coverage": 0.76,
+     "n_test": 2738
+    },
+    "1": {
+     "half_width_atr": 1.415,
+     "oos_coverage": 0.7516,
+     "n_test": 2741
+    }
+   },
+   "AVAXUSDT_1h": {
+    "0": {
+     "half_width_atr": 0.96,
+     "oos_coverage": 0.7751,
+     "n_test": 2717
+    },
+    "1": {
+     "half_width_atr": 1.481,
+     "oos_coverage": 0.7658,
+     "n_test": 2720
+    }
+   },
+   "DAX_1d": {
+    "0": {
+     "half_width_atr": 1.279,
+     "oos_coverage": 0.7455,
+     "n_test": 1348
+    },
+    "1": {
+     "half_width_atr": 1.491,
+     "oos_coverage": 0.7335,
+     "n_test": 1351
+    }
+   },
+   "FTSE_1d": {
+    "0": {
+     "half_width_atr": 1.279,
+     "oos_coverage": 0.7532,
+     "n_test": 1487
+    },
+    "1": {
+     "half_width_atr": 1.446,
+     "oos_coverage": 0.7235,
+     "n_test": 1490
+    }
+   },
+   "NIKKEI_1988plus_1d": {
+    "0": {
+     "half_width_atr": 1.503,
+     "oos_coverage": 0.7838,
+     "n_test": 1309
+    },
+    "1": {
+     "half_width_atr": 1.628,
+     "oos_coverage": 0.7267,
+     "n_test": 1310
+    }
+   },
+   "SPX_1d": {
+    "0": {
+     "half_width_atr": 1.195,
+     "oos_coverage": 0.7106,
+     "n_test": 2322
+    },
+    "1": {
+     "half_width_atr": 1.39,
+     "oos_coverage": 0.6981,
+     "n_test": 2325
+    }
+   }
+  }
+ },
+ "bm_control": {
+  "bm": {
+   "0": {
+    "half_width_atr": 1.595,
+    "oos_coverage": 0.7332,
+    "n_test": 2777
+   },
+   "1": {
+    "half_width_atr": 1.586,
+    "oos_coverage": 0.7451,
+    "n_test": 2778
+   }
+  },
+  "t3": {
+   "0": {
+    "half_width_atr": 1.526,
+    "oos_coverage": 0.7578,
+    "n_test": 2779
+   },
+   "1": {
+    "half_width_atr": 1.482,
+    "oos_coverage": 0.7489,
+    "n_test": 2776
+   }
+  }
+ },
+ "verdict": "CALIBRATED-OOS",
+ "status": "proven-correctness",
+ "n": 10,
+ "notes": "First HIST record. CORRECTION of the showcase ('coverage of both = 0.750, exactly as ordered'; acceptance gate [0.65, 0.85]): both were measured on the SAME calibration sample the width was solved from, so 0.750 holds by construction and proves nothing. Here the width is solved on 70% and coverage measured on the disjoint 30%: median 0.752, range 0.698-0.784, mean |error| 0.016; the worst case is SPX_1d, under-covering at 0.698. GATE DEFECT FOUND AND FIXED 2026-09-13: the contract acceptance gate measured coverage on the calibration sample (could not fail); it now solves the width and the regime threshold on the first 70% of bars and measures coverage on the last 30% (>= 200 test points per regime). Contract §4 amended. On the same panel no series changed its acceptance outcome, and a volatility-tripling control now fails the gate. Efficiency is PARITY with EWMA (L-EFFICIENCY, corrected), and a guarantee under dependence is L-CONFORMAL's ACI, not this corridor.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r4_arc",
+  "metric": "median out-of-sample coverage (35 series)",
+  "value": 0.7468,
+  "criterion": "[0.65; 0.85]",
+  "verdict": "PASS",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ }
+}

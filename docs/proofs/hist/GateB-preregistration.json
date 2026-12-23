@@ -1,0 +1,178 @@
+{
+ "seed": 20260820,
+ "n_pairs": 40,
+ "n_possible_pairs": 506,
+ "pairs": [
+  {
+   "source_family": "MSL",
+   "target_family": "MGAB"
+  },
+  {
+   "source_family": "Exathlon",
+   "target_family": "Daphnet"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "TAO"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "UCR"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "UCR"
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "SVDB"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "MGAB"
+  },
+  {
+   "source_family": "WSD",
+   "target_family": "TODS"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "SWaT"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "IOPS"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "UCR"
+  },
+  {
+   "source_family": "NAB",
+   "target_family": "WSD"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "Daphnet"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "WSD"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "LTDB"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SED"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "MITDB"
+  },
+  {
+   "source_family": "SMD",
+   "target_family": "Daphnet"
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "MSL"
+  },
+  {
+   "source_family": "YAHOO",
+   "target_family": "SED"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "TODS"
+  },
+  {
+   "source_family": "Power",
+   "target_family": "MITDB"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "SED"
+  },
+  {
+   "source_family": "CATSv2",
+   "target_family": "LTDB"
+  },
+  {
+   "source_family": "SED",
+   "target_family": "SMAP"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "CATSv2"
+  },
+  {
+   "source_family": "SWaT",
+   "target_family": "IOPS"
+  },
+  {
+   "source_family": "Daphnet",
+   "target_family": "NEK"
+  },
+  {
+   "source_family": "SVDB",
+   "target_family": "SMD"
+  },
+  {
+   "source_family": "UCR",
+   "target_family": "SMAP"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "WSD"
+  },
+  {
+   "source_family": "OPPORTUNITY",
+   "target_family": "YAHOO"
+  },
+  {
+   "source_family": "TODS",
+   "target_family": "MGAB"
+  },
+  {
+   "source_family": "SMAP",
+   "target_family": "SVDB"
+  },
+  {
+   "source_family": "TAO",
+   "target_family": "YAHOO"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "Daphnet"
+  },
+  {
+   "source_family": "NEK",
+   "target_family": "IOPS"
+  },
+  {
+   "source_family": "Stock",
+   "target_family": "SED"
+  },
+  {
+   "source_family": "IOPS",
+   "target_family": "OPPORTUNITY"
+  },
+  {
+   "source_family": "MITDB",
+   "target_family": "SMAP"
+  }
+ ],
+ "note": "Selected uniformly at random from all distinct-family ordered pairs with a fixed seed BEFORE any scoring; order and membership are fully reproducible from SEED and do not depend on any measured result.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ }
+}

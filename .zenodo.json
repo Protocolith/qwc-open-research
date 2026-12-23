@@ -1,0 +1,8 @@
+{
+  "title": "Quantum Wave Core: measured-distribution library, HTTP server and experiment records",
+  "upload_type": "software",
+  "creators": [{"name": "Shcherbyna, Rostyslav", "orcid": "0009-0000-3773-5789", "affiliation": "Independent Researcher"}],
+  "license": "Apache-2.0",
+  "description": "Source code, HTTP service, protocols and result records of a one-person research project on distribution-based description of time series. Failed tests, corrections and lost data are included. Not a trading system, not quantum computing, not investment advice.",
+  "keywords": ["time series", "distribution shift", "threshold transfer", "abstention", "negative results", "reproducibility"]
+}

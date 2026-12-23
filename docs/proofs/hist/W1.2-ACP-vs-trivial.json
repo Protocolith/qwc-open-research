@@ -1,0 +1,62 @@
+{
+ "law": "W1.2-ACP-vs-trivial",
+ "mode": "HIST",
+ "asof": "2026-08-09",
+ "statistic": {
+  "name": "pullback_precision_vs_trivial_extension_feature",
+  "pooled_points": 523,
+  "base_rate": 0.5239,
+  "acp": {
+   "precision": 0.5769,
+   "auc": 0.496,
+   "alerts": 104
+  },
+  "best_trivial": "extension-z",
+  "trivial": {
+   "precision": 0.5192,
+   "auc": 0.5061,
+   "alerts": 104
+  },
+  "acp_minus_trivial": {
+   "delta": 0.0395,
+   "ci95": [
+    -0.0769,
+    0.1538
+   ],
+   "p": 0.531
+  },
+  "lift_over_base": {
+   "acp": 0.053,
+   "trivial": -0.0047
+  },
+  "claimed_in_showcase": "precision 0.74-0.96 (regime-dependent)"
+ },
+ "bm_control": {
+  "value": "trivial extension-z / rsi-like / range-pos at the SAME alert rate"
+ },
+ "verdict": "NOT-REPRODUCED",
+ "status": "open-discrepancy",
+ "n": 523,
+ "notes": "ACP is called the 'main predictor' with precision 0.74-0.96 and had NEVER been compared to anything. Tested the mechanism the showcase states (as the amplitude ratio approaches its ceiling, pullback probability rises) against trivial extension features at the SAME alert rate. Result on 523 pooled points: ACP precision 0.577 against a base rate of 0.524 — a lift of only +0.053 — and AUC 0.496, i.e. NO ranking power at all. Against the best trivial feature the difference is +0.040 with CI [-0.077, +0.154], p=0.53: not significant. IMPORTANT LIMITATION, stated honestly: I could not reproduce the 0.74-0.96 figure because the showcase does NOT define the event precisely (which pullback, over what horizon, in which 'favourable regime'). So this is not a refutation of the original measurement — it is a finding that THE CLAIM AS PUBLISHED IS NOT REPRODUCIBLE. That is itself a defect: the headline number of the whole registry rests on an undocumented event definition. REQUIRED: either document the exact event and regime conditioning so the 0.74-0.96 can be re-run, or stop quoting it.",
+ "reproducibility": {
+  "state": "provenance-missing",
+  "note": "not reproduced: the fields data_source, script and query_hash are missing",
+  "provenance_missing": [
+   "data_source",
+   "script",
+   "query_hash"
+  ],
+  "flagged": "2026-09-26"
+ },
+ "recheck_2026_10": {
+  "experiment": "g3b_core_laws",
+  "rule": "r7_acp",
+  "metric": "share of series with ranking power (21 series); median AUC 0.507",
+  "value": 0.1905,
+  "criterion": "<= 0.05",
+  "verdict": "FAIL",
+  "source": "Private research log, record G3B core laws (preregistration g3b frozen before the run; criteria approved by the author on 2026-10-02)",
+  "scope": "direction preserved on a reproducible market panel; correctness of the algorithm was not tested (same module)"
+ },
+ "correction": "Recheck 2026-10 (g3b, 21 crypto series, 1h): the status NOT-REPRODUCED is kept in substance: median ACP AUC 0.507, the claimed 0.74-0.96 is absent. The strict criterion \"no series has ranking power\" is not met, however: 4 of 21 series have AUC > 0.5 at p < 0.05 (share 0.19 at a threshold of 0.05); the effect is negligible and is not evidence that ACP works."
+}
