@@ -5,7 +5,7 @@
    "sha256": "30a77ce7ce56feb8e5763fc0387a4b57b63fd3d71a9e2df9b5d75dc602b08533"
   },
   ".gitignore": {
-   "sha256": "f7baa69b438b203f1d5ca728e6b8fce19c914c630054cd04410d60ce1a6cbcbb"
+   "sha256": "8f91282b94aadb2af293fb5663085daf31274746dbdf59f72aef899614200d23"
   },
   ".zenodo.json": {
    "sha256": "3f8a7e8c06bb39477eb9679ddf58f189dd184cd59dd3245ed9fb2f29af17e2e7"
@@ -185,7 +185,7 @@
    "sha256": "ce288c44fd9bf94968f842ddfcbbac7712b4e71639041cb4f79851accb3191dc"
   },
   "docs/RERUNS.md": {
-   "sha256": "43e1e349615d54555ec7033ca210997721dcbe8f3080337d0616ff88e70b3433"
+   "sha256": "b2930139b47409ab20d65f1c7dca3286808803b424497195549eed86930dba81"
   },
   "docs/figures/fig1_threshold_transfer.svg": {
    "sha256": "2d57bf2592af6799eba3ac0294312aea016e3c4d707d08a616de4f2b9390280c"
@@ -762,6 +762,9 @@
   },
   "docs/reruns/2026-12-23/proofs_r2_short_history.json": {
    "sha256": "81c00e928c4335d79936f0dbb627df5d3290c6c4b3d9b413286304a838ed2fce"
+  },
+  "docs/reruns/2026-12-23/proofs_r3_model_failure.json": {
+   "sha256": "1a42e33273ec7e3241d32256176969db22f4c8b9bd497140563e6fae50d96b49"
   },
   "docs/reruns/2026-12-23/proofs_r4_nab.json": {
    "sha256": "08eb9f6d46c56f4e4e42edcdb40b542630dbeffb745d32a032f8ab9514d7f842"

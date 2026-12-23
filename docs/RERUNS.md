@@ -28,6 +28,7 @@ python scripts/analysis/compare_reruns.py path/to/yours   # your rerun against t
 | SKAB public benchmark | `R5-skab-regime-benchmark` | 31 | FAILS-EXTERNAL-BENCHMARK-EVEN-ON-REGIME-TASK |
 | Credit VaR and ES | `R1-credit-var-vs-world` | 5,471 | NO-ADVANTAGE-VS-BEST-PRACTICE |
 | Credit, short history | `R2-short-history-desk` | 4,084 | PRACTICALLY-USEFUL-BUT-NOT-OURS |
+| Credit, model failure | `R3-model-failure-prediction` | 251 | NO-INCREMENTAL-VALUE |
 | Density against simple replacements | `H10-density-vs-replacements` | 242 | NO-IMPROVEMENT |
 | Pillar C against honest baselines | `C-vs-baselines` | 121 | NOT-SIGNIFICANT |
 | Is the detector generic? | `H6-detector-generic` | 28 | SPECIFIC-CHOICE-MATTERS |
@@ -64,7 +65,6 @@ Series that both runs share give identical numbers; averages move.
 ## 4. Not rerun
 
 - **Gates F, G, H (option smiles).** They need option quotes that I cannot redistribute and did not reload for this release.
-- **R3, credit model failure** (recorded verdict NO-INCREMENTAL-VALUE). The rerun had not finished when this file was written.
 - **The reversal-timing study** in `studies/hazard/` (failed its preregistered test).
 
 ## Environment
