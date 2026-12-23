@@ -101,11 +101,17 @@ print(index[np.argmax(drift)], drift_zscore(drift).max())   # the change is near
 
 ## Papers
 
-1. *Measure first, claim second*: the method and its limits. <https://doi.org/10.5281/zenodo.25560500>
-2. *Threshold transfer and abstention*. <https://doi.org/10.5281/zenodo.25560516>
-3. *What did not survive*. <https://doi.org/10.5281/zenodo.25560523>
+Preprints, not peer reviewed.
+
+1. **Measure First, Claim Second: A Distribution-Based Instrument for Time Series and Its Limits.** <https://doi.org/10.5281/zenodo.25560500>
+2. **One Alarm Threshold, Many Sensors: Scale-Free Shape Comparison with Label-Free Abstention.** <https://doi.org/10.5281/zenodo.25560516>
+3. **What Did Not Survive: Failed Tests, Corrections and Lost Data in a One-Person Research Project on Time Series.** <https://doi.org/10.5281/zenodo.25560523>
 
 Software archive: <https://doi.org/10.5281/zenodo.25560531>
+
+Related tools by the same author: [Monte-Neo](https://github.com/NeoZorK/Monte-Neo) (backtest verifier) and
+[Protocolith](https://github.com/Protocolith/protocolith) (hash-chained ledger for trial records). All papers with BibTeX:
+[neozork.github.io/publications](https://neozork.github.io/publications.html).
 
 ## Prior work
 
